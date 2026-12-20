@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" width="980" height="460" role="img" aria-label="传统直壁船体与弗拉姆号圆底抗冰船体在浮冰挤压下的受力对比示意">
+  <!-- Parchment background and classic double border -->
+  <rect x="0" y="0" width="980" height="460" fill="#EFE9DC"/>
+  <rect x="12" y="12" width="956" height="436" fill="none" stroke="#8A7A63" stroke-width="1.4"/>
+  <rect x="17" y="17" width="946" height="426" fill="none" stroke="#8A7A63" stroke-width="0.7"/>
+
+  <!-- Main Header -->
+  <text x="490" y="48" text-anchor="middle" font-family="Songti SC, Noto Serif SC, serif" font-size="19" font-weight="700" fill="#221E1A">弗拉姆号抗冰船理　传统直壁船体与圆底内收船体受力对比</text>
+  <line x1="56" y1="62" x2="924" y2="62" stroke="#C5B89E" stroke-width="1"/>
+
+  <!-- ================= LEFT PANEL: Traditional Straight-Sided Hull ================= -->
+  <text x="245" y="90" text-anchor="middle" font-family="Songti SC, Noto Serif SC, serif" font-size="15" font-weight="700" fill="#8B2B22">（一）传统直壁船体（正面受挤，易遭夹碎）</text>
+
+  <!-- Sea water band -->
+  <rect x="44" y="218" width="402" height="148" fill="#DCE4E2"/>
+  <line x1="44" y1="218" x2="446" y2="218" stroke="#2E464B" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+  <!-- Left and Right Pack Ice Floes -->
+  <polygon points="44,200 176,200 176,282 44,282" fill="#F6F4EE" stroke="#2E464B" stroke-width="1.4"/>
+  <polygon points="314,200 446,200 446,282 314,282" fill="#F6F4EE" stroke="#2E464B" stroke-width="1.4"/>
+  <text x="110" y="246" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#2E464B">合拢浮冰</text>
+  <text x="380" y="246" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#2E464B">合拢浮冰</text>
+
+  <!-- Traditional Vertical-Sided Hull with Deep Keel -->
+  <path d="M 180 162 L 310 162 L 308 276 Q 306 304 252 316 L 252 336 L 238 336 L 238 316 Q 184 304 182 276 Z" fill="#C9B290" stroke="#4D3D2A" stroke-width="2.2"/>
+  <!-- Inner hull space -->
+  <path d="M 190 172 L 300 172 L 298 272 Q 296 294 245 305 Q 194 294 192 272 Z" fill="#E7DEC9" stroke="#6E5A42" stroke-width="1.2"/>
+  <!-- Simple deck & single center mast -->
+  <line x1="186" y1="196" x2="304" y2="196" stroke="#6E5A42" stroke-width="1.6"/>
+  <line x1="190" y1="240" x2="300" y2="240" stroke="#6E5A42" stroke-width="1.4"/>
+  <rect x="242" y="122" width="6" height="40" fill="#6E5A42"/>
+
+  <!-- Horizontal crushing ice pressure arrows -->
+  <line x1="120" y1="214" x2="170" y2="214" stroke="#8B2B22" stroke-width="2.6"/>
+  <polygon points="178,214 166,208 166,220" fill="#8B2B22"/>
+  <line x1="120" y1="264" x2="170" y2="264" stroke="#8B2B22" stroke-width="2.6"/>
+  <polygon points="178,264 166,258 166,270" fill="#8B2B22"/>
+
+  <line x1="370" y1="214" x2="320" y2="214" stroke="#8B2B22" stroke-width="2.6"/>
+  <polygon points="312,214 324,208 324,220" fill="#8B2B22"/>
+  <line x1="370" y1="264" x2="320" y2="264" stroke="#8B2B22" stroke-width="2.6"/>
+  <polygon points="312,264 324,258 324,270" fill="#8B2B22"/>
+
+  <!-- Stress / crush indicators on vertical walls -->
+  <line x1="176" y1="230" x2="188" y2="236" stroke="#8B2B22" stroke-width="1.8"/>
+  <line x1="188" y1="236" x2="179" y2="244" stroke="#8B2B22" stroke-width="1.8"/>
+  <line x1="314" y1="230" x2="302" y2="236" stroke="#8B2B22" stroke-width="1.8"/>
+  <line x1="302" y1="236" x2="311" y2="244" stroke="#8B2B22" stroke-width="1.8"/>
+
+  <!-- Labels Left -->
+  <text x="260" y="142" text-anchor="start" font-family="Songti SC, sans-serif" font-size="12" fill="#5F564A">直壁船舷正面承压</text>
+  <line x1="252" y1="330" x2="316" y2="338" stroke="#5F564A" stroke-width="1"/>
+  <text x="322" y="342" font-family="Songti SC, sans-serif" font-size="12" fill="#5F564A">深龙骨卡入水中</text>
+
+  <text x="245" y="392" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#221E1A">舷侧近乎垂直，两侧浮冰合拢时缺乏向上分力，</text>
+  <text x="245" y="413" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#8B2B22">船体被牢牢咬合，极易挤裂沉没（如珍妮特号）。</text>
+
+  <!-- Center Divider -->
+  <line x1="490" y1="78" x2="490" y2="424" stroke="#C5B89E" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- ================= RIGHT PANEL: Fram Rounded Ice-Lifting Hull ================= -->
+  <text x="735" y="90" text-anchor="middle" font-family="Songti SC, Noto Serif SC, serif" font-size="15" font-weight="700" fill="#2E464B">（二）弗拉姆号圆底内收船体（受冰托举，顺势抬升）</text>
+
+  <!-- Sea water band -->
+  <rect x="534" y="218" width="402" height="148" fill="#DCE4E2"/>
+  <line x1="534" y1="218" x2="936" y2="218" stroke="#2E464B" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+  <!-- Left and Right Pack Ice Floes wedging underneath rounded hull -->
+  <polygon points="534,206 648,206 688,284 534,284" fill="#F6F4EE" stroke="#2E464B" stroke-width="1.4"/>
+  <polygon points="822,206 936,206 936,284 782,284" fill="#F6F4EE" stroke="#2E464B" stroke-width="1.4"/>
+  <text x="588" y="250" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#2E464B">合拢浮冰</text>
+  <text x="882" y="250" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#2E464B">合拢浮冰</text>
+
+  <!-- Fram Outer Greenheart Sheathing (thick sacrificial layer) -->
+  <path d="M 636 164 L 834 164 C 830 226, 796 278, 735 286 C 674 278, 640 226, 636 164 Z" fill="#7D6246" stroke="#3D2E1E" stroke-width="2.2"/>
+  <!-- Fram Double Oak Hull Layer -->
+  <path d="M 645 168 L 825 168 C 821 222, 791 269, 735 277 C 679 269, 649 222, 645 168 Z" fill="#C9B290" stroke="#5A4630" stroke-width="1.3"/>
+  <!-- Fram Inner Pine Lining & Hold -->
+  <path d="M 656 174 L 814 174 C 810 218, 784 259, 735 266 C 686 259, 660 218, 656 174 Z" fill="#EFE8D8" stroke="#6E5A42" stroke-width="1.2"/>
+
+  <!-- Shallow keel nub -->
+  <rect x="729" y="285" width="12" height="7" fill="#4D3D2A"/>
+
+  <!-- Interior decks & heavy diagonal wooden stays (Colin Archer signature bracing) -->
+  <line x1="654" y1="196" x2="816" y2="196" stroke="#5A4630" stroke-width="2"/>
+  <line x1="664" y1="226" x2="806" y2="226" stroke="#5A4630" stroke-width="1.8"/>
+  <!-- Center pillar -->
+  <line x1="735" y1="174" x2="735" y2="266" stroke="#5A4630" stroke-width="2.4"/>
+  <!-- Diagonal bracing stays -->
+  <line x1="735" y1="196" x2="672" y2="226" stroke="#6E5A42" stroke-width="1.8"/>
+  <line x1="735" y1="196" x2="798" y2="226" stroke="#6E5A42" stroke-width="1.8"/>
+  <line x1="735" y1="226" x2="684" y2="254" stroke="#6E5A42" stroke-width="1.8"/>
+  <line x1="735" y1="226" x2="786" y2="254" stroke="#6E5A42" stroke-width="1.8"/>
+  <!-- Short mast stub -->
+  <rect x="732" y="138" width="6" height="26" fill="#5A4630"/>
+
+  <!-- Upward lift arrows (resultant force lifting hull!) -->
+  <line x1="735" y1="134" x2="735" y2="106" stroke="#8B2B22" stroke-width="3"/>
+  <polygon points="735,98 728,111 742,111" fill="#8B2B22"/>
+  <text x="748" y="114" font-family="Songti SC, sans-serif" font-size="12.5" font-weight="700" fill="#8B2B22">船身顺势向上抬升</text>
+
+  <!-- Diagonal upward-inward ice force vectors on rounded flanks -->
+  <line x1="628" y1="262" x2="664" y2="238" stroke="#2E464B" stroke-width="2.4"/>
+  <polygon points="671,233 658,235 665,245" fill="#2E464B"/>
+  <line x1="842" y1="262" x2="806" y2="238" stroke="#2E464B" stroke-width="2.4"/>
+  <polygon points="799,233 812,235 805,245" fill="#2E464B"/>
+
+  <!-- Structural callouts -->
+  <line x1="646" y1="184" x2="564" y2="150" stroke="#5F564A" stroke-width="1"/>
+  <text x="540" y="136" font-family="Songti SC, sans-serif" font-size="11.5" fill="#5F564A">外包绿心木护板</text>
+  <text x="540" y="152" font-family="Songti SC, sans-serif" font-size="11.5" fill="#5F564A">与双层橡木船壳</text>
+
+  <line x1="786" y1="210" x2="862" y2="150" stroke="#5F564A" stroke-width="1"/>
+  <text x="844" y="136" font-family="Songti SC, sans-serif" font-size="11.5" fill="#5F564A">密集交叉斜撑</text>
+  <text x="844" y="152" font-family="Songti SC, sans-serif" font-size="11.5" fill="#5F564A">传力抗侧压</text>
+
+  <line x1="735" y1="292" x2="735" y2="328" stroke="#5F564A" stroke-width="1"/>
+  <text x="735" y="344" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12" fill="#2E464B" font-weight="600">短宽圆底（宽 11 米 × 吃水 5 米）与浅龙骨</text>
+
+  <text x="735" y="392" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#221E1A">冰层挤压内收斜面产生向上分力，将船身托离冰缝；</text>
+  <text x="735" y="413" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#2E464B">代价是缺乏深龙骨阻尼，在开阔海面会剧烈横摇。</text>
+</svg>

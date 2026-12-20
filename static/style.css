@@ -85,13 +85,14 @@ a:hover {
    Site Header & Footer
    ========================================================================== */
 .site-header {
+  container-type: inline-size;
   max-width: var(--chrome-w);
   margin: 0 auto;
   padding: 26px 28px 18px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 18px;
   border-bottom: 3px double var(--rule-strong);
 }
 
@@ -99,6 +100,7 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  white-space: nowrap;
   color: var(--ink);
   text-decoration: none;
 }
@@ -131,12 +133,44 @@ a:hover {
   color: var(--ink-muted);
 }
 
-.site-nav {
+.site-nav,
+.site-tools {
   display: flex;
   align-items: center;
-  gap: 22px;
+  white-space: nowrap;
   font-family: var(--font-ui);
   font-size: 14.5px;
+}
+.site-nav {
+  margin-inline-start: auto;
+  gap: 22px;
+}
+.site-tools { gap: 14px; }
+.author-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  color: var(--ink-muted);
+}
+.site-tools .author-link {
+  min-height: 34px;
+  font-size: 14px;
+}
+.site-tools::before {
+  content: "";
+  height: 1em;
+  border-inline-start: 1px solid var(--rule);
+  margin-inline-end: 4px;
+}
+.author-link:hover,
+.author-link:focus-visible {
+  color: var(--accent);
+  text-decoration: none;
+}
+.author-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 .site-nav a {
   color: var(--ink-muted);
@@ -271,9 +305,9 @@ a:hover {
   justify-content: space-between;
   gap: 12px;
 }
-.footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
+.footer-links { display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap; }
 .footer-links a { color: var(--ink-muted); }
-.footer-links a:hover { color: var(--accent); }
+.footer-links a:is(:hover, :focus-visible) { color: var(--accent); }
 
 /* ==========================================================================
    Sticky Reader Bar
@@ -423,6 +457,62 @@ h1.folio-title {
   color: var(--ink-muted);
 }
 
+/* The title leaf precedes both the contents and the opening installment. */
+.title-page {
+  text-align: center;
+  text-wrap: balance;
+  padding: 24px 0 28px;
+  margin-bottom: 24px;
+  border-block: 3px double var(--rule-strong);
+  line-height: 1.6;
+}
+.title-page p, .title-page h1 { margin: 0; }
+.title-page > .book-title {
+  font: 700 clamp(36px, 6vw, 48px)/1.4 var(--font-title);
+  letter-spacing: .24em;
+  padding-left: .24em;
+}
+.title-page .book-subtitle {
+  font-size: clamp(15px, 4.7vw, 20px);
+  line-break: strict;
+  margin-top: 5px;
+}
+.title-page .book-subtitle, .home-book-title {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.title-page .book-byline {
+  margin-top: 9px;
+  font: 15px/1.6 var(--font-kai);
+  color: var(--ink-muted);
+}
+.title-page-original {
+  font: 16px/1.5 var(--font-en);
+  color: var(--en-ink);
+}
+.title-page-original::before {
+  content: "";
+  display: block;
+  width: 3em;
+  margin: 16px auto 12px;
+  border-top: 1px solid var(--accent);
+}
+.title-page-original .book-title { font-size: 22px; }
+.title-page-original .book-byline {
+  font: italic 14px/1.5 var(--font-en);
+  margin-top: 4px;
+}
+.title-page + .folio-head {
+  border-top: 0;
+  padding-top: 0;
+}
+.title-page + .folio-head .eyebrow,
+[data-show-en="false"] article .title-page-original,
+[data-show-en="false"] .title-page + .folio-head .folio-en-sub {
+  display: none;
+}
+
 /* ==========================================================================
    Home Top Masthead Photo (Header Overlaid on Top Sky) & Parallel Tabs
    ========================================================================== */
@@ -493,6 +583,9 @@ body.page-home .site-header {
 }
 body.page-home .site-nav a {
   color: var(--ink);
+}
+body.page-home .site-tools .author-link:not(:hover, :focus-visible) {
+  color: color-mix(in srgb, var(--ink) 80%, var(--ink-muted));
 }
 body.page-home .site-nav a:hover,
 body.page-home .site-nav a.active {
@@ -604,6 +697,16 @@ body.page-home .home-main {
 .home-book-strip-main {
   flex: 1;
   min-width: 240px;
+}
+.home-book-title {
+  margin: 0;
+  font: 600 clamp(15px, 4.15vw, 17px)/1.6 var(--font-title);
+}
+.home-book-original {
+  margin: 3px 0 10px;
+  font: italic 15px/1.4 var(--font-en);
+  text-wrap: balance;
+  color: var(--en-ink);
 }
 .home-book-strip-meta {
   display: flex;
@@ -1282,14 +1385,22 @@ body.page-home .home-main {
    Floating Collapsible Outline (Upper-Right Minimap Rail + Floating/Docked Card)
    ========================================================================== */
 .floating-outline {
-  position: fixed;
+  /* Start below the navigation and reading controls, then follow the reader. */
+  position: sticky;
+  top: 82px;
+  height: 0;
   z-index: 95;
   font-family: var(--font-ui);
   pointer-events: none;
 }
-.outline-fab {
+/* The home masthead also contains the photograph. */
+.page-home .floating-outline {
   position: fixed;
-  top: 82px;
+  inset-inline: 0;
+}
+.outline-fab {
+  position: absolute;
+  top: 0;
   right: 0;
   pointer-events: auto;
   display: flex;
@@ -1367,12 +1478,12 @@ body.page-home .home-main {
 }
 
 .outline-panel {
-  position: fixed;
-  top: 84px;
+  position: absolute;
+  top: 2px;
   right: 48px;
   bottom: auto;
   width: 276px;
-  max-height: calc(100vh - 112px);
+  max-height: calc(100vh - 148px);
   display: flex;
   flex-direction: column;
   background: color-mix(in srgb, var(--bg) 97%, transparent);
@@ -1607,28 +1718,53 @@ body.page-home .home-main {
 /* ==========================================================================
    Responsive & Print
    ========================================================================== */
+/* The reading width slider can narrow the header even on a large screen. */
+@container (max-width: 47rem) {
+  .brand-sub { display: none; }
+  .site-nav { gap: 14px; }
+  .site-tools { gap: 10px; }
+}
+
 @media (max-width: 768px) {
   .width-control { display: none; }
 }
 
 @media (max-width: 640px) {
-  .site-header { padding: 14px 16px 12px; }
-  .brand-sub { display: none; }
-  .site-nav { gap: 12px; font-size: 13px; }
+  .site-header {
+    flex-wrap: wrap;
+    gap: 2px 8px;
+    padding: 10px 16px 6px;
+  }
+  .site-tools::before { display: none; }
+  .site-nav {
+    order: 1;
+    flex-basis: 100%;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 14px;
+  }
+  .site-nav a { padding-block: 5px; }
+  .site-footer { padding-inline: 16px; }
+  .footer-links .author-link { flex-basis: 100%; }
   .reader-bar-inner { padding: 8px 14px; }
   .container, .container-wide { padding: 24px 16px 52px; }
   h1.folio-title { font-size: 24px; }
+  .title-page + .folio-head h1 {
+    font-size: clamp(19px, 5.9vw, 24px);
+    text-wrap: pretty;
+  }
+  .home-chapter-title { font-size: clamp(15px, 4.5vw, 17px); }
   .en { margin-left: 0; }
   .en-toggle-btn kbd { display: none; }
   body.page-home .site-header {
-    padding: 12px 14px 10px;
-  }
-  body.page-home .home-masthead-media {
-    padding-top: 46px;
+    position: static;
+    padding: 10px 16px 6px;
   }
   .home-chapter > .feed-list { padding-left: 8px; }
+  .floating-outline { top: 54px; }
+  .page-home .floating-outline { top: 96px; }
   .outline-fab {
-    top: 62px;
+    top: 8px;
     right: 12px;
     flex-direction: row;
     padding: 5px 10px;
@@ -1643,12 +1779,12 @@ body.page-home .home-main {
   }
   .outline-rail { display: none; }
   .floating-outline .outline-panel {
-    top: 100px;
+    top: 46px;
     left: 12px;
     right: 12px;
     bottom: auto;
     width: auto;
-    max-height: 68vh;
+    max-height: min(68vh, 100vh - 200px);
     border-radius: 10px;
     transform-origin: top right;
   }
@@ -1662,12 +1798,284 @@ body.page-home .home-main {
   .outline-caret { transition: none; }
 }
 
+/* ==========================================================================
+   Translator Footnotes, Margin Sidenotes (Scheme B) & Popovers
+   ========================================================================== */
+.bilingual-body,
+.prose {
+  position: relative;
+}
+
+[data-sidenotes="active"] main.container {
+  margin-left: max(20px, calc((100% - (var(--content-w) + 2rem + 15.5rem + 60px)) / 2));
+  margin-right: auto;
+}
+
+.fn-term {
+  text-decoration: underline dotted rgba(139, 43, 34, 0.42);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+[data-mode="dark"] .fn-term {
+  text-decoration-color: rgba(199, 98, 84, 0.5);
+}
+
+.fn-ref {
+  appearance: none;
+  border: none;
+  background: transparent;
+  padding: 0 2px;
+  margin: 0 1px 0 2px;
+  vertical-align: super;
+  font-family: var(--font-ui);
+  font-size: calc(12px * var(--font-scale));
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  cursor: pointer;
+  border-radius: 3px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.fn-ref:hover,
+.fn-ref:focus-visible,
+.fn-ref.is-active {
+  background: rgba(139, 43, 34, 0.12);
+  color: var(--accent-hover);
+  outline: none;
+}
+[data-mode="dark"] .fn-ref:hover,
+[data-mode="dark"] .fn-ref:focus-visible,
+[data-mode="dark"] .fn-ref.is-active {
+  background: rgba(199, 98, 84, 0.22);
+}
+.fn-ref:focus-visible {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.sidenote-layer {
+  display: none;
+}
+[data-sidenotes="active"] .sidenote-layer {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: calc(100% + 2rem);
+  width: 15.5rem;
+  pointer-events: none;
+}
+
+.sidenote-card {
+  position: absolute;
+  left: 0;
+  right: 0;
+  pointer-events: auto;
+  padding: 3px 0 3px 12px;
+  border-left: 1.5px solid var(--rule);
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  line-height: 1.72;
+  color: var(--ink-muted);
+  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+}
+.sidenote-card.is-highlighted {
+  border-left-color: var(--accent);
+  color: var(--ink);
+  background: rgba(139, 43, 34, 0.045);
+  border-radius: 0 4px 4px 0;
+  padding-right: 8px;
+}
+[data-mode="dark"] .sidenote-card.is-highlighted {
+  background: rgba(199, 98, 84, 0.09);
+}
+.sidenote-num {
+  display: inline-block;
+  color: var(--accent);
+  font-weight: 700;
+  margin-right: 4px;
+}
+.sidenote-card strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.sidenote-card p {
+  margin: 0 0 6px;
+}
+.sidenote-card p:last-child {
+  margin-bottom: 0;
+}
+
+.fn-popover[popover] {
+  width: min(372px, calc(100vw - 28px));
+  max-height: min(54vh, 380px);
+  overflow-y: auto;
+  padding: 13px 16px 14px;
+  background: color-mix(in srgb, var(--bg) 92%, #fff);
+  color: var(--ink);
+  border: 1px solid var(--rule-strong);
+  border-left: 3px solid var(--accent);
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(34, 30, 26, 0.15), 0 2px 6px rgba(34, 30, 26, 0.08);
+  font-family: var(--font-ui);
+  font-size: 13.5px;
+  line-height: 1.78;
+  opacity: 0;
+  transform: translateY(-4px);
+}
+[data-mode="dark"] .fn-popover[popover] {
+  background: #26201A;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45), 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+.fn-popover[popover]:popover-open {
+  opacity: 1;
+  transform: translateY(0);
+}
+@starting-style {
+  .fn-popover[popover]:popover-open {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fn-popover[popover] {
+    transition: opacity 0.16s ease, transform 0.16s ease, display 0.16s ease, overlay 0.16s ease;
+    transition-behavior: allow-discrete;
+  }
+}
+@supports (position-area: block-end) {
+  .fn-popover[popover].use-css-anchor {
+    position: fixed;
+    inset: auto;
+    margin: 8px 0 0 0;
+    position-area: block-end span-inline-end;
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+  }
+}
+.fn-popover-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 0 6px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+}
+.fn-popover-close {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  padding: 2px 5px;
+  border-radius: 3px;
+}
+.fn-popover-close:hover {
+  background: var(--surface);
+  color: var(--ink);
+}
+.fn-popover-body p {
+  margin: 0 0 8px;
+  text-align: justify;
+}
+.fn-popover-body p:last-child {
+  margin-bottom: 0;
+}
+.fn-popover-foot {
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--rule);
+  font-size: 11.5px;
+  display: flex;
+  justify-content: flex-end;
+}
+.fn-popover-foot a {
+  color: var(--accent-2);
+  text-decoration: none;
+}
+.fn-popover-foot a:hover {
+  text-decoration: underline;
+}
+
+.endnotes {
+  margin-top: 42px;
+  padding-top: 18px;
+  border-top: 3px double var(--rule-strong);
+  font-family: var(--font-ui);
+}
+.endnotes-title {
+  margin: 0 0 14px;
+  font-family: var(--font-title);
+  font-size: 16px;
+  color: var(--accent);
+  letter-spacing: 0.06em;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.endnotes-sub {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+.endnotes-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.endnotes-list li {
+  padding: 10px 14px;
+  background: rgba(139, 43, 34, 0.03);
+  border-left: 2px solid var(--rule-strong);
+  font-size: calc(13.5px * var(--font-scale));
+  line-height: 1.8;
+  color: var(--ink-muted);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.endnotes-list li:target {
+  background: rgba(139, 43, 34, 0.09);
+  border-left-color: var(--accent);
+  color: var(--ink);
+}
+[data-mode="dark"] .endnotes-list li:target {
+  background: rgba(199, 98, 84, 0.14);
+}
+.endnotes-list strong {
+  color: var(--ink);
+}
+.endnotes-list p {
+  margin: 0 0 6px;
+}
+.endnotes-list p:last-child {
+  margin-bottom: 0;
+}
+.endnote-back {
+  margin-left: 6px;
+  font-size: 12px;
+  color: var(--accent-2);
+  text-decoration: none;
+}
+.endnote-back:hover {
+  text-decoration: underline;
+}
+
 @media print {
   .reader-bar,
   .site-nav,
+  .site-tools,
   .theme-btn,
   .floating-outline,
   .feed-density-bar,
-  .feed-summary-toggle { display: none !important; }
+  .feed-summary-toggle,
+  .sidenote-layer,
+  .fn-popover { display: none !important; }
   body { background: #fff; color: #000; }
 }

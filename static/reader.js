@@ -48,6 +48,7 @@
       }
     });
     try { localStorage.setItem(KEY_FONT_STEP, String(clamped)); } catch (_) {}
+    if (typeof layoutSidenotes === "function") requestAnimationFrame(layoutSidenotes);
     return clamped;
   }
 
@@ -187,6 +188,7 @@
 
   function computeDockMode() {
     if (!outlineEl) return "floating";
+    if (root.getAttribute("data-sidenotes") === "active") return "floating";
     const main = document.querySelector("main.container, main.container-wide");
     if (!main || window.innerWidth < 1120) return "floating";
     const rect = main.getBoundingClientRect();
@@ -240,6 +242,7 @@
     try { localStorage.setItem(KEY_OUTLINE_PINNED, outlinePinned ? "true" : "false"); } catch (_) {}
     syncPinUI();
     setOutlineExpanded(outlinePinned);
+    if (typeof layoutSidenotes === "function") requestAnimationFrame(layoutSidenotes);
   }
 
   function scheduleHoverClose() {
@@ -532,6 +535,7 @@
         widthRaf = requestAnimationFrame(() => {
           root.style.setProperty("--page-w", pendingRem + "rem");
           try { localStorage.setItem(KEY_WIDTH, String(pendingRem)); } catch (_) {}
+          if (typeof layoutSidenotes === "function") layoutSidenotes();
           syncOutlineDock();
           refreshSummaryToggles();
           widthRaf = null;
@@ -549,6 +553,7 @@
       try { localStorage.removeItem(KEY_WIDTH); } catch (_) {}
       root.style.removeProperty("--page-w");
       syncWidthUI(DEFAULT_WIDTH_REM);
+      if (typeof layoutSidenotes === "function") layoutSidenotes();
       syncOutlineDock();
       refreshSummaryToggles();
     });
@@ -558,6 +563,7 @@
     showEn = !showEn;
     applyShowEn(showEn);
     try { localStorage.setItem(KEY_EN, showEn ? "true" : "false"); } catch (_) {}
+    if (typeof layoutSidenotes === "function") requestAnimationFrame(layoutSidenotes);
   }
 
   function toggleMode() {
@@ -761,8 +767,221 @@
     }
   });
 
+  /* ---- Scheme B: Margin Sidenotes (Wide) + Popover Footnotes (Narrow/Pinned Outline) ---- */
+  const sidenoteLayer = document.querySelector("[data-sidenote-layer]");
+  const fnRefs = Array.from(document.querySelectorAll(".fn-ref[data-fn]"));
+  const fnPops = new Map();
+  const fnSidenotes = new Map();
+  const supportsCssAnchor = Boolean(
+    window.CSS && typeof CSS.supports === "function" && CSS.supports("position-area: block-end")
+  );
+  let fnCloseTimer = null;
+  let fnPinnedId = null;
+
+  function setFnHighlight(fnId, active) {
+    const btn = document.getElementById("ref-fn-" + fnId);
+    const card = fnSidenotes.get(fnId);
+    if (btn) btn.classList.toggle("is-active", active);
+    if (card) card.classList.toggle("is-highlighted", active);
+  }
+
+  function closeAllFnPopovers(exceptId) {
+    fnPops.forEach((pop, id) => {
+      if (id !== exceptId && typeof pop.hidePopover === "function" && pop.matches(":popover-open")) {
+        pop.hidePopover();
+      }
+    });
+  }
+
+  function positionFnPopoverFallback(btn, pop) {
+    if (supportsCssAnchor) return;
+    const rect = btn.getBoundingClientRect();
+    const pad = 12;
+    pop.style.position = "fixed";
+    pop.style.margin = "0";
+    pop.style.inset = "auto";
+    const popW = Math.min(372, window.innerWidth - pad * 2);
+    const popH = pop.offsetHeight || 160;
+    const left = Math.min(Math.max(pad, rect.left - 12), window.innerWidth - popW - pad);
+    let top = rect.bottom + 8;
+    if (top + popH > window.innerHeight - pad && rect.top - popH - 8 > pad) {
+      top = rect.top - popH - 8;
+    }
+    pop.style.left = left + "px";
+    pop.style.top = top + "px";
+  }
+
+  function layoutSidenotes() {
+    if (!sidenoteLayer || !fnRefs.length) {
+      root.removeAttribute("data-sidenotes");
+      return;
+    }
+    const container = document.querySelector("main.container");
+    const bodyEl = sidenoteLayer.parentElement;
+    if (!container || !bodyEl) {
+      root.removeAttribute("data-sidenotes");
+      return;
+    }
+    const remPx = parseFloat(getComputedStyle(root).fontSize) || 16;
+    const contentW = container.getBoundingClientRect().width;
+    const sidenotePx = 15.5 * remPx;
+    const gapPx = 2 * remPx;
+    const rightReserve = 60;
+    const leftReserve = 24;
+    const canShow =
+      !outlinePinned &&
+      window.innerWidth >= contentW + gapPx + sidenotePx + rightReserve + leftReserve;
+
+    if (canShow) {
+      root.setAttribute("data-sidenotes", "active");
+      closeAllFnPopovers(null);
+      fnPinnedId = null;
+      const bodyRect = bodyEl.getBoundingClientRect();
+      let minNextTop = 0;
+      fnRefs.forEach((btn) => {
+        const id = btn.getAttribute("data-fn");
+        const card = id ? fnSidenotes.get(id) : null;
+        if (!card) return;
+        const btnRect = btn.getBoundingClientRect();
+        const desiredTop = Math.max(0, btnRect.top - bodyRect.top - 4);
+        const top = Math.max(desiredTop, minNextTop);
+        card.style.top = top + "px";
+        minNextTop = top + card.offsetHeight + 14;
+      });
+    } else {
+      root.removeAttribute("data-sidenotes");
+    }
+  }
+
+  if (fnRefs.length) {
+    document.querySelectorAll("[data-sidenote-for]").forEach((card) => {
+      const id = card.getAttribute("data-sidenote-for");
+      if (!id) return;
+      fnSidenotes.set(id, card);
+      card.addEventListener("mouseenter", () => setFnHighlight(id, true));
+      card.addEventListener("mouseleave", () => setFnHighlight(id, false));
+    });
+
+    fnRefs.forEach((btn) => {
+      const id = btn.getAttribute("data-fn");
+      if (!id) return;
+      const pop = document.getElementById("pop-fn-" + id);
+      if (pop) {
+        fnPops.set(id, pop);
+        if (supportsCssAnchor) {
+          const anchorName = "--fn-anchor-" + id;
+          btn.style.anchorName = anchorName;
+          pop.style.positionAnchor = anchorName;
+          pop.classList.add("use-css-anchor");
+        }
+        pop.addEventListener("mouseenter", () => {
+          if (fnCloseTimer !== null) { clearTimeout(fnCloseTimer); fnCloseTimer = null; }
+        });
+        pop.addEventListener("mouseleave", () => {
+          if (fnPinnedId === id) return;
+          fnCloseTimer = setTimeout(() => {
+            if (fnPinnedId !== id && typeof pop.hidePopover === "function" && pop.matches(":popover-open")) {
+              pop.hidePopover();
+            }
+          }, 180);
+        });
+        pop.querySelectorAll("[data-fn-close]").forEach((closeBtn) => {
+          closeBtn.addEventListener("click", () => {
+            fnPinnedId = null;
+            if (typeof pop.hidePopover === "function" && pop.matches(":popover-open")) {
+              pop.hidePopover();
+            }
+          });
+        });
+        pop.querySelectorAll("[data-jump-endnote]").forEach((a) => {
+          a.addEventListener("click", () => {
+            fnPinnedId = null;
+            if (typeof pop.hidePopover === "function" && pop.matches(":popover-open")) {
+              pop.hidePopover();
+            }
+          });
+        });
+      }
+
+      btn.addEventListener("mouseenter", () => {
+        setFnHighlight(id, true);
+        if (!supportsHover || root.getAttribute("data-sidenotes") === "active" || !pop) return;
+        if (fnCloseTimer !== null) { clearTimeout(fnCloseTimer); fnCloseTimer = null; }
+        closeAllFnPopovers(id);
+        if (typeof pop.showPopover === "function" && !pop.matches(":popover-open")) {
+          pop.showPopover();
+          positionFnPopoverFallback(btn, pop);
+        }
+      });
+
+      btn.addEventListener("mouseleave", () => {
+        setFnHighlight(id, false);
+        if (!pop || fnPinnedId === id) return;
+        fnCloseTimer = setTimeout(() => {
+          if (fnPinnedId !== id && typeof pop.hidePopover === "function" && pop.matches(":popover-open")) {
+            pop.hidePopover();
+          }
+        }, 180);
+      });
+
+      btn.addEventListener("focus", () => setFnHighlight(id, true));
+      btn.addEventListener("blur", () => setFnHighlight(id, false));
+
+      btn.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        if (root.getAttribute("data-sidenotes") === "active") {
+          const card = fnSidenotes.get(id);
+          if (card) {
+            setFnHighlight(id, true);
+            card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            setTimeout(() => setFnHighlight(id, false), 1400);
+          }
+          return;
+        }
+        if (!pop || typeof pop.showPopover !== "function") {
+          const endnote = document.getElementById("note-" + id);
+          if (endnote) endnote.scrollIntoView({ behavior: "smooth", block: "center" });
+          return;
+        }
+        if (pop.matches(":popover-open") && fnPinnedId === id) {
+          fnPinnedId = null;
+          pop.hidePopover();
+        } else {
+          fnPinnedId = id;
+          closeAllFnPopovers(id);
+          if (!pop.matches(":popover-open")) pop.showPopover();
+          positionFnPopoverFallback(btn, pop);
+        }
+      });
+    });
+
+    // Keep aria-expanded synced via capturing toggle listener on document
+    document.addEventListener("toggle", (ev) => {
+      const pop = ev.target;
+      if (!(pop instanceof HTMLElement)) return;
+      const id = pop.getAttribute("data-fn-pop");
+      if (!id) return;
+      const btn = document.getElementById("ref-fn-" + id);
+      const isOpen = ev.newState === "open";
+      if (btn) btn.setAttribute("aria-expanded", String(isOpen));
+      if (!isOpen && fnPinnedId === id) fnPinnedId = null;
+    }, true);
+
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => {
+        layoutSidenotes();
+        syncOutlineDock();
+      });
+    }
+    requestAnimationFrame(() => {
+      layoutSidenotes();
+      syncOutlineDock();
+    });
+  }
+
   window.addEventListener("resize", () => {
     closeWidthDropdown(false);
+    layoutSidenotes();
     syncOutlineDock();
     refreshSummaryToggles();
   });
