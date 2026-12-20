@@ -1,173 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" role="img" aria-labelledby="sextantTitle sextantDesc">
-  <title id="sextantTitle">六分仪二次反射光学原理与人工地平仪测 2h 示意图</title>
-  <desc id="sextantDesc">左图展示六分仪动镜、半反半透水平镜、望远镜与 60 度刻度弧如何利用二次反射定律测量高达 120 度的仰角；右图展示南极雪原无海平线时，人工地平仪如何将太阳高度角加倍为 2h 供六分仪精确测定。</desc>
-
-  <defs>
-    <marker id="arr-sun" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8B2B22" />
-    </marker>
-    <marker id="arr-hor" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2E464B" />
-    </marker>
-  </defs>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 972" width="664" height="972" role="img" aria-labelledby="title description">
+  <title id="title">六分仪测角与人工地平仪测高</title>
+  <desc id="description">上图用夹角十五度的两面镜子改变光线方向三十度。下图中太阳中心与水平镜面所成虚像的夹角是视高度的两倍。观测前须按仪器说明保护两路光。</desc>
   <style>
-    .bg { fill: #F4EFE2; }
-    .panel { fill: #EFE9DC; stroke: #8A7C68; stroke-width: 1.2; }
-    .heading { font-family: "Songti SC", "Noto Serif SC", "STSong", serif; font-size: 17px; font-weight: 700; fill: #221E1A; }
-    .subhead { font-family: "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 12px; fill: #5F564A; }
-    .label { font-family: "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 12.5px; font-weight: 600; fill: #221E1A; }
-    .label-red { font-family: "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 12.5px; font-weight: 700; fill: #8B2B22; }
-    .label-teal { font-family: "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 12.5px; font-weight: 600; fill: #2E464B; }
-    .note { font-family: "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 11.5px; fill: #5F564A; }
-    .formula-box { fill: #E5DEC9; stroke: #8B2B22; stroke-width: 1; }
-    .formula { font-family: "Songti SC", "Noto Serif SC", serif; font-size: 13px; font-weight: 700; fill: #8B2B22; }
-    .frame { fill: none; stroke: #5F564A; stroke-width: 2.2; }
-    .arc-scale { fill: none; stroke: #221E1A; stroke-width: 3; }
-    .mirror-idx { stroke: #221E1A; stroke-width: 4; stroke-linecap: round; }
-    .mirror-hor-silver { stroke: #2E464B; stroke-width: 4; stroke-linecap: round; }
-    .mirror-hor-clear { stroke: #7EA0A6; stroke-width: 2; stroke-dasharray: 4 3; stroke-linecap: round; }
-    .ray-sun { fill: none; stroke: #8B2B22; stroke-width: 2.2; }
-    .ray-hor { fill: none; stroke: #2E464B; stroke-width: 1.8; stroke-dasharray: 6 4; }
-    .guide { fill: none; stroke: #8A7C68; stroke-width: 1; stroke-dasharray: 3 3; }
-    .snow { fill: #E5DEC9; stroke: #8A7C68; stroke-width: 1.2; }
+    text { font-family: "Songti SC", "Noto Serif SC", serif; fill: #221E1A; font-size: 17px; }
+    .title { font-size: 23px; font-weight: 700; }
+    .red { fill: #8B2B22; font-weight: 700; }
+    .teal { fill: #254C50; font-weight: 700; }
+    .note { fill: #554938; font-size: 15px; }
+    .sun { stroke: #962F21; stroke-width: 2.6; fill: none; }
+    .guide { stroke: #8A7A63; stroke-dasharray: 6 4; stroke-width: 1.4; fill: none; }
+    .frame { stroke: #807363; stroke-width: 2; fill: none; }
+    .glass { stroke: #254C50; stroke-width: 6; stroke-linecap: round; }
   </style>
+  <rect width="664" height="972" fill="#F4EFE2"/>
+  <rect x="10" y="10" width="644" height="952" fill="none" stroke="#8A7A63" stroke-width="1.4"/>
+  <rect x="15" y="15" width="634" height="942" fill="none" stroke="#8A7A63" stroke-width="0.7"/>
 
-  <!-- Outer Canvas -->
-  <rect class="bg" x="0" y="0" width="920" height="460" />
+  <text class="title" x="38" y="53">一　两次反射，测出两束光的夹角</text>
+  <text class="note" x="39" y="82">测日时，先按仪器说明为两路日光配置合适的滤光防护。</text>
+  <path d="M38 97 H626" stroke="#C5B89E"/>
 
-  <!-- ==================== LEFT PANEL: DOUBLE REFLECTION ==================== -->
-  <rect class="panel" x="18" y="18" width="460" height="424" rx="4" />
-  <text class="heading" x="36" y="46">一、六分仪二次反射光路（Double Reflection）</text>
-  <text class="subhead" x="36" y="66">动镜旋转角度 α，入射光线偏转 2α：60° 扇形弧可测 120° 仰角</text>
+  <!-- Screen angles of the three rays: 30°, 120°, 0°. Mirror lines: 75°, 60°. -->
+  <path class="frame" d="M220.5 386.803 L322 211 L423.5 386.803"/>
+  <path d="M220.5 386.803 A203 203 0 0 0 423.5 386.803" fill="none" stroke="#40382E" stroke-width="5"/>
+  <path class="frame" d="M405.26 389.54 L407.79 394.98 M388.01 392.36 L391.43 401.76 M372.99 401.29 L374.54 407.08 M355.51 401.07 L357.25 410.92 M339.17 407.25 L339.69 413.23 M322 404 V414 M304.83 407.25 L304.31 413.23 M288.49 401.07 L286.75 410.92 M271.01 401.29 L269.46 407.08 M255.99 392.36 L252.57 401.76 M238.74 389.54 L236.21 394.98"/>
+  <line x1="322" y1="211" x2="374.54" y2="407.08" stroke="#574632" stroke-width="5"/>
+  <circle cx="374.54" cy="407.08" r="5.5" fill="#962F21"/>
+  <text class="note" x="211" y="403" text-anchor="end">120°</text>
+  <text class="note" x="432" y="400">0°</text>
+  <text class="red" x="378" y="434" text-anchor="middle">30°</text>
+  <text class="note" x="194" y="430">刻度已按两倍标定</text>
 
-  <!-- Sun in top-left -->
-  <g transform="translate(88, 114)">
-    <circle cx="0" cy="0" r="14" fill="#C76254" opacity="0.22" />
-    <circle cx="0" cy="0" r="9" fill="#8B2B22" />
-    <line x1="0" y1="-18" x2="0" y2="-13" stroke="#8B2B22" stroke-width="1.6" />
-    <line x1="0" y1="13" x2="0" y2="18" stroke="#8B2B22" stroke-width="1.6" />
-    <line x1="-18" y1="0" x2="-13" y2="0" stroke="#8B2B22" stroke-width="1.6" />
-    <line x1="13" y1="0" x2="18" y2="0" stroke="#8B2B22" stroke-width="1.6" />
-    <line x1="-12" y1="-12" x2="-9" y2="-9" stroke="#8B2B22" stroke-width="1.4" />
-    <line x1="9" y1="9" x2="12" y2="12" stroke="#8B2B22" stroke-width="1.4" />
-    <line x1="-12" y1="12" x2="-9" y2="9" stroke="#8B2B22" stroke-width="1.4" />
-    <line x1="9" y1="-9" x2="12" y2="-12" stroke="#8B2B22" stroke-width="1.4" />
-  </g>
-  <text class="label-red" x="56" y="92">太阳 / 天体</text>
+  <line id="incoming" class="sun" x1="166" y1="120.933" x2="322" y2="211"/>
+  <line id="between" class="sun" x1="322" y1="211" x2="256" y2="325.315"/>
+  <line id="outgoing" class="sun" x1="256" y1="325.315" x2="498" y2="325.315"/>
+  <path fill="#962F21" d="M241 164.235 l-14 -2.3 5 -8.66 Z M288 269.89 l2.17 -13.76 8.66 5 Z M454 325.315 l-13 -5 v10 Z"/>
+  <circle cx="166" cy="120.933" r="11" fill="#B84B26" stroke="#8B2B22"/>
+  <text class="red" x="65" y="127">太阳光</text>
+  <line class="guide" x1="274" y1="127.86" x2="322" y2="211"/>
+  <line id="index-mirror" class="glass" x1="315.53" y1="186.852" x2="328.47" y2="235.148"/>
+  <path d="M297 167.699 A50 50 0 0 1 309.059 162.704" fill="none" stroke="#962F21" stroke-width="2"/>
+  <path class="guide" d="M320 149 L365 128 H395"/>
+  <text class="red" x="294" y="154">α</text>
+  <text class="note" x="404" y="133">虚线平行于水平镜</text>
+  <text class="teal" x="353" y="205">指标镜</text>
+  <text class="note" x="353" y="229">与水平镜的夹角 α = 15°</text>
+  <path class="guide" d="M339 277 H396"/>
+  <text class="note" x="402" y="282">指标臂</text>
 
-  <!-- Sextant frame (60 deg sector centered at Index Mirror pivot I=(246, 178)) -->
-  <!-- Two radii from I=(246,178), radius R=172, angles 60deg to 120deg below horizontal -->
-  <!-- Left leg: angle 120deg (x=246-86=160, y=178+149=327); Right leg: angle 60deg (x=246+86=332, y=178+149=327) -->
-  <path class="frame" d="M 246 178 L 160 327 M 246 178 L 332 327" />
-  <path class="arc-scale" d="M 152 322 A 174 174 0 0 0 340 322" />
-  <!-- Scale tick marks along bottom arc -->
-  <g stroke="#5F564A" stroke-width="1.2">
-    <line x1="168" y1="329" x2="173" y2="321" />
-    <line x1="196" y1="341" x2="199" y2="332" />
-    <line x1="224" y1="348" x2="225" y2="339" />
-    <line x1="252" y1="350" x2="252" y2="341" />
-    <line x1="280" y1="347" x2="278" y2="338" />
-    <line x1="308" y1="338" x2="304" y2="330" />
-    <line x1="328" y1="328" x2="322" y2="321" />
-  </g>
-  <!-- Movable Index Arm pivoted at I=(246,178) pointing to ~102 deg (x=210, y=344) -->
-  <line x1="246" y1="178" x2="210" y2="345" stroke="#8B2B22" stroke-width="3" />
-  <circle cx="246" cy="178" r="5" fill="#EFE9DC" stroke="#221E1A" stroke-width="2" />
-  <!-- Vernier clamp at bottom of index arm -->
-  <rect x="200" y="335" width="22" height="14" rx="2" fill="#8B2B22" />
+  <line id="horizon-mirror" class="glass" x1="238" y1="294.138" x2="261" y2="333.976"/>
+  <line x1="261" y1="333.976" x2="275" y2="358.224" stroke="#55878A" stroke-width="4" stroke-dasharray="3 3"/>
+  <line x1="48" y1="347" x2="498" y2="347" stroke="#254C50" stroke-width="2.2" stroke-dasharray="7 3"/>
+  <path fill="#254C50" d="M454 347 l-13 -5 v10 Z"/>
+  <path class="guide" d="M155 269 H210 L239 303"/>
+  <text class="teal" x="64" y="274">水平镜</text>
+  <text class="note" x="63" y="303">镀银处反射日光</text>
+  <text class="teal" x="64" y="374">地平线直射光</text>
+  <text class="note" x="64" y="395">穿过透明部分</text>
+  <rect x="500" y="316" width="77" height="40" rx="3" fill="#254C50"/>
+  <rect x="577" y="322" width="19" height="28" fill="#51483A"/>
+  <text class="teal" x="510" y="304">望远镜</text>
+  <text class="note" x="486" y="382">两束光方向相同</text>
+  <rect x="36" y="449" width="592" height="45" fill="#E9E1CF"/>
+  <text class="red" x="332" y="478" text-anchor="middle">两束入射光的夹角为 2α。60° 的刻度弧可测 120° 的夹角。</text>
 
-  <!-- Index Mirror (动镜) at I=(246,178), tilted slightly -->
-  <line class="mirror-idx" x1="231" y1="163" x2="261" y2="193" />
-  <text class="label" x="266" y="168">① 动镜（Index Mirror）</text>
-  <text class="note" x="266" y="184">随指标臂同步转动</text>
-
-  <!-- Horizon Glass (水平镜) fixed at H=(188, 260), half silvered / half clear -->
-  <line class="mirror-hor-silver" x1="178" y1="247" x2="188" y2="260" />
-  <line class="mirror-hor-clear" x1="188" y1="260" x2="198" y2="273" />
-
-  <!-- Horizon direct sightline (left to right through clear half of Horizon Glass into Telescope) -->
-  <line class="ray-hor" x1="42" y1="260" x2="352" y2="260" marker-end="url(#arr-hor)" />
-  <text class="label-teal" x="34" y="250">海平线直视光</text>
-  <text class="note" x="34" y="276">穿透水平镜透明半面</text>
-
-  <!-- Reflected Sun Ray: Sun (98,118) -> Index Mirror I(246,178) -> Horizon Glass H(188,260) -> Eye(352,260) -->
-  <line class="ray-sun" x1="104" y1="121" x2="241" y2="176" marker-end="url(#arr-sun)" />
-  <line class="ray-sun" x1="244" y1="181" x2="192" y2="254" marker-end="url(#arr-sun)" />
-  <line class="ray-sun" x1="190" y1="257" x2="352" y2="257" marker-end="url(#arr-sun)" />
-
-  <!-- Telescope / Eyepiece on right -->
-  <rect x="358" y="248" width="54" height="22" rx="3" fill="#2E464B" />
-  <rect x="412" y="252" width="12" height="14" rx="2" fill="#5F564A" />
-  <text class="label" x="352" y="238">③ 望远镜与目镜</text>
-  <text class="note" x="348" y="286">天体与地平线</text>
-  <text class="note" x="348" y="301">在此叠合重合</text>
-
-  <!-- Label for Horizon Glass -->
-  <text class="label-teal" x="36" y="310">② 水平镜（半反半透）</text>
-  <line class="guide" x1="158" y1="305" x2="184" y2="268" />
-
-  <!-- Label for 60 deg arc & vernier -->
-  <text class="label" x="248" y="372" text-anchor="middle">④ 60° 刻度弧（1/6 圆周）与游标</text>
-  <text class="note" x="248" y="388" text-anchor="middle">刻盘已直接标为 0° 至 120° 读数</text>
-
-  <!-- Bottom summary formula box -->
-  <rect class="formula-box" x="36" y="400" width="424" height="30" rx="3" />
-  <text class="formula" x="248" y="420" text-anchor="middle">光学定律：两镜夹角 = α → 天体高度角 h = 2α（抵消晃动）</text>
-
-  <!-- ==================== RIGHT PANEL: ARTIFICIAL HORIZON ==================== -->
-  <rect class="panel" x="494" y="18" width="408" height="424" rx="4" />
-  <text class="heading" x="512" y="46">二、南极雪原：人工地平仪测 2h</text>
-  <text class="subhead" x="512" y="66">高原无水天线时，用绝对水平反射镜将高度角加倍测量</text>
-
-  <!-- Snow ground -->
-  <path class="snow" d="M 512 320 L 884 320 L 884 368 L 512 368 Z" />
-  <text class="note" x="698" y="359" text-anchor="middle">海拔约 3,000 米的南极雪原（冰面起伏，无可靠水天线）</text>
-
-  <!-- Mercury / Black-glass Artificial Horizon tray centered at M=(690, 318) -->
-  <rect x="634" y="312" width="112" height="10" rx="2" fill="#2E464B" />
-  <line x1="640" y1="312" x2="740" y2="312" stroke="#7EA0A6" stroke-width="3" />
-  <text class="label-teal" x="698" y="340" text-anchor="middle">人工地平仪（水银槽 / 调平黑玻璃镜）</text>
-
-  <!-- Horizontal reference line through observer's sextant S=(818, 210) -->
-  <line class="guide" x1="524" y1="210" x2="872" y2="210" />
-  <text class="note" x="524" y="204">水平参考线</text>
-
-  <!-- Parallel incoming sun rays at exact symmetric slope dy/dx = 102/128 -->
-  <!-- Ray 1: direct to Sextant S=(818,210) from top-left (690, 108) -->
-  <line class="ray-sun" x1="690" y1="108" x2="813" y2="206" marker-end="url(#arr-sun)" />
-  <text class="label-red" x="614" y="102">平行太阳光线（真太阳）</text>
-
-  <!-- Ray 2: parallel to Ray 1, hits Artificial Horizon M=(690,312) from (562, 210) -->
-  <line class="ray-sun" x1="562" y1="210" x2="686" y2="309" marker-end="url(#arr-sun)" />
-  <line class="ray-sun" x1="692" y1="310" x2="814" y2="213" marker-end="url(#arr-sun)" />
-  <text class="label-red" x="518" y="184">射向镜面的太阳光</text>
-
-  <text class="note" x="760" y="290">镜中反射光</text>
-  <text class="note" x="760" y="305">（俯角 = h）</text>
-
-  <!-- Angle arcs at M=(690,312) showing h on both sides -->
-  <path fill="none" stroke="#8B2B22" stroke-width="1.6" d="M 656 312 A 34 34 0 0 1 664 291" />
-  <text class="label-red" x="642" y="298">h</text>
-  <path fill="none" stroke="#8B2B22" stroke-width="1.6" d="M 724 312 A 34 34 0 0 0 716 291" />
-  <text class="label-red" x="726" y="298">h</text>
-
-  <!-- Angle arc at Sextant S=(818,210) showing upper h + lower h = 2h! -->
-  <path fill="none" stroke="#8B2B22" stroke-width="2" d="M 774 175 A 56 56 0 0 0 774 245" />
-  <text class="label-red" x="748" y="196">h</text>
-  <text class="label-red" x="748" y="232">h</text>
-  <rect x="692" y="199" width="54" height="20" rx="2" fill="#EFE9DC" />
-  <text class="label-red" x="719" y="214" text-anchor="middle">夹角 2h</text>
-
-  <!-- Sextant / Observer icon at S=(818, 210) -->
-  <circle cx="818" cy="210" r="10" fill="#2E464B" />
-  <circle cx="818" cy="210" r="4" fill="#F4EFE2" />
-  <text class="label" x="836" y="186" text-anchor="middle">观测者</text>
-  <text class="note" x="844" y="236" text-anchor="middle">持六分仪使</text>
-  <text class="note" x="844" y="251" text-anchor="middle">两太阳重合</text>
-
-  <!-- Bottom summary formula box -->
-  <rect class="formula-box" x="512" y="382" width="372" height="48" rx="3" />
-  <text class="formula" x="698" y="403" text-anchor="middle">六分仪实测夹角 = 2h（精度加倍，无需海天线）</text>
-  <text class="note" x="698" y="421" text-anchor="middle">读数除以 2 → 扣除大气折射与太阳视半径修正 → 精确高度角 h</text>
+  <text class="title" x="38" y="541">二　用人工地平仪测太阳高度</text>
+  <text class="note" x="39" y="569">图中 h 为太阳中心的视高度。水平镜面把太阳的像映在水平线下方。</text>
+  <path d="M38 584 H626" stroke="#C5B89E"/>
+  <!-- Both incident rays have the same direction. Their inclination is h, not 2h. -->
+  <line class="guide" x1="49" y1="699" x2="609" y2="699"/>
+  <line id="direct" class="sun" x1="356" y1="600" x2="536" y2="699"/>
+  <line id="incident" class="sun" x1="116" y1="699" x2="326" y2="814.5"/>
+  <line id="reflected" class="sun" x1="326" y1="814.5" x2="536" y2="699"/>
+  <path fill="#962F21" d="M440 646.2 l-13.8 -1.9 4.8 -8.8 Z M200 745.2 l-13.8 -1.9 4.8 -8.8 Z M441 751.25 l-13.8 1.9 4.8 8.8 Z"/>
+  <text class="red" x="168" y="631">来自太阳的平行光</text>
+  <text class="note" x="71" y="686">水平参考线</text>
+  <text class="red" x="413" y="783">镜面反射光</text>
+  <path d="M479.93 668.16 A64 64 0 0 0 479.93 729.84" fill="none" stroke="#962F21" stroke-width="2"/>
+  <text class="red" x="448" y="686">h</text>
+  <text class="red" x="448" y="728">h</text>
+  <circle cx="536" cy="699" r="8" fill="#254C50"/>
+  <text class="teal" x="555" y="687">六分仪</text>
+  <text class="red" x="550" y="725">夹角 2h</text>
+  <line id="level" x1="210" y1="814.5" x2="442" y2="814.5" stroke="#254C50" stroke-width="3"/>
+  <path d="M210 817 H442 L424 830 H228 Z" fill="#B0C0B7"/>
+  <path d="M270 814.5 A56 56 0 0 1 276.93 787.51 M382 814.5 A56 56 0 0 0 375.07 787.51" fill="none" stroke="#962F21" stroke-width="1.8"/>
+  <text class="red" x="248" y="805">h</text>
+  <text class="red" x="395" y="805">h</text>
+  <text class="teal" x="326" y="853" text-anchor="middle">人工地平仪的水平镜面</text>
+  <rect x="36" y="872" width="592" height="67" fill="#E9E1CF"/>
+  <text class="red" x="332" y="896" text-anchor="middle">读数加指标改正量后减半。下缘加视半径，上缘减视半径。</text>
+  <text class="note" x="332" y="923" text-anchor="middle">两像中心重合时无需改正视半径。求地心高度还要计入折射与视差。</text>
 </svg>

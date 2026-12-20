@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" role="img" aria-label="极点附近的太阳视运动与远征队从首站分三路探查示意图">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" role="img" aria-label="极点和近极地点的太阳视运动，三人分向探路与全队自首站移营至波尔海姆的示意">
   <rect x="0" y="0" width="980" height="420" fill="#EFE9DC"/>
   <rect x="12" y="12" width="956" height="396" fill="none" stroke="#8A7A63" stroke-width="1.4"/>
   <rect x="17" y="17" width="946" height="386" fill="none" stroke="#8A7A63" stroke-width="0.7"/>
@@ -16,26 +16,26 @@
 
   <!-- Horizon plane -->
   <ellipse cx="245" cy="306" rx="165" ry="30" fill="#E3DDD0" stroke="#2E464B" stroke-width="1.5"/>
-  <text x="245" y="328" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12" fill="#5F564A">南极高原雪面地平圈（四面皆正北）</text>
+  <text x="245" y="328" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12" fill="#5F564A">地平圈（在南极点，四面皆北）</text>
 
   <!-- Off-pole tilted dashed solar orbit (explicit path for universal rasterizer support) -->
   <path d="M 86 200 C 86 170, 404 134, 404 164 C 404 194, 86 230, 86 200 Z" fill="none" stroke="#7A6E5D" stroke-width="1.4" stroke-dasharray="6 4"/>
-  <text x="82" y="144" font-family="Songti SC, sans-serif" font-size="11.5" fill="#5F564A">虚线：偏离极点时太阳有高低起伏</text>
+  <text x="63" y="141" font-family="Songti SC, sans-serif" font-size="11.5" fill="#5F564A">虚线表示近极点的日高起伏</text>
 
   <!-- Constant-altitude solar circle at 90°S -->
   <ellipse cx="245" cy="182" rx="160" ry="26" fill="none" stroke="#8B2B22" stroke-width="2.2"/>
 
   <!-- Sun marker -->
-  <circle cx="403" cy="178" r="10" fill="#C2592B" stroke="#8B2B22" stroke-width="1.6"/>
-  <text x="85" y="229" text-anchor="start" font-family="Songti SC, sans-serif" font-size="12" fill="#8B2B22" font-weight="700">实线为极点处的理想轨迹</text>
+  <circle cx="405" cy="182" r="10" fill="#C2592B" stroke="#8B2B22" stroke-width="1.6"/>
+  <text x="85" y="229" text-anchor="start" font-family="Songti SC, sans-serif" font-size="12" fill="#8B2B22" font-weight="700">实线表示极点上的等高轨迹</text>
 
   <!-- Observer & sightline -->
   <circle cx="245" cy="306" r="5" fill="#8B2B22"/>
-  <line x1="245" y1="306" x2="403" y2="178" stroke="#8B2B22" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <path d="M 298 306 A 53 53 0 0 0 286 273" fill="none" stroke="#8B2B22" stroke-width="1.5"/>
+  <line x1="245" y1="306" x2="405" y2="182" stroke="#8B2B22" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <path d="M 298 306 A 53 53 0 0 0 286.9 273.5" fill="none" stroke="#8B2B22" stroke-width="1.5"/>
   <text x="308" y="294" font-family="Songti SC, sans-serif" font-size="12" fill="#8B2B22" font-weight="600">高度角 h</text>
 
-  <text x="245" y="376" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#221E1A">实际测日还须考虑一昼夜间太阳赤纬的变化</text>
+  <text x="245" y="366" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#221E1A">轨迹的倾斜已放大，实际测日还须考虑赤纬变化。</text>
 
   <!-- Center Divider -->
   <line x1="490" y1="78" x2="490" y2="385" stroke="#C5B89E" stroke-width="1" stroke-dasharray="4 4"/>
@@ -43,40 +43,39 @@
   <!-- ================= RIGHT PANEL ================= -->
   <text x="735" y="90" text-anchor="middle" font-family="Songti SC, Noto Serif SC, serif" font-size="15" font-weight="700" fill="#2E464B">（二）分三路探查与移营（1911 年 12 月 14 至 16 日）</text>
 
-  <!-- Three routes from the first camp, schematic only. -->
-  <line x1="735" y1="138" x2="735" y2="223" stroke="#2E464B" stroke-width="1.1" stroke-dasharray="4 4"/>
-  <line x1="625" y1="223" x2="845" y2="223" stroke="#2E464B" stroke-width="1.1" stroke-dasharray="4 4"/>
+  <!-- Schematic search directions, relative to the party's approach. -->
+  <path d="M714.259 124 V247.138 M592 247.138 H836" fill="none" stroke="#2E464B" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <circle cx="714.259" cy="124" r="4" fill="#2E464B"/>
+  <circle cx="592" cy="247.138" r="4" fill="#2E464B"/>
+  <circle cx="836" cy="247.138" r="4" fill="#2E464B"/>
+  <path d="M714.259 307 V262" fill="none" stroke="#2E464B" stroke-width="1.8"/>
+  <polygon points="714.259,255 709,266 719.5,266" fill="#2E464B"/>
+  <g font-family="Songti SC, Noto Serif SC, serif" font-size="13" fill="#2E464B">
+    <text x="726" y="129">前方</text>
+    <text x="577" y="252" text-anchor="end">左侧</text>
+    <text x="851" y="252">右侧</text>
+    <text x="704" y="303" text-anchor="end">来路</text>
+  </g>
 
-  <!-- Approach vector from bottom -->
-  <line x1="735" y1="308" x2="735" y2="233" stroke="#8B2B22" stroke-width="2"/>
-  <polygon points="735,227 730,237 740,237" fill="#8B2B22"/>
-
-  <text x="749" y="301" font-family="Songti SC, sans-serif" font-size="11.5" fill="#8B2B22">来路</text>
-
-  <!-- Dec 14-15 First camp -->
-  <circle cx="735" cy="223" r="5.5" fill="#2E464B"/>
-  <text x="746" y="248" text-anchor="start" font-family="Songti SC, sans-serif" font-size="11.5" font-weight="700" fill="#2E464B">首站约 89°54′S</text>
-
-  <!-- Advance 5.5 geographical miles to Polheim (Dec 16) -->
-  <line x1="735" y1="223" x2="720" y2="180" stroke="#8B2B22" stroke-width="1.6"/>
-  <circle cx="720" cy="180" r="5.5" fill="#8B2B22"/>
-  <text x="746" y="170" text-anchor="start" font-family="Songti SC, sans-serif" font-size="11.5" font-weight="700" fill="#8B2B22">波尔海姆约 89°58.5′S</text>
-
-  <!-- Geographic pole -->
-  <circle cx="711" cy="197" r="4" fill="none" stroke="#8B2B22" stroke-width="1.8"/>
-  <text x="703" y="201" text-anchor="end" font-family="Songti SC, sans-serif" font-size="11" fill="#8B2B22">90°S 真极点</text>
-
-  <!-- 3 ski runs of ~12.5 miles (20 km) -->
-  <circle cx="735" cy="138" r="4.5" fill="#2E464B"/>
-  <text x="735" y="126" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="11.5" fill="#2E464B" font-weight="600">前方约 20 公里</text>
-
-  <circle cx="625" cy="223" r="4.5" fill="#2E464B"/>
-  <text x="613" y="218" text-anchor="end" font-family="Songti SC, sans-serif" font-size="11.5" fill="#2E464B" font-weight="600">左向约 20 公里</text>
-
-  <circle cx="845" cy="223" r="4.5" fill="#2E464B"/>
-  <text x="857" y="218" text-anchor="start" font-family="Songti SC, sans-serif" font-size="11.5" fill="#2E464B" font-weight="600">右向约 20 公里</text>
-
-  <text x="735" y="345" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="11.5" fill="#5F564A">维斯廷、哈塞尔、比亚兰各行 12.5 英里（约 20 公里）插旗。</text>
-  <text x="735" y="365" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#221E1A">波尔海姆营地估距极点约 2.8 公里。</text>
-  <text x="735" y="384" text-anchor="middle" font-family="Songti SC, sans-serif" font-size="12.5" fill="#221E1A">若营址如所推，两人续行时距极点最近约 400 至 600 米。</text>
+  <!-- Centre the sketch at the Pole. For the two approximate fixes, use 14 px
+       per arcminute of colatitude and east longitude clockwise from the right.
+       Neither the plotted line nor the search axes represent surveyed tracks. -->
+  <line id="camp-move" x1="714.259" y1="247.138" x2="746.5" y2="184.187" stroke="#8B2B22" stroke-width="2.5"/>
+  <polygon points="735.3,206 726,215 735,219.5" fill="#8B2B22"/>
+  <circle id="first-camp" cx="714.259" cy="247.138" r="5.5" fill="#2E464B"/>
+  <circle id="polheim" cx="746.5" cy="184.187" r="5.5" fill="#8B2B22"/>
+  <circle id="south-pole" cx="736" cy="166" r="5" fill="#EFE9DC" stroke="#8B2B22" stroke-width="2"/>
+  <path d="M694 166 H729" stroke="#8B2B22" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <g font-family="Songti SC, Noto Serif SC, serif" font-size="14" font-weight="700">
+    <text x="686" y="170" text-anchor="end" fill="#8B2B22">南极点 90°S</text>
+    <text x="760" y="187" fill="#8B2B22">波尔海姆</text>
+    <text x="740" y="269" fill="#2E464B">首站</text>
+  </g>
+  <g font-family="Songti SC, Noto Serif SC, serif" font-size="12.5" fill="#5F564A">
+    <text x="760" y="205">约 89°58.5′S，60°E</text>
+    <text x="740" y="287">约 89°54′S，105°E</text>
+    <text x="735" y="337" text-anchor="middle">虚线为分路探查的方向，红线连接两处推定营址。</text>
+    <text x="735" y="358" text-anchor="middle">维斯廷、哈塞尔、比亚兰各向外走约 20 公里插旗。</text>
+    <text x="735" y="379" text-anchor="middle">波尔海姆距极点约 2.8 公里。图中未画次日两人的续行路线。</text>
+  </g>
 </svg>
