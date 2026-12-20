@@ -1003,7 +1003,14 @@ body.page-home .home-main {
 .toc-item.published a:hover { color: var(--accent); }
 .toc-item.pending {
   color: var(--ink-muted);
-  opacity: 0.56;
+}
+.feed-list .toc-item.pending {
+  padding-inline: 0;
+}
+.outline-link.pending {
+  font-weight: 400;
+  border-left-style: dotted;
+  border-left-color: var(--rule);
 }
 .toc-badge {
   font-size: 11.5px;
@@ -1349,6 +1356,39 @@ body.page-home .home-main {
   font-weight: 600;
   color: var(--ink);
 }
+@media screen and (max-width: 640px) {
+  .stack-table table, .stack-table tbody, .stack-table tr, .stack-table td {
+    display: block;
+  }
+  .stack-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .stack-table tr {
+    border-top: 1px solid var(--rule);
+    padding: 10px 0;
+  }
+  .prose .stack-table td {
+    border: 0;
+    padding: 2px 0;
+    overflow-wrap: anywhere;
+  }
+  .stack-table td:first-child {
+    color: var(--accent);
+    font-family: var(--font-title);
+    font-size: 1.14em;
+    font-weight: 600;
+  }
+  .stack-table td:not(:first-child)::before {
+    content: attr(data-label);
+    margin-right: .75em;
+    color: var(--ink-muted);
+    font-size: .9em;
+  }
+}
 
 /* ==========================================================================
    Pager, Backlinks & TOC Drawer
@@ -1676,7 +1716,7 @@ body.page-home .home-main {
   padding-left: 20px;
   font-size: 12.5px;
 }
-.outline-link:hover {
+a.outline-link:hover {
   color: var(--ink);
   background: var(--surface-soft);
   text-decoration: none;
