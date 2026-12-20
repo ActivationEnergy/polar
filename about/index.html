@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-mode="light" data-show-en="true" data-en-key="polar.showEn" data-feed-density="compact">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>关于 · 书探极地</title>
+  <meta name="description" content="关于书探极地" />
+  <link rel="canonical" href="https://activationenergy.github.io/polar/about/" />
+  <link rel="alternate" type="application/rss+xml" title="书探极地 RSS" href="/polar/rss.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/polar/static/style.css" />
+  <script>
+    (function () {
+      var r = document.documentElement;
+      try {
+        var m = localStorage.getItem("polar.mode");
+        if (m === "dark" || m === "light") {
+          r.setAttribute("data-mode", m);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          r.setAttribute("data-mode", "dark");
+        }
+        if (localStorage.getItem(r.getAttribute("data-en-key")) === "false") {
+          r.setAttribute("data-show-en", "false");
+        }
+        var d = localStorage.getItem("polar.feedDensity");
+        if (d === "titles" || d === "compact" || d === "full") {
+          r.setAttribute("data-feed-density", d);
+        }
+        var w = parseInt(localStorage.getItem("contentWidth") || "", 10);
+        if (Number.isInteger(w) && w >= 40 && w <= 90) {
+          r.style.setProperty("--page-w", w + "rem");
+        }
+        var s = parseInt(localStorage.getItem("polar.fontStep") || "", 10);
+        if (Number.isInteger(s) && s >= -2 && s <= 4) {
+          r.style.setProperty("--font-scale", (1 + s * 0.1).toFixed(2));
+        }
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body class="">
+  <div class="site-masthead">
+    
+    <header class="site-header">
+      <a class="brand" href="/polar/">
+        <span class="brand-seal">极地</span>
+        <span class="brand-name">书探极地</span>
+        <span class="brand-sub">POLAR ARCHIVES</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="/polar/" class="">书目</a>
+        <a href="/polar/latest/" class="">最新连载</a>
+        <a href="/polar/notes/" class="">极地考据</a>
+        <a href="/polar/about/" class="active">关于</a>
+        <div class="width-control">
+          <button type="button" id="content-width-toggle" class="icon-btn" data-dropdown-toggle="content-width" aria-label="调整页面宽度" title="调整页面宽度" aria-expanded="false" aria-haspopup="true" aria-controls="content-width-dropdown">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 12H3l3-3m0 6-3-3m11 0h7l-3-3m0 6 3-3M3 6V5a2 2 0 012-2h14a2 2 0 012 2v1M3 18v1a2 2 0 002 2h14a2 2 0 002-2v-1" />
+            </svg>
+          </button>
+          <div id="content-width-dropdown" class="width-dropdown" data-dropdown-menu="content-width" hidden>
+            <div class="width-dropdown-head">
+              <label for="content-width-range">页面宽度</label>
+              <output id="content-width-value" for="content-width-range">56rem</output>
+            </div>
+            <input id="content-width-range" class="width-range" type="range" min="40" max="90" step="1" value="56" aria-label="页面宽度" />
+            <button id="content-width-reset" class="width-reset-btn" type="button">恢复默认</button>
+          </div>
+        </div>
+        <button type="button" class="theme-btn" data-toggle-mode title="切换淡色/深色模式">深色</button>
+      </nav>
+    </header>
+  </div>
+  
+  <main class="container">
+  <div class="folio-head">
+    <div class="eyebrow"><span class="vol-badge">关于</span><span>缘起、体例与素材声明</span></div>
+    <h1 class="folio-title">关于「书探极地」</h1>
+    <p class="folio-en-sub">About Polar Archives</p>
+  </div>
+  <div class="prose">
+    <h2>缘起</h2>
+    <p>「书探极地」缘起于奥斯陆<a href="https://frammuseum.no/en/">弗拉姆博物馆（Fram Museum）</a>之行。一百多年前，罗尔德·阿蒙森（Roald Amundsen）并非凭一时孤勇征服南极，而是凭清晰的目标、过人的头脑、钢铁般的意志与旷日持久的精密筹备完成壮举。</p>
+    <p>当年找来阿蒙森的原著，本打算自己慢慢细读，结果一眨眼十几年过去，还没多少页。如今进入 AI 时代，索性借助 AI 翻译着读起来；独乐乐不如众乐乐，边看边整理分享出来，希望能让同样感兴趣的朋友看到。</p>
+
+    <h2>阅读体例</h2>
+    <ul>
+      <li><strong>中文在上、英文在下</strong>：每段中文译文之下紧附英文原典，以古籍双竖线与 <code>〔原文〕</code> 标识区隔。</li>
+      <li><strong>一键隐藏原文</strong>：点击阅读页顶栏的 <code>隐藏原文 / 显示原文</code> 按钮（或按键盘 <code>E</code> 键），即可在纯译文与中英对照之间自由切换，偏好自动记忆。</li>
+      <li><strong>极地考据</strong>：以现代白话解析极地天文定位、船体工程、装备营养与路线策略，涉及原著一手史料时同步提供中英双语对照。</li>
+    </ul>
+
+    <h2>版权与素材说明</h2>
+    <p>原著《南极》（<em>The South Pole</em>, 1912，A. G. Chater 英译本）已进入公有领域，底本采用阿德莱德大学电子书版本。站内历史照片与路线图均选自公有领域档案或 Wikimedia Commons（遵循各自 CC 许可并逐张注明来源）。中文译文、考据文章及原创示意图由 ActivationEnergy 撰写与绘制。</p>
+
+    <h2>更多入口与权威参考</h2>
+    <ul>
+      <li>挪威弗拉姆博物馆（Fram Museum, Oslo）：<a href="https://frammuseum.no/en/">官网</a> · <a href="https://frammuseum.no/en/polar-history/">挪威极地探索史</a> · <a href="https://frammuseum.no/en/polar-history/expeditions/the-third-fram-expedition-1910-1914/">第三次弗拉姆远征（1910–1914）</a></li>
+      <li>个人主站与博客：<a href="https://activationenergy.github.io/">Activation Energy</a></li>
+      <li>RSS 订阅：<a href="/polar/rss.xml">/polar/rss.xml</a></li>
+      <li>源码仓库：<a href="https://github.com/ActivationEnergy/polar">GitHub · ActivationEnergy/polar</a></li>
+    </ul>
+  </div>
+</main>
+
+  <footer class="site-footer">
+    <div>书探极地 · 以书为舟，探访百年极地征途</div>
+    <div class="footer-links">
+      <a href="https://activationenergy.github.io/">Activation Energy</a>
+      <a href="/polar/notes/">极地考据</a>
+      <a href="/polar/rss.xml">RSS</a>
+      <a href="/polar/about/">关于与版权</a>
+    </div>
+  </footer>
+  
+  <script src="/polar/static/reader.js" defer></script>
+</body>
+</html>

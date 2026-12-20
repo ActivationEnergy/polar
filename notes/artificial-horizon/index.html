@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-mode="light" data-show-en="true" data-en-key="polar.showEn" data-feed-density="compact">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>人工地平仪：无海天线时的天文测高与 2h 原理 · 极地考据 · 书探极地</title>
+  <meta name="description" content="解析陆地与南极冰原没有清晰海天线时，人工地平仪如何借水平反射面提供基准，为何六分仪直接测得的是两倍高度角 2h，以及水银槽、黑玻璃镜与挡风屋顶在极寒下的实战得失。" />
+  <link rel="canonical" href="https://activationenergy.github.io/polar/notes/artificial-horizon/" />
+  <link rel="alternate" type="application/rss+xml" title="书探极地 RSS" href="/polar/rss.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/polar/static/style.css" />
+  <script>
+    (function () {
+      var r = document.documentElement;
+      try {
+        var m = localStorage.getItem("polar.mode");
+        if (m === "dark" || m === "light") {
+          r.setAttribute("data-mode", m);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          r.setAttribute("data-mode", "dark");
+        }
+        if (localStorage.getItem(r.getAttribute("data-en-key")) === "false") {
+          r.setAttribute("data-show-en", "false");
+        }
+        var d = localStorage.getItem("polar.feedDensity");
+        if (d === "titles" || d === "compact" || d === "full") {
+          r.setAttribute("data-feed-density", d);
+        }
+        var w = parseInt(localStorage.getItem("contentWidth") || "", 10);
+        if (Number.isInteger(w) && w >= 40 && w <= 90) {
+          r.style.setProperty("--page-w", w + "rem");
+        }
+        var s = parseInt(localStorage.getItem("polar.fontStep") || "", 10);
+        if (Number.isInteger(s) && s >= -2 && s <= 4) {
+          r.style.setProperty("--font-scale", (1 + s * 0.1).toFixed(2));
+        }
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body class="">
+  <div class="site-masthead">
+    
+    <header class="site-header">
+      <a class="brand" href="/polar/">
+        <span class="brand-seal">极地</span>
+        <span class="brand-name">书探极地</span>
+        <span class="brand-sub">POLAR ARCHIVES</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="/polar/" class="">书目</a>
+        <a href="/polar/latest/" class="">最新连载</a>
+        <a href="/polar/notes/" class="active">极地考据</a>
+        <a href="/polar/about/" class="">关于</a>
+        <div class="width-control">
+          <button type="button" id="content-width-toggle" class="icon-btn" data-dropdown-toggle="content-width" aria-label="调整页面宽度" title="调整页面宽度" aria-expanded="false" aria-haspopup="true" aria-controls="content-width-dropdown">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 12H3l3-3m0 6-3-3m11 0h7l-3-3m0 6 3-3M3 6V5a2 2 0 012-2h14a2 2 0 012 2v1M3 18v1a2 2 0 002 2h14a2 2 0 002-2v-1" />
+            </svg>
+          </button>
+          <div id="content-width-dropdown" class="width-dropdown" data-dropdown-menu="content-width" hidden>
+            <div class="width-dropdown-head">
+              <label for="content-width-range">页面宽度</label>
+              <output id="content-width-value" for="content-width-range">56rem</output>
+            </div>
+            <input id="content-width-range" class="width-range" type="range" min="40" max="90" step="1" value="56" aria-label="页面宽度" />
+            <button id="content-width-reset" class="width-reset-btn" type="button">恢复默认</button>
+          </div>
+        </div>
+        <button type="button" class="theme-btn" data-toggle-mode title="切换淡色/深色模式">深色</button>
+      </nav>
+    </header>
+  </div>
+  <div class="reader-bar"><div class="reader-bar-inner"><div class="crumb"><a href="/polar/notes/">极地考据</a> › <strong>人工地平仪：无海天线时的天文测高与 2h 原理</strong></div><div class="reader-controls"><button type="button" class="ctrl-btn" data-font-step="-1" aria-label="缩小字号" title="缩小字号">A-</button><button type="button" class="ctrl-btn" data-font-step="1" aria-label="放大字号" title="放大字号">A+</button></div></div></div>
+  <main class="container">
+  <article>
+    <div class="folio-head">
+      <div class="eyebrow">
+        <span class="vol-badge">天文测绘</span>
+        <span>极地考据 · 2026-12-19</span>
+      </div>
+      <h1 class="folio-title">人工地平仪：无海天线时的天文测高与 2h 原理</h1>
+      <p class="folio-en-sub">Artificial Horizon: Measuring Altitude Without a Sea Horizon</p>
+    </div>
+
+    <div class="prose">
+      <p>在茫茫大洋上，海面与天空交界处形成一条锐利的<strong>海天线（sea horizon）</strong>，航海家手持六分仪（sextant）即可直接量出天体到海天线的仰角。但一旦登上内陆沙漠、荒原，或置身于被海雾、浮冰与起伏雪丘包围的南极高原，清晰可靠的海天线便不复存在。此时，要在静止的地面或冰面上进行精密天文测高，就必须请出六分仪的关键搭档——<strong>人工地平仪（artificial horizon）</strong>。</p>
+<h2 id="sec-1">一、为什么在冰原与内陆不能用自然地平线？</h2>
+<p>自然地平线在陆地和极地冰原上失效，主要有三方面原因：</p>
+<ol><li><strong>地形起伏与雪丘遮挡</strong>：陆地和南极冰盖并非光滑的海洋球面，远处绵延的雪岭、风蚀雪脊（sastrugi）或山脉会抬高视地平线，带来不可预知的角误差。</li><li><strong>白化天与海市蜃楼（异常大气折射）</strong>：极地冷空气贴近冰面，常形成强烈逆温层，致使远方冰面与天空融成一片乳白，或产生剧烈的上现蜃景，令视觉地平线上下漂移数个角分。</li><li><strong>无基准则无高度角</strong>：纬度每差 1 角分，地面位置就偏差 <strong>1 海里（约 1.852 公里）</strong>。缺少可靠水平基准，六分仪再精密也无从量起。</li></ol>
+<h2 id="sec-2">二、几何核心：为何测得的是 2h 而非 h？</h2>
+<p>传统陆用人工地平仪的本质，是一面在重力作用下严格水平的<strong>镜面</strong>（最经典的是盛满液态水银的浅槽，或经水准气泡精确调平的黑玻璃镜）。</p>
+<p>其光学几何极为简洁：</p>
+<ul><li>设空中太阳（或恒星）的真实视高度角为 <strong>h</strong>，即入射光线与水平面的夹角为 <strong>h</strong>。</li><li>根据光的反射定律（反射角等于入射角），光线射到水平镜面后向上反射进入观测者眼中；顺着反射光线反方向看去，镜中太阳倒影位于水平面<strong>下方 h 角处</strong>（即俯角为 <strong>h</strong>）。</li><li>因为天体距离地球极其遥远，直达观测者六分仪的太阳光线与射向人工地平仪镜面的太阳光线可视为严格<strong>平行</strong>。</li><li>观测者用六分仪的透明半面直视镜中的太阳倒影，同时转动指标臂，把空中太阳经两次反射“拉下来”与倒影贴合。此时，六分仪量出的正是“空中天体”与“镜中倒影”两束光之间的总夹角——恰好等于 <strong>h + h = 2h</strong>。</li></ul>
+<figure class="article-figure"><img src="/polar/notes/assets/sextant-optics-principle.svg" alt="六分仪二次反射光学原理（左）与南极雪原人工地平仪测 2h 几何原理（右）" loading="lazy" /><figcaption>六分仪二次反射光学原理（左）与南极雪原人工地平仪测 2h 几何原理（右）（书探极地原创矢量示意图）</figcaption></figure>
+<p>这种 2h 观测法有两个独特的工程特点：</p>
+<ul><li><strong>天然省去眼高差（Dip）</strong>：海上测高须扣除观测者站在甲板上的眼高差修正，而人工地平仪的镜面本身就是严格水平面，<strong>完全不需要眼高差修正</strong>；且由于读数被放大了一倍，六分仪本身的机械读数误差在除以 2 后也会<strong>减半</strong>。</li><li><strong>量程上限减半</strong>：普通六分仪最大刻度约 120°，因此配合人工地平仪只能测量高度角不超过约 <strong>60°</strong> 的天体（实际考虑镜槽尺寸与视角，常在 <strong>15° 至 55°</strong> 之间最舒适）。在南极高纬地区，盛夏太阳高度角终日只在 <strong>20° 至 24°</strong> 上下徘徊，<strong>2h 约为 40° 至 48°</strong>，恰巧落在六分仪最顺手、最精准的黄金量程区间内。</li></ul>
+<h2 id="sec-3">三、人工地平仪的主要类型</h2>
+<p>历史上用于航海测绘、内陆探险与极地远征的人工地平仪，大致分为三大类：</p>
+<div class="table-wrap"><table><thead><tr><th>类型</th><th>工作介质 / 结构</th><th>优点</th><th>局限与极地注意事项</th></tr></thead><tbody><tr><td><strong>水银人工地平仪</strong></td><td>浅金属槽盛液态水银，上覆屋脊形<strong>光学玻璃挡风罩（glass roof）</strong></td><td>在重力下自动绝对水平，无需人工调平；反射率极高，像质锐利；凝固点低至 <strong>−38.8 °C（华氏 −37.8 °F）</strong></td><td>沉重且水银有毒；极易受微风与脚步震动干扰起波纹；严寒低于 −39 °C 会冻结失效</td></tr><tr><td><strong>替代液体槽</strong></td><td>清水、重油、糖蜜（treacle / molasses）或黑墨水等粘稠液体</td><td>就地取材、无毒，高粘度液体不易起涟漪</td><td>水在 0 °C 结冰，油类与糖蜜在极寒下凝固或失去自流平能力，且反射率远低于水银</td></tr><tr><td><strong>黑玻璃人工地平仪</strong></td><td>经精密研磨的黑色光学玻璃镜，底座配三颗调平螺钉与高灵敏度<strong>水准管（spirit level）</strong></td><td>轻便耐摔、无毒、不怕严寒冻结、也不怕微风吹皱液面</td><td>每次观测前必须在雪台或支架上反复旋转水准管手动调平；若玻璃基底微陷或调平失准会直接引入系统误差</td></tr><tr><td><strong>气泡六分仪（航空型）</strong></td><td>仪器光路内部集成<strong>液态气泡水平室（bubble chamber）</strong>，由葡萄牙航海家加戈·库蒂尼奥（Gago Coutinho）等人大力推动</td><td>无需地面水平槽，可在飞机上单手直读高度角 <strong>h</strong>（无需除以 2），不受机身姿态与无地平线限制</td><td>飞机加减速与盘旋产生的惯性加速度会让气泡偏离真实铅垂线，须多次取平均（常内置机械平均器）</td></tr></tbody></table></div>
+<h3 id="sec-4">挡风玻璃罩的巧妙消除误差法</h3>
+<p>水银槽只要遇上一丝微风就会起波纹，使太阳倒影破碎无法读数。因此标准探险型水银人工地平仪都会配一个<strong>人字形屋顶玻璃罩（glass roof）</strong>。两块屋面玻璃必须高度平直，但即便如此，玻璃微小的楔形厚薄差仍可能引入微量折射偏差。</p>
+<p>老练的观测者有一个经典对策：<strong>成对观测并把玻璃罩水平旋转 180°</strong>。前后两次观测中，玻璃罩楔形误差的方向恰好相反，取平均值即可把罩玻璃的系统误差彻底抵消。此外，在 1911—1912 年的南极远征中，罗尔德·阿蒙森（Roald Amundsen）团队也同时携带了水银地平仪与<strong>玻璃人工地平仪</strong>，以防南极高原气温跌破水银凝固点或强风导致水银槽难以静置。</p>
+<h2 id="sec-5">四、太阳切边与数据换算流程</h2>
+<p>用人工地平仪测太阳时，因为太阳是一个视角直径约 <strong>32 角分</strong>的圆盘，观测者通常让两个太阳圆像的边缘<strong>刚好外切</strong>（像两枚硬币边缘相碰），而不是试图把两个耀眼的圆盘完全叠合。</p>
+<p>核算高度角时的关键顺序<strong>切不可颠倒</strong>：</p>
+<ol><li><strong>先加减指标差（Index Error）</strong>：指标差是六分仪整具仪器的零点偏移，必须先加到原始读数（约 <strong>2h</strong>）上，再做除法。</li><li><strong>除以 2</strong>：将修正指标差后的夹角严格减半，得到单倍的视高度角。</li><li><strong>不加眼高差（Dip = 0）</strong>：人工地平仪提供真实水平基准，无眼高差。</li><li><strong>再做大气折射（Refraction）与太阳视半径（Semi-diameter）修正</strong>：<ul><li>大气折射使太阳看起来比真实位置略高，必须<strong>减去</strong>折射修正值；</li><li>若测的是两像<strong>下缘相切</strong>（空中太阳在上方，下缘与倒影上缘相碰，或视望远镜正倒像而定），需按实际所切日缘<strong>加上或减去</strong>当日的太阳视半径（约 16 角分；若一组观测分别测一次下缘、一次上缘取均值，视半径误差会自动抵消）。</li></ul></li></ol>
+<p>完成以上换算后，便得到天体的<strong>真高度角（Ho）</strong>，可以正式进入航海历与天文定位计算。</p>
+<details class="note-box"><summary><span>〔极地考据〕六分仪：构造、二次反射原理与校准</span><span class="arrow">▸</span></summary><div class="note-box-body"><p>系统介绍航海六分仪从八分仪演进的历史、二次反射 2α 几何原理、核心光学机械结构、“摇摆定最低点”观测手法，以及垂直差、边差、视准差与指标差四大校准步骤。</p><p>想了解六分仪如何产生 2α 偏转及四大机械校准步骤？点击查看六分仪专题。</p><a class="note-more-link" href="/polar/notes/sextant/">阅读完整考据专文 →</a></div></details>
+<details class="note-box"><summary><span>〔极地考据〕天文导航：从太阳高度角、航海历到经纬度定位</span><span class="arrow">▸</span></summary><div class="note-box-body"><p>梳理古典天文导航的完整逻辑链：天体地理投影点（GP）、《航海历》与航海天文钟、高度角修正、中天测纬法、萨姆纳位置线与圣伊莱尔截距法，以及极地近极点定位的特殊之处。</p><p>拿到真高度角 Ho 后，如何查《航海历》推算纬度与经度？点击查看天文导航总论专题。</p><a class="note-more-link" href="/polar/notes/celestial-navigation/">阅读完整考据专文 →</a></div></details>
+<hr />
+<h3 id="sec-6">参考与编译说明</h3>
+<ul><li><strong>编译底本</strong>：本专题核心仪器分类、反射几何与屋顶玻璃罩防误差方法编译自英文维基百科 <em>Artificial horizon</em> 条目（依据 <strong>CC BY-SA 4.0</strong> 协议改编，并结合极地实地观测史料精编）。</li><li><strong>延伸参考</strong>：Nathaniel Bowditch, <em>The American Practical Navigator</em>（Pub. No. 9，<a href="https://msi.nga.mil/">NGA Maritime Safety Information Portal</a> 免费公开）；罗尔德·阿蒙森《南极》（<em>The South Pole</em>，1912），第十二章《抵达南极点》（<em>Chapter XII: At the Pole</em>）与附录四《南极点天文观测核算》（<em>Appendix IV: The Astronomical Observations at the Pole</em>）。</li></ul>
+    </div>
+
+    <section class="backlinks-box" id="sec-backlinks"><h3>引用本考据的相关专题</h3><ul><li><a href="/polar/notes/proving-the-south-pole/">〔极地考据〕· 冰原测纬：阿蒙森一行离南极点究竟有多近？</a></li></ul></section>
+  </article>
+</main>
+
+  <footer class="site-footer">
+    <div>书探极地 · 以书为舟，探访百年极地征途</div>
+    <div class="footer-links">
+      <a href="https://activationenergy.github.io/">Activation Energy</a>
+      <a href="/polar/notes/">极地考据</a>
+      <a href="/polar/rss.xml">RSS</a>
+      <a href="/polar/about/">关于与版权</a>
+    </div>
+  </footer>
+  <aside class="floating-outline" id="floating-outline" data-outline-state="collapsed" data-outline-dock="floating" aria-label="页面大纲"><button type="button" class="outline-fab" id="outline-fab" data-outline-toggle aria-expanded="false" aria-controls="outline-panel" title="点击展开/收起目录大纲（快捷键 O）"><span class="outline-fab-cap"><span class="outline-fab-label">目录</span><span class="outline-fab-meta" data-outline-progress>7节</span></span><span class="outline-rail" aria-hidden="true"><span class="outline-rail-bar is-active" data-rail-idx="0"></span><span class="outline-rail-bar" data-rail-idx="1"></span><span class="outline-rail-bar" data-rail-idx="2"></span><span class="outline-rail-bar" data-rail-idx="3"></span><span class="outline-rail-bar" data-rail-idx="4"></span><span class="outline-rail-bar" data-rail-idx="5"></span><span class="outline-rail-bar" data-rail-idx="6"></span></span></button><div class="outline-panel" id="outline-panel" role="region" aria-label="大纲导航"><div class="outline-head"><div class="outline-head-title"><strong>目录</strong></div><div class="outline-head-actions"><button type="button" class="outline-icon-btn" data-outline-pin aria-pressed="false" title="固定或取消固定目录（快捷键 O）">固定</button></div></div><nav class="outline-body" data-outline-body><ul class="outline-flat-list"><li><a class="outline-link" href="#sec-1" data-outline-anchor="sec-1">一、为什么在冰原与内陆不能用自然地平线？</a></li><li><a class="outline-link" href="#sec-2" data-outline-anchor="sec-2">二、几何核心：为何测得的是 2h 而非 h？</a></li><li><a class="outline-link" href="#sec-3" data-outline-anchor="sec-3">三、人工地平仪的主要类型</a></li><li><a class="outline-link outline-lvl-3" href="#sec-4" data-outline-anchor="sec-4">挡风玻璃罩的巧妙消除误差法</a></li><li><a class="outline-link" href="#sec-5" data-outline-anchor="sec-5">四、太阳切边与数据换算流程</a></li><li><a class="outline-link outline-lvl-3" href="#sec-6" data-outline-anchor="sec-6">参考与编译说明</a></li><li><a class="outline-link" href="#sec-backlinks" data-outline-anchor="sec-backlinks">相关引用与回链</a></li></ul></nav><div class="outline-foot"><span class="outline-foot-progress" data-outline-scroll-pct>浏览进度 0%</span><button type="button" class="outline-top-btn" data-scroll-top>↑ 回顶部</button></div></div></aside>
+  <script src="/polar/static/reader.js" defer></script>
+</body>
+</html>
