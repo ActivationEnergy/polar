@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+<title id="title">报时球的三个时刻</title>
+<desc id="desc">十二时五十五分升到半杆，十二时五十八分升到顶，十三时开始下落的一刻读表。</desc>
+<defs>
+<radialGradient id="orb" cx=".28" cy=".2" r=".83"><stop stop-color="#eb855a"/><stop offset=".55" stop-color="#b33a21"/><stop offset="1" stop-color="#711f16"/></radialGradient>
+<g id="tower"><rect x="-59" y="-53" width="118" height="54" fill="#a55539" rx="0"/><rect x="-63" y="-59" width="126" height="8" fill="#75452c" rx="0"/><rect x="-52" y="-44" width="13" height="38" fill="#fffaf0" rx="1"/><rect x="-50" y="-41" width="9" height="32" fill="#1f3537" rx="0"/>
+<path d="M-50 -30L-41 -30" stroke="#fffaf0" stroke-width="1" /><rect x="-29" y="-44" width="13" height="38" fill="#fffaf0" rx="1"/><rect x="-27" y="-41" width="9" height="32" fill="#1f3537" rx="0"/>
+<path d="M-27 -30L-18 -30" stroke="#fffaf0" stroke-width="1" /><rect x="-6" y="-44" width="13" height="38" fill="#fffaf0" rx="1"/><rect x="-4" y="-41" width="9" height="32" fill="#1f3537" rx="0"/>
+<path d="M-4 -30L5 -30" stroke="#fffaf0" stroke-width="1" /><rect x="17" y="-44" width="13" height="38" fill="#fffaf0" rx="1"/><rect x="19" y="-41" width="9" height="32" fill="#1f3537" rx="0"/>
+<path d="M19 -30L28 -30" stroke="#fffaf0" stroke-width="1" /><rect x="40" y="-44" width="13" height="38" fill="#fffaf0" rx="1"/><rect x="42" y="-41" width="9" height="32" fill="#1f3537" rx="0"/>
+<path d="M42 -30L51 -30" stroke="#fffaf0" stroke-width="1" /><rect x="-29" y="-82" width="58" height="23" fill="#1d6667" rx="1"/><rect x="-34" y="-85" width="68" height="6" fill="#1f3537" rx="2"/><rect x="-24" y="-76" width="9" height="14" fill="#e4dbb0" rx="0"/><rect x="-11" y="-76" width="9" height="14" fill="#e4dbb0" rx="0"/><rect x="2" y="-76" width="9" height="14" fill="#e4dbb0" rx="0"/><rect x="15" y="-76" width="9" height="14" fill="#e4dbb0" rx="0"/>
+<path d="M-30 -85Q0 -126 30 -85Z" fill="#437d76" stroke="#1f3537" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-12 -85Q0 -126 12 -85" fill="none" stroke="#1f3537" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" /><rect x="-65" y="0" width="130" height="5" fill="#1f3537" rx="0"/>
+<path d="M0 -104L0 -256" stroke="#1f3537" stroke-width="4" />
+<path d="M-21 -231L21 -231" stroke="#1f3537" stroke-width="3" />
+<path d="M1 -256L24 -249L1 -240" fill="#993920" stroke="#993920" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g><g id="globeBall">
+<circle cx="0" cy="0" r="20" fill="url(#orb)" stroke="#6d2419" stroke-width="1.6"/><ellipse cx="0" cy="0" rx="9.8" ry="20" fill="none" stroke="#72251599" stroke-width="1.3"/>
+<path d="M-20 0L20 0" stroke="#711d1599" stroke-width="1.2" />
+</g></defs>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.num{font-family:Georgia,serif}.digits{font-family:Menlo,"DejaVu Sans Mono",monospace}
+.compact{display:none}
+@media(max-width:600px){.wide{display:none}.compact{display:inline}}
+.shadow{opacity:.23}.moving{display:none}
+@media(prefers-reduced-motion:no-preference){
+#play:target .still{display:none}#play:target .moving{display:inline}
+#play:target .stage0{animation:phase0 9s ease-in-out infinite}#play:target .step0{animation:step0 9s linear infinite}
+#play:target .stage1{animation:phase1 9s ease-in-out infinite}#play:target .step1{animation:step1 9s linear infinite}
+#play:target .stage2{animation:phase2 9s ease-in-out infinite}#play:target .step2{animation:step2 9s linear infinite}
+}
+@keyframes phase0{0%,2%,100%{transform:translateY(0)}13%,96%{transform:translateY(-41px)}}
+@keyframes phase1{0%,30%,100%{transform:translateY(-41px)}43%,96%{transform:translateY(-81px)}}
+@keyframes phase2{0%,66%,100%{transform:translateY(-81px)}76%,96%{transform:translateY(0)}}
+@keyframes step0{0%,29%,100%{opacity:1}33%,96%{opacity:.44}}
+@keyframes step1{0%,29%,67%,100%{opacity:.44}33%,63%{opacity:1}}
+@keyframes step2{0%,64%,100%{opacity:.44}66%,96%{opacity:1}}
+</style>
+<g id="play">
+<svg width="100%" height="100%" viewBox="0 0 840 380" class="wide">
+<path d="M12 272L828 272" stroke="#1f3537" stroke-width="1.6" />
+<path d="M254.5 97L310.5 97" stroke="#a69986" stroke-width="1.6" />
+<g transform="translate(310.5 97) rotate(0)">
+<path d="M-8 -4.48L0 0L-8 4.48" fill="none" stroke="#a69986" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+</g><path d="M529.5 97L585.5 97" stroke="#a69986" stroke-width="1.6" />
+<g transform="translate(585.5 97) rotate(0)">
+<path d="M-8 -4.48L0 0L-8 4.48" fill="none" stroke="#a69986" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+</g><g transform="translate(145 267)">
+<g transform="scale(0.97)">
+<use href="#tower"/>
+</g></g>
+<g transform="translate(145 267)">
+<g transform="scale(0.97)">
+<g class="still">
+<g transform="translate(0 -168)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g><g class="moving stage0">
+<g transform="translate(0 -127)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g></g>
+</g><g class="step0">
+<text x="145" y="321" fill="#1d6667" font-size="32" font-weight="600" text-anchor="middle" class="digits">12:55</text>
+<text x="145" y="358" fill="#1d6667" font-size="22" font-weight="600" text-anchor="middle" class="">升至半杆</text>
+</g><g transform="translate(420 267)">
+<g transform="scale(0.97)">
+<use href="#tower"/>
+</g></g>
+<g transform="translate(420 267)">
+<g transform="scale(0.97)">
+<g class="still">
+<g transform="translate(0 -208)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g><g class="moving stage1">
+<g transform="translate(0 -127)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g></g>
+</g><g class="step1">
+<text x="420" y="321" fill="#1d6667" font-size="32" font-weight="600" text-anchor="middle" class="digits">12:58</text>
+<text x="420" y="358" fill="#1d6667" font-size="22" font-weight="600" text-anchor="middle" class="">升到顶端</text>
+</g><g transform="translate(695 267)">
+<g transform="scale(0.97)">
+<use href="#tower"/>
+</g></g>
+<g transform="translate(695 267)">
+<g transform="scale(0.97)">
+<g class="still">
+<g class="shadow">
+<g transform="translate(0 -208)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g><g transform="translate(0 -161)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+<path d="M38 -207L38 -161" stroke="#993920" stroke-width="2.6" />
+<g transform="translate(38 -161) rotate(90)">
+<path d="M-10 -5.6000000000000005L0 0L-10 5.6000000000000005" fill="none" stroke="#993920" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+</g></g>
+<g class="moving stage2">
+<g transform="translate(0 -127)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g></g>
+</g><g class="step2">
+<text x="695" y="321" fill="#993920" font-size="32" font-weight="600" text-anchor="middle" class="digits">13:00</text>
+<text x="695" y="358" fill="#993920" font-size="22" font-weight="600" text-anchor="middle" class="">开始下落</text>
+</g></svg>
+<svg width="100%" height="100%" viewBox="0 0 600 420" class="compact">
+<path d="M12 295L588 295" stroke="#1f3537" stroke-width="1.6" />
+<path d="M173 120L229 120" stroke="#a69986" stroke-width="1.6" />
+<g transform="translate(229 120) rotate(0)">
+<path d="M-8 -4.48L0 0L-8 4.48" fill="none" stroke="#a69986" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+</g><path d="M371 120L427 120" stroke="#a69986" stroke-width="1.6" />
+<g transform="translate(427 120) rotate(0)">
+<path d="M-8 -4.48L0 0L-8 4.48" fill="none" stroke="#a69986" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+</g><g transform="translate(102 290)">
+<g transform="scale(1.048)">
+<use href="#tower"/>
+</g></g>
+<g transform="translate(102 290)">
+<g transform="scale(1.048)">
+<g class="still">
+<g transform="translate(0 -168)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g><g class="moving stage0">
+<g transform="translate(0 -127)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g></g>
+</g><g class="step0">
+<text x="102" y="353" fill="#1d6667" font-size="38" font-weight="600" text-anchor="middle" class="digits">12:55</text>
+<text x="102" y="397" fill="#1d6667" font-size="27" font-weight="600" text-anchor="middle" class="">升至半杆</text>
+</g><g transform="translate(300 290)">
+<g transform="scale(1.048)">
+<use href="#tower"/>
+</g></g>
+<g transform="translate(300 290)">
+<g transform="scale(1.048)">
+<g class="still">
+<g transform="translate(0 -208)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g><g class="moving stage1">
+<g transform="translate(0 -127)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g></g>
+</g><g class="step1">
+<text x="300" y="353" fill="#1d6667" font-size="38" font-weight="600" text-anchor="middle" class="digits">12:58</text>
+<text x="300" y="397" fill="#1d6667" font-size="27" font-weight="600" text-anchor="middle" class="">升到顶端</text>
+</g><g transform="translate(498 290)">
+<g transform="scale(1.048)">
+<use href="#tower"/>
+</g></g>
+<g transform="translate(498 290)">
+<g transform="scale(1.048)">
+<g class="still">
+<g class="shadow">
+<g transform="translate(0 -208)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g><g transform="translate(0 -161)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+<path d="M38 -207L38 -161" stroke="#993920" stroke-width="2.6" />
+<g transform="translate(38 -161) rotate(90)">
+<path d="M-10 -5.6000000000000005L0 0L-10 5.6000000000000005" fill="none" stroke="#993920" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+</g></g>
+<g class="moving stage2">
+<g transform="translate(0 -127)">
+<g transform="scale(1)">
+<use href="#globeBall"/>
+</g></g>
+</g></g>
+</g><g class="step2">
+<text x="498" y="353" fill="#993920" font-size="38" font-weight="600" text-anchor="middle" class="digits">13:00</text>
+<text x="498" y="397" fill="#993920" font-size="27" font-weight="600" text-anchor="middle" class="">开始下落</text>
+</g></svg>
+</g>
+</svg>

@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+<title id="title">同一路线，按日测方位和罗盘方位怎样读？</title>
+<desc id="desc">两图中的南行箭头平行。左边按太阳定的北方朝上，右边磁北指向左下，箭头落在罗盘西北向西偏四分之一点的位置。</desc>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.narrow{display:none}
+@media(max-width:600px){.wide{display:none}.narrow{display:inline}}
+
+</style>
+<svg width="100%" height="100%" class="wide" viewBox="0 0 840 380">
+<path d="M420 30L420 350" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="210" cy="186" r="126" fill="#fbf7ea" stroke="#867b68" stroke-width="2.3" />
+<circle cx="210" cy="186" r="120" fill="none" stroke="#a2947f" stroke-width="1" />
+<path d="M210 66L210 84" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M233.411 68.306L231.85 76.152" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M255.922 75.134L252.861 82.525" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M276.668 86.224L272.224 92.875" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M294.853 101.147L282.125 113.875" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M309.776 119.332L303.125 123.776" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320.866 140.078L313.475 143.139" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M327.694 162.589L319.848 164.15" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 186L312 186" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M327.694 209.411L319.848 207.85" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320.866 231.922L313.475 228.861" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M309.776 252.668L303.125 248.224" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M294.853 270.853L282.125 258.125" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M276.668 285.776L272.224 279.125" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M255.922 296.866L252.861 289.475" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M233.411 303.694L231.85 295.848" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 306L210 288" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M186.589 303.694L188.15 295.848" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164.078 296.866L167.139 289.475" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143.332 285.776L147.776 279.125" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M125.147 270.853L137.875 258.125" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M110.224 252.668L116.875 248.224" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M99.134 231.922L106.525 228.861" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92.306 209.411L100.152 207.85" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M90 186L108 186" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92.306 162.589L100.152 164.15" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M99.134 140.078L106.525 143.139" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M110.224 119.332L116.875 123.776" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M125.147 101.147L137.875 113.875" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143.332 86.224L147.776 92.875" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164.078 75.134L167.139 82.525" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M186.589 68.306L188.15 76.152" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="210" y="107" font-size="21" fill="#1d6667" font-weight="660" text-anchor="middle">北</text>
+<text x="270.811" y="132.189" font-size="18" fill="#585d56" font-weight="530" text-anchor="middle">东北</text>
+<text x="296" y="193" font-size="21" fill="#585d56" font-weight="660" text-anchor="middle">东</text>
+<text x="270.811" y="253.811" font-size="18" fill="#585d56" font-weight="530" text-anchor="middle">东南</text>
+<text x="149.189" y="253.811" font-size="18" fill="#585d56" font-weight="530" text-anchor="middle">西南</text>
+<text x="124" y="193" font-size="21" fill="#585d56" font-weight="660" text-anchor="middle">西</text>
+<text x="149.189" y="132.189" font-size="18" fill="#585d56" font-weight="530" text-anchor="middle">西北</text>
+<path d="M210 186L210 119" stroke="#1d6667" stroke-width="3.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M215.15 129.582L210 121.01L204.85 129.582" stroke="#1d6667" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 186L210 331" stroke="#993920" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M200 318L210 331L220 318" stroke="#993920" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="210" cy="186" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<g paint-order="stroke fill" stroke="#fbf7ea" stroke-width="5" stroke-linejoin="round">
+<text x="210" y="277" font-size="21" fill="#993920" font-weight="690" text-anchor="middle">南</text>
+</g>
+<circle cx="630" cy="186" r="126" fill="#fbf7ea" stroke="#867b68" stroke-width="2.3" />
+<circle cx="630" cy="186" r="120" fill="none" stroke="#a2947f" stroke-width="1" />
+<path d="M541.086 266.587L554.423 254.499" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M527.073 247.692L533.934 243.58" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M517.015 226.427L524.547 223.732" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M511.299 203.608L519.212 202.434" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M510.145 180.112L528.123 180.995" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M513.596 156.842L521.356 158.786" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M521.521 134.693L528.753 138.114" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M533.615 114.516L540.041 119.282" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M549.413 97.086L561.501 110.423" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M568.308 83.073L572.42 89.934" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M589.573 73.015L592.268 80.547" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M612.392 67.299L613.566 75.212" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M635.888 66.145L635.005 84.123" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M659.158 69.596L657.214 77.356" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M681.307 77.521L677.886 84.753" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M701.484 89.615L696.718 96.041" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M718.914 105.413L705.577 117.501" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M732.927 124.308L726.066 128.42" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M742.985 145.573L735.453 148.268" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M748.701 168.392L740.788 169.566" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M749.855 191.888L731.877 191.005" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M746.404 215.158L738.644 213.214" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M738.479 237.307L731.247 233.886" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M726.385 257.484L719.959 252.718" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M710.587 274.914L698.499 261.577" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M691.692 288.927L687.58 282.066" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M670.427 298.985L667.732 291.453" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M647.608 304.701L646.434 296.788" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M624.112 305.855L624.995 287.877" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M600.842 302.404L602.786 294.644" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M578.693 294.479L582.114 287.247" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M558.516 282.385L563.282 275.959" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="566.278" y="250.754" font-size="21" fill="#1d6667" font-weight="660" text-anchor="middle">北</text>
+<text x="544.104" y="188.78" font-size="18" fill="#585d56" font-weight="530" text-anchor="middle">东北</text>
+<text x="572.246" y="129.278" font-size="21" fill="#585d56" font-weight="660" text-anchor="middle">东</text>
+<text x="634.22" y="107.104" font-size="18" fill="#585d56" font-weight="530" text-anchor="middle">东南</text>
+<text x="693.722" y="135.246" font-size="21" fill="#585d56" font-weight="660" text-anchor="middle">南</text>
+<text x="715.896" y="197.22" font-size="18" fill="#585d56" font-weight="530" text-anchor="middle">西南</text>
+<text x="687.754" y="256.722" font-size="21" fill="#585d56" font-weight="660" text-anchor="middle">西</text>
+<path d="M630 186L580.356 230.994" stroke="#1d6667" stroke-width="3.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M584.737 220.071L581.845 229.644L591.655 227.704" stroke="#1d6667" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M630 186L630 331" stroke="#993920" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M620 318L630 331L640 318" stroke="#993920" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="630" cy="186" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<g paint-order="stroke fill" stroke="#fbf7ea" stroke-width="5" stroke-linejoin="round">
+<text x="630" y="277" font-size="18" fill="#993920" font-weight="690" text-anchor="middle">西北</text>
+</g>
+<text x="210" y="38" font-size="23" fill="#1d6667" font-weight="650" text-anchor="middle">以真北为准</text>
+<text x="630" y="38" font-size="23" fill="#1d6667" font-weight="650" text-anchor="middle">以磁北为准</text>
+<text x="210" y="364" font-size="21" fill="#993920" font-weight="630" text-anchor="middle">向正南走</text>
+<text x="630" y="364" font-size="21" fill="#993920" font-weight="630" text-anchor="middle">向西北再偏西约 3°</text>
+</svg>
+<svg width="100%" height="100%" class="narrow" viewBox="0 0 600 420">
+<path d="M300 30L300 390" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="150" cy="201" r="121" fill="#fbf7ea" stroke="#867b68" stroke-width="2.3" />
+<circle cx="150" cy="201" r="115" fill="none" stroke="#a2947f" stroke-width="1" />
+<path d="M150 86L150 104" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M172.435 88.21L170.875 96.056" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M194.009 94.754L190.947 102.145" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M213.891 105.381L209.446 112.033" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M231.317 119.683L218.589 132.411" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M245.619 137.109L238.967 141.554" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M256.246 156.991L248.855 160.053" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M262.79 178.565L254.944 180.125" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M265 201L247 201" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M262.79 223.435L254.944 221.875" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M256.246 245.009L248.855 241.947" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M245.619 264.891L238.967 260.446" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M231.317 282.317L218.589 269.589" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M213.891 296.619L209.446 289.967" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M194.009 307.246L190.947 299.855" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M172.435 313.79L170.875 305.944" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150 316L150 298" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M127.565 313.79L129.125 305.944" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M105.991 307.246L109.053 299.855" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M86.109 296.619L90.554 289.967" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M68.683 282.317L81.411 269.589" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M54.381 264.891L61.033 260.446" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M43.754 245.009L51.145 241.947" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M37.21 223.435L45.056 221.875" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M35 201L53 201" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M37.21 178.565L45.056 180.125" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M43.754 156.991L51.145 160.053" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M54.381 137.109L61.033 141.554" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M68.683 119.683L81.411 132.411" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M86.109 105.381L90.554 112.033" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M105.991 94.754L109.053 102.145" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M127.565 88.21L129.125 96.056" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="150" y="127" font-size="22" fill="#1d6667" font-weight="660" text-anchor="middle">北</text>
+<text x="207.276" y="150.724" font-size="19" fill="#585d56" font-weight="530" text-anchor="middle">东北</text>
+<text x="231" y="208" font-size="22" fill="#585d56" font-weight="660" text-anchor="middle">东</text>
+<text x="207.276" y="265.276" font-size="19" fill="#585d56" font-weight="530" text-anchor="middle">东南</text>
+<text x="92.724" y="265.276" font-size="19" fill="#585d56" font-weight="530" text-anchor="middle">西南</text>
+<text x="69" y="208" font-size="22" fill="#585d56" font-weight="660" text-anchor="middle">西</text>
+<text x="92.724" y="150.724" font-size="19" fill="#585d56" font-weight="530" text-anchor="middle">西北</text>
+<path d="M150 201L150 139" stroke="#1d6667" stroke-width="3.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M155.15 149.432L150 140.86L144.85 149.432" stroke="#1d6667" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150 201L150 341" stroke="#993920" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M140 328L150 341L160 328" stroke="#993920" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="150" cy="201" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<g paint-order="stroke fill" stroke="#fbf7ea" stroke-width="5" stroke-linejoin="round">
+<text x="150" y="287" font-size="22" fill="#993920" font-weight="690" text-anchor="middle">南</text>
+</g>
+<circle cx="450" cy="201" r="121" fill="#fbf7ea" stroke="#867b68" stroke-width="2.3" />
+<circle cx="450" cy="201" r="115" fill="none" stroke="#a2947f" stroke-width="1" />
+<path d="M364.791 278.229L378.128 266.141" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M351.361 260.122L358.223 256.009" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M341.722 239.742L349.255 237.047" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M336.245 217.874L344.158 216.7" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M335.139 195.357L353.117 196.24" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M338.446 173.057L346.207 175.001" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M346.041 151.831L353.273 155.252" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M357.631 132.495L364.057 137.26" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M372.771 115.791L384.859 129.128" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M390.878 102.361L394.991 109.223" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M411.258 92.722L413.953 100.255" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M433.126 87.245L434.3 95.158" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M455.643 86.139L454.76 104.117" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M477.943 89.446L475.999 97.207" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M499.169 97.041L495.748 104.273" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M518.505 108.631L513.74 115.057" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M535.209 123.771L521.872 135.859" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M548.639 141.878L541.777 145.991" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M558.278 162.258L550.745 164.953" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M563.755 184.126L555.842 185.3" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M564.861 206.643L546.883 205.76" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M561.554 228.943L553.793 226.999" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M553.959 250.169L546.727 246.748" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M542.369 269.505L535.943 264.74" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M527.229 286.209L515.141 272.872" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M509.122 299.639L505.009 292.777" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M488.742 309.278L486.047 301.745" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M466.874 314.755L465.7 306.842" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M444.357 315.861L445.24 297.883" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M422.057 312.554L424.001 304.793" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M400.831 304.959L404.252 297.727" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M381.495 293.369L386.26 286.943" stroke="#998979" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="389.983" y="262.396" font-size="22" fill="#1d6667" font-weight="660" text-anchor="middle">北</text>
+<text x="369.098" y="204.026" font-size="19" fill="#585d56" font-weight="530" text-anchor="middle">东北</text>
+<text x="395.604" y="147.983" font-size="22" fill="#585d56" font-weight="660" text-anchor="middle">东</text>
+<text x="453.974" y="127.098" font-size="19" fill="#585d56" font-weight="530" text-anchor="middle">东南</text>
+<text x="510.017" y="153.604" font-size="22" fill="#585d56" font-weight="660" text-anchor="middle">南</text>
+<text x="530.902" y="211.974" font-size="19" fill="#585d56" font-weight="530" text-anchor="middle">西南</text>
+<text x="504.396" y="268.017" font-size="22" fill="#585d56" font-weight="660" text-anchor="middle">西</text>
+<path d="M450 201L404.061 242.637" stroke="#1d6667" stroke-width="3.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M408.331 231.815L405.439 241.388L415.249 239.448" stroke="#1d6667" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M450 201L450 341" stroke="#993920" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M440 328L450 341L460 328" stroke="#993920" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="450" cy="201" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<g paint-order="stroke fill" stroke="#fbf7ea" stroke-width="5" stroke-linejoin="round">
+<text x="450" y="287" font-size="19" fill="#993920" font-weight="690" text-anchor="middle">西北</text>
+</g>
+<text x="150" y="38" font-size="24" fill="#1d6667" font-weight="650" text-anchor="middle">以真北为准</text>
+<text x="450" y="38" font-size="24" fill="#1d6667" font-weight="650" text-anchor="middle">以磁北为准</text>
+<text x="150" y="404" font-size="22" fill="#993920" font-weight="630" text-anchor="middle">向正南走</text>
+<text x="450" y="404" font-size="22" fill="#993920" font-weight="630" text-anchor="middle">向西北再偏西约 3°</text>
+</svg>
+</svg>

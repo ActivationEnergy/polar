@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="445" viewBox="0 0 560 445" role="img" aria-labelledby="title desc">
+<title id="title">从高度差到一条位置线</title>
+<desc id="desc">从假设船位 A 朝真方位三十五点六度量出二点八海里，到达 B。过 B 作垂线，得到第一次位置线。</desc>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+
+</style>
+<path d="M29 35L29 425" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M107 35L107 425" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M185 35L185 425" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M263 35L263 425" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M341 35L341 425" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M419 35L419 425" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M497 35L497 425" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M29 35L497 35" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M29 113L497 113" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M29 191L497 191" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M29 269L497 269" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M29 347L497 347" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M29 425L497 425" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M146 348L146 47" stroke="#1f3537" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M151.15 55.572L146 47L140.85 55.572" stroke="#1f3537" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="50" font-size="24" fill="#1f3537" font-weight="560" text-anchor="middle">北</text>
+<path d="M146 267A81 81 0 0 1 193.128 282.121" stroke="#585d56" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="191" y="232" font-size="24" fill="#1f3537" font-weight="620" text-anchor="middle">35.6°</text>
+<path d="M146 348L353.129 58.46" stroke="#a56a19" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M146 348L272.402 171.305" stroke="#993920" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M221.043 251.951L221.841 241.983L212.665 245.958" stroke="#993920" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M113.805 57.85L509.89 341.197" stroke="#993920" stroke-width="3.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M261.929 185.945L276.569 196.418L287.042 181.778" stroke="#1f3537" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M371.129 58.46L377.129 58.46" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M368.717 67.46L373.914 70.46" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M362.129 74.048L365.129 79.245" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M353.129 76.46L353.129 82.46" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M344.129 74.048L341.129 79.245" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M337.541 67.46L332.344 70.46" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M335.129 58.46L329.129 58.46" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M337.541 49.46L332.344 46.46" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M344.129 42.872L341.129 37.675" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M353.129 40.46L353.129 34.46" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M362.129 42.872L365.129 37.675" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M368.717 49.46L373.914 46.46" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="353.129" cy="58.46" r="14" fill="#edc06e" stroke="#a56a19" stroke-width="2" />
+<text x="383.129" y="66.46" font-size="23" fill="#a56a19" font-weight="600" text-anchor="start">太阳方向</text>
+<circle cx="146" cy="348" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<circle cx="272.402" cy="171.305" r="7" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<text x="122" y="380" font-size="27" fill="#1f3537" font-weight="560" text-anchor="middle">A</text>
+<text x="234.402" y="192.305" font-size="27" fill="#993920" font-weight="560" text-anchor="middle">B</text>
+<text x="317" y="306" font-size="26" fill="#993920" font-weight="650" text-anchor="middle">2.8 海里</text>
+<text x="318" y="338" font-size="22" fill="#585d56" font-weight="560" text-anchor="middle">约 5.2 公里</text>
+<text x="457" y="258" font-size="25" fill="#993920" font-weight="620" text-anchor="middle">位置线</text>
+<path d="M424 266L409 275" stroke="#993920" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

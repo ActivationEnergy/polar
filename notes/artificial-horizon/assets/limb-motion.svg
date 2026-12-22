@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+<title id="title">下缘相切、中心重合、上缘相切</title>
+<desc id="desc">倒影保持不动，让空中太阳的像从上往下移。三次校零后的读数分别为四十五度二十八分、四十六度和四十六度三十二分。</desc>
+<defs>
+</defs>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.num{font-family:Georgia,serif}.digits{font-family:Menlo,"DejaVu Sans Mono",monospace}
+.compact{display:none}
+@media(max-width:600px){.wide{display:none}.compact{display:inline}}
+@media(prefers-reduced-motion:no-preference){
+#play:target .n0{animation:appear 8s linear infinite}
+#play:target .n1{animation:merge 8s ease-in-out infinite}
+#play:target .n2{animation:pass 8s ease-in-out infinite}
+#play:target .still{animation:glow 8s ease infinite}
+}
+@keyframes appear{0%,100%{opacity:0;transform:translateY(-4px)}14%,92%{opacity:1;transform:translateY(0)}}
+@keyframes merge{0%,17%,100%{transform:translateY(-58px);opacity:0}21%{transform:translateY(-58px);opacity:1}44%,92%{transform:translateY(0);opacity:1}97%{opacity:0}}
+@keyframes pass{0%,45%,100%{transform:translateY(-58px);opacity:0}49%{transform:translateY(-58px);opacity:1}71%,92%{transform:translateY(0);opacity:1}97%{opacity:0}}
+@keyframes glow{0%,65%,100%{opacity:0}73%,92%{opacity:1}}
+</style>
+<g id="play">
+<svg width="100%" height="100%" viewBox="0 0 840 380" class="wide">
+<g transform="translate(140 183)">
+<circle cx="0" cy="0" r="108" fill="#438b8b08" stroke="#8b8e7a" stroke-width="1.4"/>
+<circle cx="0" cy="0" r="29" fill="#34888734" stroke="#1d6667" stroke-width="3"/>
+<path d="M-12 0L12 0" stroke="#1d6667" stroke-width="1.7" />
+<path d="M0 -12L0 12" stroke="#1d6667" stroke-width="1.7" />
+<g class="trace n0">
+<g transform="translate(0 -58)">
+<circle cx="0" cy="0" r="29" fill="#cf632d38" stroke="#993920" stroke-width="3.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#993920" stroke="none" stroke-width="1"/>
+</g></g>
+<g class="still">
+<circle cx="0" cy="-29" r="4" fill="#1f3537" stroke="#fffaf0" stroke-width="1.5"/>
+</g></g>
+<text x="140" y="45" fill="#993920" font-size="21" font-weight="620" text-anchor="middle" class="">下缘相切</text>
+<text x="140" y="322" fill="#1f3537" font-size="26" font-weight="620" text-anchor="middle" class="">45°28′</text>
+<text x="140" y="361" fill="#5e615b" font-size="21" font-weight="500" text-anchor="middle" class="">少 32′</text>
+<g transform="translate(420 183)">
+<circle cx="0" cy="0" r="108" fill="#438b8b08" stroke="#8b8e7a" stroke-width="1.4"/>
+<circle cx="0" cy="0" r="29" fill="#34888734" stroke="#1d6667" stroke-width="3"/>
+<path d="M-12 0L12 0" stroke="#1d6667" stroke-width="1.7" />
+<path d="M0 -12L0 12" stroke="#1d6667" stroke-width="1.7" />
+<g class="trace n1">
+<g transform="translate(0 0)">
+<circle cx="0" cy="0" r="29" fill="#cf632d38" stroke="#993920" stroke-width="3.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#993920" stroke="none" stroke-width="1"/>
+</g></g>
+<g class="still">
+<circle cx="0" cy="0" r="4" fill="#1f3537" stroke="#fffaf0" stroke-width="1.5"/>
+</g></g>
+<text x="420" y="45" fill="#1d6667" font-size="21" font-weight="620" text-anchor="middle" class="">中心重合</text>
+<text x="420" y="322" fill="#1f3537" font-size="26" font-weight="620" text-anchor="middle" class="">46°00′</text>
+<text x="420" y="361" fill="#5e615b" font-size="21" font-weight="500" text-anchor="middle" class="">基准</text>
+<g transform="translate(700 183)">
+<circle cx="0" cy="0" r="108" fill="#438b8b08" stroke="#8b8e7a" stroke-width="1.4"/>
+<circle cx="0" cy="0" r="29" fill="#34888734" stroke="#1d6667" stroke-width="3"/>
+<path d="M-12 0L12 0" stroke="#1d6667" stroke-width="1.7" />
+<path d="M0 -12L0 12" stroke="#1d6667" stroke-width="1.7" />
+<g class="trace n2">
+<g transform="translate(0 58)">
+<circle cx="0" cy="0" r="29" fill="#cf632d38" stroke="#993920" stroke-width="3.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#993920" stroke="none" stroke-width="1"/>
+</g></g>
+<g class="still">
+<circle cx="0" cy="29" r="4" fill="#1f3537" stroke="#fffaf0" stroke-width="1.5"/>
+</g></g>
+<text x="700" y="45" fill="#993920" font-size="21" font-weight="620" text-anchor="middle" class="">上缘相切</text>
+<text x="700" y="322" fill="#1f3537" font-size="26" font-weight="620" text-anchor="middle" class="">46°32′</text>
+<text x="700" y="361" fill="#5e615b" font-size="21" font-weight="500" text-anchor="middle" class="">多 32′</text>
+</svg><svg width="100%" height="100%" viewBox="0 0 600 420" class="compact">
+<g transform="translate(100 202)">
+<circle cx="0" cy="0" r="94" fill="#438b8b08" stroke="#8b8e7a" stroke-width="1.4"/>
+<circle cx="0" cy="0" r="29" fill="#34888734" stroke="#1d6667" stroke-width="3"/>
+<path d="M-12 0L12 0" stroke="#1d6667" stroke-width="1.7" />
+<path d="M0 -12L0 12" stroke="#1d6667" stroke-width="1.7" />
+<g class="trace n0">
+<g transform="translate(0 -58)">
+<circle cx="0" cy="0" r="29" fill="#cf632d38" stroke="#993920" stroke-width="3.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#993920" stroke="none" stroke-width="1"/>
+</g></g>
+<g class="still">
+<circle cx="0" cy="-29" r="4" fill="#1f3537" stroke="#fffaf0" stroke-width="1.5"/>
+</g></g>
+<text x="100" y="45" fill="#993920" font-size="25" font-weight="620" text-anchor="middle" class="">下缘相切</text>
+<text x="100" y="362" fill="#1f3537" font-size="30" font-weight="620" text-anchor="middle" class="">45°28′</text>
+<text x="100" y="401" fill="#5e615b" font-size="25" font-weight="500" text-anchor="middle" class="">少 32′</text>
+<g transform="translate(300 202)">
+<circle cx="0" cy="0" r="94" fill="#438b8b08" stroke="#8b8e7a" stroke-width="1.4"/>
+<circle cx="0" cy="0" r="29" fill="#34888734" stroke="#1d6667" stroke-width="3"/>
+<path d="M-12 0L12 0" stroke="#1d6667" stroke-width="1.7" />
+<path d="M0 -12L0 12" stroke="#1d6667" stroke-width="1.7" />
+<g class="trace n1">
+<g transform="translate(0 0)">
+<circle cx="0" cy="0" r="29" fill="#cf632d38" stroke="#993920" stroke-width="3.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#993920" stroke="none" stroke-width="1"/>
+</g></g>
+<g class="still">
+<circle cx="0" cy="0" r="4" fill="#1f3537" stroke="#fffaf0" stroke-width="1.5"/>
+</g></g>
+<text x="300" y="45" fill="#1d6667" font-size="25" font-weight="620" text-anchor="middle" class="">中心重合</text>
+<text x="300" y="362" fill="#1f3537" font-size="30" font-weight="620" text-anchor="middle" class="">46°00′</text>
+<text x="300" y="401" fill="#5e615b" font-size="25" font-weight="500" text-anchor="middle" class="">基准</text>
+<g transform="translate(500 202)">
+<circle cx="0" cy="0" r="94" fill="#438b8b08" stroke="#8b8e7a" stroke-width="1.4"/>
+<circle cx="0" cy="0" r="29" fill="#34888734" stroke="#1d6667" stroke-width="3"/>
+<path d="M-12 0L12 0" stroke="#1d6667" stroke-width="1.7" />
+<path d="M0 -12L0 12" stroke="#1d6667" stroke-width="1.7" />
+<g class="trace n2">
+<g transform="translate(0 58)">
+<circle cx="0" cy="0" r="29" fill="#cf632d38" stroke="#993920" stroke-width="3.5"/>
+<circle cx="0" cy="0" r="3.5" fill="#993920" stroke="none" stroke-width="1"/>
+</g></g>
+<g class="still">
+<circle cx="0" cy="29" r="4" fill="#1f3537" stroke="#fffaf0" stroke-width="1.5"/>
+</g></g>
+<text x="500" y="45" fill="#993920" font-size="25" font-weight="620" text-anchor="middle" class="">上缘相切</text>
+<text x="500" y="362" fill="#1f3537" font-size="30" font-weight="620" text-anchor="middle" class="">46°32′</text>
+<text x="500" y="401" fill="#5e615b" font-size="25" font-weight="500" text-anchor="middle" class="">多 32′</text>
+</svg></g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="496" viewBox="0 0 560 496" role="img" aria-labelledby="title desc">
+<title id="title">两次复算的营址</title>
+<desc id="desc">以地理南极为圆心，两点分别在东经六十度与七十一度三十六分。两个推定位置相隔约七百米。</desc>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+
+</style>
+<path d="M139.105 130.845A93.75 93.75 0 0 1 75.829 148.393" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M194.21 206.691A187.5 187.5 0 0 1 67.658 241.787" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M249.315 282.536A281.25 281.25 0 0 1 59.487 335.18" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M304.419 358.381A375 375 0 0 1 51.317 428.573" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M84 55L471.5 55" stroke="#998979" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M84 55L277.75 390.585" stroke="#993920" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M84 55L206.314 422.689" stroke="#1d6667" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M84 55L84 442.5" stroke="#998979" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<circle cx="84" cy="55" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<text x="86" y="34" font-size="24" fill="#1f3537" font-weight="640" text-anchor="middle">南极点</text>
+<text x="390" y="41" font-size="22" fill="#585d56" font-weight="560" text-anchor="middle">0° 经线</text>
+<path d="M179 55A95 95 0 0 1 131.5 137.272" stroke="#998979" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="190" y="109" font-size="21" fill="#993920" font-weight="600" text-anchor="middle">60°</text>
+<path d="M231 55A147 147 0 0 1 130.4 194.485" stroke="#998979" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="273" y="128" font-size="22" fill="#1d6667" font-weight="600" text-anchor="middle">71°36′</text>
+<text x="70" y="458" font-size="22" fill="#585d56" font-weight="560" text-anchor="middle">东经 90°</text>
+<path d="M175.341 329.581L257.625 355.727" stroke="#1f3537" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="175.341" cy="329.581" r="8" fill="#1d6667" stroke="#fffaf0" stroke-width="2" />
+<circle cx="257.625" cy="355.727" r="8" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<text x="260" y="466" font-size="21" fill="#585d56" font-weight="560" text-anchor="middle">3 公里</text>
+<path d="M212 450L194 414" stroke="#585d56" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M185.341 326.581L296 249" stroke="#1d6667" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="308" y="246" font-size="25" fill="#1d6667" font-weight="620" text-anchor="start">欣克斯</text>
+<text x="308" y="279" font-size="24" fill="#1d6667" font-weight="580" text-anchor="start">约 2.3 公里</text>
+<path d="M266.625 355.727L309 355.727" stroke="#993920" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="321" y="353" font-size="25" fill="#993920" font-weight="620" text-anchor="start">亚历山大</text>
+<text x="321" y="386" font-size="24" fill="#993920" font-weight="580" text-anchor="start">约 2.8 公里</text>
+<text x="308" y="309" font-size="21" fill="#1d6667" font-weight="540" text-anchor="start">东经 71°36′</text>
+<text x="321" y="415" font-size="21" fill="#993920" font-weight="540" text-anchor="start">东经 60°</text>
+</svg>

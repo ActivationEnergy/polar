@@ -7,6 +7,7 @@
     .red { fill: #8B2B22; font-weight: 700; }
     .teal { fill: #254C50; font-weight: 700; }
     .note { fill: #554938; font-size: 15px; }
+    .alpha { font-family: "STIX Two Text", "Times New Roman", "DejaVu Serif", serif; font-size: 1.1em; font-style: italic; font-weight: 500; }
     .sun { stroke: #962F21; stroke-width: 2.6; fill: none; }
     .guide { stroke: #8A7A63; stroke-dasharray: 6 4; stroke-width: 1.4; fill: none; }
     .frame { stroke: #807363; stroke-width: 2; fill: none; }
@@ -41,10 +42,10 @@
   <line id="index-mirror" class="glass" x1="315.53" y1="186.852" x2="328.47" y2="235.148"/>
   <path d="M297 167.699 A50 50 0 0 1 309.059 162.704" fill="none" stroke="#962F21" stroke-width="2"/>
   <path class="guide" d="M320 149 L365 128 H395"/>
-  <text class="red" x="294" y="154">α</text>
+  <text class="red" x="294" y="154"><tspan class="alpha">α</tspan></text>
   <text class="note" x="404" y="133">虚线平行于水平镜</text>
   <text class="teal" x="353" y="205">指标镜</text>
-  <text class="note" x="353" y="229">与水平镜的夹角 α = 15°</text>
+  <text class="note" x="353" y="229">与水平镜的夹角 <tspan class="alpha">α</tspan> = 15°</text>
   <path class="guide" d="M339 277 H396"/>
   <text class="note" x="402" y="282">指标臂</text>
 
@@ -62,7 +63,7 @@
   <text class="teal" x="510" y="304">望远镜</text>
   <text class="note" x="486" y="382">两束光方向相同</text>
   <rect x="36" y="449" width="592" height="45" fill="#E9E1CF"/>
-  <text class="red" x="332" y="478" text-anchor="middle">两束入射光的夹角为 2α。60° 的刻度弧可测 120° 的夹角。</text>
+  <text class="red" x="332" y="478" text-anchor="middle">两束入射光的夹角为 2<tspan class="alpha" dx="1">α</tspan>。60° 的刻度弧可测 120° 的夹角。</text>
 
   <text class="title" x="38" y="541">二　用人工地平仪测太阳高度</text>
   <text class="note" x="39" y="569">图中 h 为太阳中心的视高度。水平镜面把太阳的像映在水平线下方。</text>

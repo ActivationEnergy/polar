@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-mode="light" data-show-en="true" data-en-key="polar.showEn" data-feed-density="compact">
+<html lang="zh-CN" data-mode="light" data-show-en="true" data-en-key="" data-feed-density="compact">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,7 +21,8 @@
         } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
           r.setAttribute("data-mode", "dark");
         }
-        if (localStorage.getItem(r.getAttribute("data-en-key")) === "false") {
+        var enKey = r.getAttribute("data-en-key");
+        if (enKey && localStorage.getItem(enKey) === "false") {
           r.setAttribute("data-show-en", "false");
         }
         var d = localStorage.getItem("polar.feedDensity");
@@ -76,7 +77,7 @@
     </header>
     
   </div>
-  <div class="reader-bar"><div class="reader-bar-inner"><div class="crumb"><a href="/polar/notes/">极地考据</a> › <strong>弗拉姆号与挪威极地黄金时代（1888—1926）</strong></div><div class="reader-controls"><button type="button" class="ctrl-btn" data-font-step="-1" aria-label="缩小字号" title="缩小字号">A-</button><button type="button" class="ctrl-btn" data-font-step="1" aria-label="放大字号" title="放大字号">A+</button></div></div></div>
+  <div class="reader-bar"><div class="reader-bar-inner"><div class="crumb"><a href="/polar/notes/">极地考据</a> › <strong>弗拉姆号与挪威极地黄金时代（1888—1926）</strong></div><div class="reader-controls"><button type="button" class="ctrl-btn" data-font-step="-1" aria-label="缩小字号" title="缩小字号">A-</button><button type="button" class="ctrl-btn" data-font-step="1" aria-label="放大字号" title="放大字号">A+</button><button type="button" class="ctrl-btn" data-open-toc aria-expanded="false" aria-controls="outline-panel">目录</button></div></div></div>
   <aside class="floating-outline" id="floating-outline" data-outline-state="collapsed" data-outline-dock="floating" aria-label="页面大纲"><button type="button" class="outline-fab" id="outline-fab" data-outline-toggle aria-expanded="false" aria-controls="outline-panel" title="点击展开/收起目录大纲（快捷键 O）"><span class="outline-fab-cap"><span class="outline-fab-label">目录</span><span class="outline-fab-meta" data-outline-progress>7节</span></span><span class="outline-rail" aria-hidden="true"><span class="outline-rail-bar is-active" data-rail-idx="0"></span><span class="outline-rail-bar" data-rail-idx="1"></span><span class="outline-rail-bar" data-rail-idx="2"></span><span class="outline-rail-bar" data-rail-idx="3"></span><span class="outline-rail-bar" data-rail-idx="4"></span><span class="outline-rail-bar" data-rail-idx="5"></span><span class="outline-rail-bar" data-rail-idx="6"></span></span></button><div class="outline-panel" id="outline-panel" role="region" aria-label="大纲导航"><div class="outline-head"><div class="outline-head-title"><strong>目录</strong></div><div class="outline-head-actions"><button type="button" class="outline-icon-btn" data-outline-pin aria-pressed="false" title="固定或取消固定目录（快捷键 O）">固定</button></div></div><nav class="outline-body" data-outline-body><ul class="outline-flat-list"><li><a class="outline-link" href="#sec-1" data-outline-anchor="sec-1">一、浮冰合拢时，船身怎样抬升？</a></li><li><a class="outline-link" href="#sec-2" data-outline-anchor="sec-2">二、三次远征，两次大改装</a></li><li><a class="outline-link" href="#sec-3" data-outline-anchor="sec-3">三、南极远征在 1912 年告捷，船为何到 1914 年才回国？</a></li><li><a class="outline-link" href="#sec-4" data-outline-anchor="sec-4">四、另外两艘船和两次飞行</a></li><li><a class="outline-link" href="#sec-5" data-outline-anchor="sec-5">五、博物馆里保存的是哪一次远征的船？</a></li><li><a class="outline-link outline-lvl-3" href="#sec-6" data-outline-anchor="sec-6">参考与延伸阅读</a></li><li><a class="outline-link" href="#sec-backlinks" data-outline-anchor="sec-backlinks">相关引用与回链</a></li></ul></nav><div class="outline-foot"><span class="outline-foot-progress" data-outline-scroll-pct>浏览进度 0%</span><button type="button" class="outline-top-btn" data-scroll-top>↑ 回顶部</button></div></div></aside>
   <main class="container">
   <article>
@@ -96,7 +97,7 @@
 <h2 id="sec-1">一、浮冰合拢时，船身怎样抬升？</h2>
 <p>1881 年，美国（United States）探险船珍妮特号（<em>Jeannette</em>）在新西伯利亚群岛（New Siberian Islands）附近被冰挤沉。三年后，格陵兰（Greenland）海岸发现了船上的遗物。气象学家亨里克·莫恩（Henrik Mohn）据此提出北冰洋中可能有一道自东向西的海流。南森想到，自己也在格陵兰近海的冰中见过来自西伯利亚（Siberia）的木头和泥土。倘若有船能在冰中安然度过几年，就有机会验证这条漂流路线。</p>
 <p>南森与奥托·斯韦德鲁普（Otto Sverdrup）商议方案，请科林·阿彻（Colin Archer）设计建造。1892 年 10 月 26 日，新船在拉尔维克（Larvik）下水。南森的妻子伊娃（Eva Nansen）为它命名，挪威语 <em>Fram</em> 意为“前进”。<a href="https://frammuseum.no/en/polar-history/vessels/the-polar-ship-fram/">馆方船史</a>保留了几项能看出设计用意的尺寸。</p>
-<ul><li><strong>短而宽的船身。</strong> 船长约 39 米，宽 11 米，吃水约 5 米。舷侧向船底圆转，龙骨只在底板下露出很浅的一截。浮冰从两侧压向内收的斜面时，压力有一部分向上，船身便有可能随之抬升。宽大的船身有利于承受冰压，代价是到了开阔海面，船会剧烈横摇。</li><li><strong>可以损失的外层。</strong> 橡木肋骨两根并合，肋组之间只隔约 5 厘米。肋骨内侧铺松木板，外侧包两层橡木，再覆一层绿心木（greenheart）护板。护板的固定方式经过特意安排，即使冰把它扯掉，也不致严重损坏里面的船壳。</li><li><strong>可以收起的舵和螺旋桨。</strong> 船尾留出两道竖井，遇冰时能把舵和螺旋桨分别提起。这两件伸到船体外的部件最容易直接撞上浮冰。</li></ul>
+<ul><li><strong>短而宽的船身。</strong> 船体全长约 39 米，最大宽度约 11 米，吃水约 5 米。舷侧向船底圆转，龙骨只在底板下露出很浅的一截。浮冰从两侧压向内收的斜面时，压力有一部分向上，船身便有可能随之抬升。宽大的船身有利于承受冰压，代价是到了开阔海面，船会剧烈横摇。</li><li><strong>可以损失的外层。</strong> 橡木肋骨两根并合，肋组之间只隔约 5 厘米。肋骨内侧铺松木板，外侧包两层橡木，再覆一层绿心樟（greenheart）护板。护板的固定方式经过特意安排，即使冰把它扯掉，也不致严重损坏里面的船壳。</li><li><strong>可以收起的舵和螺旋桨。</strong> 船尾留出两道竖井，遇冰时能把舵和螺旋桨分别提起。这两件伸到船体外的部件最容易直接撞上浮冰。</li></ul>
 <figure class="article-figure"><img src="/polar/notes/assets/fram-hull-lift-principle.svg" alt="传统直壁船体与弗拉姆号（Fram）圆底内收船体在浮冰挤压下的受力对比示意" loading="lazy" /><figcaption>传统直壁船体与弗拉姆号（<em>Fram</em>）圆底内收船体在浮冰挤压下的受力对比示意（书探极地绘制）</figcaption></figure>
 <h2 id="sec-2">二、三次远征，两次大改装</h2>
 <div class="table-wrap stack-table"><table><thead><tr><th>航次</th><th>领队与任务</th><th>船与人的行程</th></tr></thead><tbody><tr><td data-label="航次"><a href="https://frammuseum.no/en/polar-history/expeditions/the-first-fram-expedition-1893-1896/">第一次弗拉姆号远征</a>（<em>The First Fram Expedition</em>，1893—1896）</td><td data-label="领队与任务">南森主持科学考察，斯韦德鲁普任船长</td><td data-label="船与人的行程">船随冰向西漂，最北到北纬 85°57′。南森与亚尔马·约翰森（Hjalmar Johansen）已先行离船，带着犬橇滑雪走到北纬 86°14′。</td></tr><tr><td data-label="航次"><a href="https://frammuseum.no/en/polar-history/expeditions/the-second-fram-expedition-1898-1902/">第二次弗拉姆号远征</a>（<em>The Second Fram Expedition</em>，1898—1902）</td><td data-label="领队与任务">斯韦德鲁普领队，勘测格陵兰西面的岛屿</td><td data-label="船与人的行程">船在埃尔斯米尔岛（Ellesmere Island）一带过了四个冬天。队员以船为基地，乘犬橇测绘加拿大北极群岛（Canadian Arctic Archipelago）约 20 万平方公里的地域。</td></tr><tr><td data-label="航次"><a href="https://frammuseum.no/en/polar-history/expeditions/the-third-fram-expedition-1910-1914/">第三次弗拉姆号远征</a>（<em>The Third Fram Expedition</em>，1910—1914）</td><td data-label="领队与任务">阿蒙森领队，托瓦尔德·尼尔森（Thorvald Nilsen）任船长</td><td data-label="船与人的行程">1911 年 6 至 8 月，海上队在南大西洋（South Atlantic）完成 60 个测站的观测。12 月 14 日，陆上队中的五人首抵南极点（South Pole）。</td></tr></tbody></table></div>
@@ -120,7 +121,7 @@
 <ul><li><a href="https://frammuseum.no/en/polar-history/vessels/the-polar-ship-fram/">弗拉姆号的建造、改装、返航与保存记录</a></li><li><a href="https://www.gutenberg.org/cache/epub/3415/pg3415-images.html">尼尔森记述的航程和船员名单，见《南极》第二卷</a></li><li><a href="https://frammuseum.no/en/polar-history/explorers/hjalmar-riiser-larsen-1890-1965-en/">里瑟-拉森的飞行与领航经历</a></li><li><a href="https://frammuseum.no/en/polar-history/">弗拉姆博物馆极地史总览</a></li></ul>
     </div>
 
-    <section class="backlinks-box" id="sec-backlinks"><h3>引用本考据的章节</h3><ul><li><a href="/polar/books/south-pole/00-dedication-and-first-account-1/">《南极》· 扉页、献词与远征初报（上）：大冰障立站与越冬</a></li></ul></section>
+    <section class="backlinks-box" id="sec-backlinks"><h3>引用本考据的章节与专题</h3><ul><li><a href="/polar/books/south-pole/00-dedication-and-first-account-1/">《南极》· 扉页、献词与远征初报（上）：大冰障立站与越冬</a></li><li><a href="/polar/books/south-pole/02-introduction/">《南极》· 南森序：论远征之难与阿蒙森其人</a></li><li><a href="/polar/notes/fram-museum-polar-expeditions/">〔极地考据〕· 弗拉姆博物馆极地远征编年：1888—1926 八大探险全览</a></li></ul></section>
   </article>
 </main>
 

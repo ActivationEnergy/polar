@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+<title id="title">量到帐篷，量到途中，还是量到终点？</title>
+<desc id="desc">沿一段约七点四公里长的直路走。以起点距极点二点八公里、路线最近处距极点五百米为例，经过垂足时离极点最近。</desc>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.narrow{display:none}
+@media(max-width:600px){.wide{display:none}.narrow{display:inline}}
+@media(prefers-reduced-motion:no-preference){
+#play:target .route{animation:outward 9s ease-in-out infinite}
+#play:target .foot{animation:near 9s ease-in-out infinite}
+#play:target .pace{animation:walk 9s ease-in-out infinite}
+}
+@keyframes outward{0%,8%{stroke-dashoffset:1;opacity:1}35%,49%{stroke-dashoffset:0.6277033}82%,96%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes near{0%,26%,100%{opacity:0}35%,95%{opacity:1}}
+@keyframes walk{0%,8%{transform:translateX(0);opacity:1}35%,49%{transform:translateX(var(--approach))}82%,96%{transform:translateX(var(--total));opacity:1}97%,100%{transform:translateX(var(--total));opacity:0}}
+.pace{display:none}
+@media(prefers-reduced-motion:no-preference){#play:target .pace{display:inline}}
+</style>
+<g id="play">
+<svg width="100%" height="100%" class="wide" viewBox="0 0 840 380">
+<path d="M88 224L335.205 179.135" stroke="#585d56" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="192.186" y="158" font-size="21" fill="#1f3537" font-weight="610" text-anchor="middle">2.8 公里</text>
+<text x="88" y="267" font-size="21" fill="#1f3537" font-weight="620" text-anchor="middle">帐篷</text>
+<text x="752" y="267" font-size="21" fill="#1f3537" font-weight="620" text-anchor="middle">终点</text>
+<path d="M88 224L752 224" stroke="#1d6667" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6"/>
+<g class="route">
+<path d="M88 224L752 224" stroke="#1d6667" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"/>
+</g>
+<circle cx="88" cy="224" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<circle cx="752" cy="224" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<text x="335.205" y="66" font-size="24" fill="#993920" font-weight="650" text-anchor="middle">南极点</text>
+<path d="M335.205 83L335.205 164.135" stroke="#993920" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6"/>
+<g class="foot">
+<path d="M335.205 224L335.205 179.135" stroke="#993920" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M335.205 212L347.205 212L347.205 224" stroke="#993920" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="335.205" cy="224" r="6" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<path d="M341.205 201.568L445.205 201.568" stroke="#998979" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="454.205" y="208.568" font-size="21" fill="#993920" font-weight="600" text-anchor="start">500 米（示例）</text>
+<text x="335.205" y="267" font-size="21" fill="#993920" font-weight="620" text-anchor="middle">最近处</text>
+</g>
+<circle cx="335.205" cy="179.135" r="10" fill="#fffaf0" stroke="#993920" stroke-width="3" />
+<circle cx="335.205" cy="179.135" r="4" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<g class="pace" style="--approach:247.205px;--total:664px">
+<circle cx="88" cy="224" r="12" fill="#fffaf0" stroke="#1f3537" stroke-width="2.8" />
+<circle cx="88" cy="224" r="7" fill="#1d6667" stroke="#fffaf0" stroke-width="2" />
+</g>
+<path d="M88 311L752 311" stroke="#1f3537" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96.572 305.85L88 311L96.572 316.15" stroke="#1f3537" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M743.428 316.15L752 311L743.428 305.85" stroke="#1f3537" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="420" y="350" font-size="22" fill="#1f3537" font-weight="600" text-anchor="middle">走了约 7.4 公里</text>
+</svg>
+<svg width="100%" height="100%" class="narrow" viewBox="0 0 600 420">
+<path d="M65 229L239.979 197.243" stroke="#585d56" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="135.24" y="172" font-size="24" fill="#1f3537" font-weight="610" text-anchor="middle">2.8 公里</text>
+<text x="65" y="272" font-size="24" fill="#1f3537" font-weight="620" text-anchor="middle">帐篷</text>
+<text x="535" y="272" font-size="24" fill="#1f3537" font-weight="620" text-anchor="middle">终点</text>
+<path d="M65 229L535 229" stroke="#1d6667" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6"/>
+<g class="route">
+<path d="M65 229L535 229" stroke="#1d6667" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"/>
+</g>
+<circle cx="65" cy="229" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<circle cx="535" cy="229" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<text x="239.979" y="66" font-size="27" fill="#993920" font-weight="650" text-anchor="middle">南极点</text>
+<path d="M239.979 83L239.979 182.243" stroke="#993920" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6"/>
+<g class="foot">
+<path d="M239.979 229L239.979 197.243" stroke="#993920" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M239.979 217L251.979 217L251.979 229" stroke="#993920" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="239.979" cy="229" r="6" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<path d="M245.979 213.122L323.979 213.122" stroke="#998979" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="332.979" y="220.122" font-size="24" fill="#993920" font-weight="600" text-anchor="start">500 米（示例）</text>
+<text x="239.979" y="272" font-size="24" fill="#993920" font-weight="620" text-anchor="middle">最近处</text>
+</g>
+<circle cx="239.979" cy="197.243" r="10" fill="#fffaf0" stroke="#993920" stroke-width="3" />
+<circle cx="239.979" cy="197.243" r="4" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<g class="pace" style="--approach:174.979px;--total:470px">
+<circle cx="65" cy="229" r="12" fill="#fffaf0" stroke="#1f3537" stroke-width="2.8" />
+<circle cx="65" cy="229" r="7" fill="#1d6667" stroke="#fffaf0" stroke-width="2" />
+</g>
+<path d="M65 351L535 351" stroke="#1f3537" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M73.572 345.85L65 351L73.572 356.15" stroke="#1f3537" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.428 356.15L535 351L526.428 345.85" stroke="#1f3537" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="300" y="390" font-size="25" fill="#1f3537" font-weight="600" text-anchor="middle">走了约 7.4 公里</text>
+</svg>
+</g>
+</svg>

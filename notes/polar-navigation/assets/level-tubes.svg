@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+<title id="title">用水准管检查玻璃镜面</title>
+<desc id="desc">先横向后纵向，两次放置的方向相互垂直。右图中镜面后端高，气泡也移向后端。</desc>
+<style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.narrow{display:none}@media(max-width:600px){.wide{display:none}.narrow{display:inline}}</style>
+<svg width="100%" height="100%" class="wide" viewBox="0 0 840 380">
+<text x="420.0" y="34" font-size="22" fill="#213b3c" font-weight="650" text-anchor="middle">镜面横着放平了，纵向还要再查</text>
+<text x="210.0" y="75" font-size="20" fill="#176966" font-weight="650" text-anchor="middle">横向 · 气泡居中</text>
+<line x1="22.5" x2="397.5" y1="218" y2="218" stroke="#968368" stroke-width="2" stroke-dasharray="6 5"></line>
+<g transform="translate(210.0 170) rotate(0)"><path d="M -177.5 0 Q 0 -34 177.5 0 L 177.5 40 Q 0 6 -177.5 40 Z" fill="#e3edda" stroke="#46736d" stroke-width="2"></path>
+<ellipse cx="0" cy="-2.0" rx="18" ry="13" fill="white" stroke="#176966" stroke-width="2.7"></ellipse>
+<line x1="-24" x2="-24" y1="-22" y2="33" stroke="#213b3c" stroke-width="2" stroke-dasharray="none"></line>
+<line x1="24" x2="24" y1="-22" y2="33" stroke="#213b3c" stroke-width="2" stroke-dasharray="none"></line>
+<rect x="-183.5" y="43" width="367.0" height="10" rx="3" stroke="none" stroke-width="1.8" fill="#213b3c"></rect>
+<line x1="-182.5" x2="182.5" y1="42" y2="42" stroke="#76b0b4" stroke-width="4" stroke-dasharray="none"></line>
+</g>
+<text x="37.5" y="265" font-size="20" fill="#576663" font-weight="560" text-anchor="middle">左</text>
+<text x="382.5" y="265" font-size="20" fill="#576663" font-weight="560" text-anchor="middle">右</text>
+<text x="210.0" y="309" font-size="20" fill="#176966" font-weight="640" text-anchor="middle">两端等高</text>
+<text x="630.0" y="75" font-size="20" fill="#963e2d" font-weight="650" text-anchor="middle">纵向 · 后端偏高</text>
+<line x1="442.5" x2="817.5" y1="218" y2="218" stroke="#968368" stroke-width="2" stroke-dasharray="6 5"></line>
+<g transform="translate(630.0 170) rotate(-8)"><path d="M -177.5 0 Q 0 -34 177.5 0 L 177.5 40 Q 0 6 -177.5 40 Z" fill="#e3edda" stroke="#46736d" stroke-width="2"></path>
+<ellipse cx="81.65" cy="1.6" rx="18" ry="13" fill="white" stroke="#963e2d" stroke-width="2.7"></ellipse>
+<line x1="-24" x2="-24" y1="-22" y2="33" stroke="#213b3c" stroke-width="2" stroke-dasharray="none"></line>
+<line x1="24" x2="24" y1="-22" y2="33" stroke="#213b3c" stroke-width="2" stroke-dasharray="none"></line>
+<rect x="-183.5" y="43" width="367.0" height="10" rx="3" stroke="none" stroke-width="1.8" fill="#213b3c"></rect>
+<line x1="-182.5" x2="182.5" y1="42" y2="42" stroke="#76b0b4" stroke-width="4" stroke-dasharray="none"></line>
+</g>
+<text x="457.5" y="265" font-size="20" fill="#576663" font-weight="560" text-anchor="middle">前</text>
+<text x="802.5" y="265" font-size="20" fill="#576663" font-weight="560" text-anchor="middle">后</text>
+<text x="630.0" y="309" font-size="20" fill="#963e2d" font-weight="640" text-anchor="middle">气泡往高处走</text>
+<line x1="420.0" x2="420.0" y1="63" y2="328" stroke="#a9b6af" stroke-width="1.4" stroke-dasharray="none"></line>
+<text x="420.0" y="362" font-size="20" fill="#213b3c" font-weight="560" text-anchor="middle">调低后端，等气泡居中，再横过来复查。</text>
+</svg>
+<svg width="100%" height="100%" class="narrow" viewBox="0 0 600 420">
+<text x="300.0" y="34" font-size="24" fill="#213b3c" font-weight="650" text-anchor="middle">镜面横着放平了，纵向还要再查</text>
+<text x="150.0" y="87" font-size="22" fill="#176966" font-weight="650" text-anchor="middle">横向 · 气泡居中</text>
+<line x1="22.5" x2="277.5" y1="230" y2="230" stroke="#968368" stroke-width="2" stroke-dasharray="6 5"></line>
+<g transform="translate(150.0 182) rotate(0)"><path d="M -117.5 0 Q 0 -34 117.5 0 L 117.5 40 Q 0 6 -117.5 40 Z" fill="#e3edda" stroke="#46736d" stroke-width="2"></path>
+<ellipse cx="0" cy="-2.0" rx="18" ry="13" fill="white" stroke="#176966" stroke-width="2.7"></ellipse>
+<line x1="-24" x2="-24" y1="-22" y2="33" stroke="#213b3c" stroke-width="2" stroke-dasharray="none"></line>
+<line x1="24" x2="24" y1="-22" y2="33" stroke="#213b3c" stroke-width="2" stroke-dasharray="none"></line>
+<rect x="-123.5" y="43" width="247.0" height="10" rx="3" stroke="none" stroke-width="1.8" fill="#213b3c"></rect>
+<line x1="-122.5" x2="122.5" y1="42" y2="42" stroke="#76b0b4" stroke-width="4" stroke-dasharray="none"></line>
+</g>
+<text x="37.5" y="277" font-size="22" fill="#576663" font-weight="560" text-anchor="middle">左</text>
+<text x="262.5" y="277" font-size="22" fill="#576663" font-weight="560" text-anchor="middle">右</text>
+<text x="150.0" y="349" font-size="22" fill="#176966" font-weight="640" text-anchor="middle">两端等高</text>
+<text x="450.0" y="87" font-size="22" fill="#963e2d" font-weight="650" text-anchor="middle">纵向 · 后端偏高</text>
+<line x1="322.5" x2="577.5" y1="230" y2="230" stroke="#968368" stroke-width="2" stroke-dasharray="6 5"></line>
+<g transform="translate(450.0 182) rotate(-8)"><path d="M -117.5 0 Q 0 -34 117.5 0 L 117.5 40 Q 0 6 -117.5 40 Z" fill="#e3edda" stroke="#46736d" stroke-width="2"></path>
+<ellipse cx="54.05" cy="1.6" rx="18" ry="13" fill="white" stroke="#963e2d" stroke-width="2.7"></ellipse>
+<line x1="-24" x2="-24" y1="-22" y2="33" stroke="#213b3c" stroke-width="2" stroke-dasharray="none"></line>
+<line x1="24" x2="24" y1="-22" y2="33" stroke="#213b3c" stroke-width="2" stroke-dasharray="none"></line>
+<rect x="-123.5" y="43" width="247.0" height="10" rx="3" stroke="none" stroke-width="1.8" fill="#213b3c"></rect>
+<line x1="-122.5" x2="122.5" y1="42" y2="42" stroke="#76b0b4" stroke-width="4" stroke-dasharray="none"></line>
+</g>
+<text x="337.5" y="277" font-size="22" fill="#576663" font-weight="560" text-anchor="middle">前</text>
+<text x="562.5" y="277" font-size="22" fill="#576663" font-weight="560" text-anchor="middle">后</text>
+<text x="450.0" y="349" font-size="22" fill="#963e2d" font-weight="640" text-anchor="middle">气泡往高处走</text>
+<line x1="300.0" x2="300.0" y1="63" y2="368" stroke="#a9b6af" stroke-width="1.4" stroke-dasharray="none"></line>
+<text x="300.0" y="402" font-size="22" fill="#213b3c" font-weight="560" text-anchor="middle">调低后端，等气泡居中，再横过来复查。</text>
+</svg>
+</svg>

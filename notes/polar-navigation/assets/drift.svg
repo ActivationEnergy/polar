@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+<title id="title">为什么只量出一角分八的降幅？</title>
+<desc id="desc">以三角分的降幅作近似示意。太阳由北转南，日高下降。太阳直射点南移，又把太阳抬高约一点二角分。两者相抵，留下约一点八角分的降幅。</desc>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.narrow{display:none}
+@media(max-width:600px){.wide{display:none}.narrow{display:inline}}
+
+</style>
+<svg width="100%" height="100%" class="wide" viewBox="0 0 840 380">
+<text x="420" y="34" font-size="21" fill="#1f3537" font-weight="650" text-anchor="middle">太阳从高处往低处走的半天里</text>
+<path d="M75.6 93L772.8 93" stroke="#1f3537" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="277.2" y="81" font-size="20" fill="#1f3537" font-weight="580" text-anchor="middle">起初的高度</text>
+<path d="M75.6 295L772.8 295" stroke="#998979" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M403.2 214.2L772.8 214.2" stroke="#1d6667" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M277.2 93L277.2 295" stroke="#998979" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M272.05 276.328L277.2 284.9L282.35 276.328" stroke="#998979" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M470.4 295L470.4 214.2" stroke="#a56a19" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M475.55 231.66L470.4 223.088L465.25 231.66" stroke="#a56a19" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M638.4 93L638.4 214.2" stroke="#993920" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M633.25 197.386L638.4 205.958L643.55 197.386" stroke="#993920" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="264.2" y="184" font-size="20" fill="#585d56" font-weight="550" text-anchor="end">原会降低</text>
+<text x="264.2" y="222" font-size="26" fill="#1f3537" font-weight="640" text-anchor="end">约 3′</text>
+<g paint-order="stroke fill" stroke="#f7f4ea" stroke-width="5" stroke-linejoin="round">
+<text x="654.4" y="145.52" font-size="20" fill="#993920" font-weight="630" text-anchor="start">实际降低</text>
+<text x="654.4" y="184.52" font-size="27" fill="#993920" font-weight="660" text-anchor="start">1.8′</text>
+</g>
+<g paint-order="stroke fill" stroke="#f7f4ea" stroke-width="5" stroke-linejoin="round">
+<text x="488.4" y="249.2" font-size="20" fill="#a56a19" font-weight="660" text-anchor="start">又升高约 1.2′</text>
+</g>
+<text x="420" y="355" font-size="20" fill="#1d6667" font-weight="610" text-anchor="middle">直射点南移，抵消了一部分降幅</text>
+</svg>
+<svg width="100%" height="100%" class="narrow" viewBox="0 0 600 420">
+<text x="300" y="34" font-size="23" fill="#1f3537" font-weight="650" text-anchor="middle">太阳从高处往低处走的半天里</text>
+<path d="M54 93L552 93" stroke="#1f3537" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="198" y="81" font-size="22" fill="#1f3537" font-weight="580" text-anchor="middle">起初的高度</text>
+<path d="M54 311L552 311" stroke="#998979" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M288 223.8L552 223.8" stroke="#1d6667" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M198 93L198 311" stroke="#998979" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M192.85 291.528L198 300.1L203.15 291.528" stroke="#998979" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M336 311L336 223.8" stroke="#a56a19" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M341.15 241.964L336 233.392L330.85 241.964" stroke="#a56a19" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M456 93L456 223.8" stroke="#993920" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M450.85 206.334L456 214.906L461.15 206.334" stroke="#993920" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="185" y="192" font-size="22" fill="#585d56" font-weight="550" text-anchor="end">原会降低</text>
+<text x="185" y="230" font-size="28" fill="#1f3537" font-weight="640" text-anchor="end">约 3′</text>
+<g paint-order="stroke fill" stroke="#f7f4ea" stroke-width="5" stroke-linejoin="round">
+<text x="472" y="149.68" font-size="22" fill="#993920" font-weight="630" text-anchor="start">实际降低</text>
+<text x="472" y="188.68" font-size="29" fill="#993920" font-weight="660" text-anchor="start">1.8′</text>
+</g>
+<g paint-order="stroke fill" stroke="#f7f4ea" stroke-width="5" stroke-linejoin="round">
+<text x="354" y="258.8" font-size="22" fill="#a56a19" font-weight="660" text-anchor="start">又升高约 1.2′</text>
+</g>
+<text x="300" y="395" font-size="22" fill="#1d6667" font-weight="610" text-anchor="middle">直射点南移，抵消了一部分降幅</text>
+</svg>
+</svg>

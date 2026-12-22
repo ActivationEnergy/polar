@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-mode="light" data-show-en="true" data-en-key="polar.showEn" data-feed-density="compact">
+<html lang="zh-CN" data-mode="light" data-show-en="true" data-en-key="" data-feed-density="compact">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,7 +21,8 @@
         } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
           r.setAttribute("data-mode", "dark");
         }
-        if (localStorage.getItem(r.getAttribute("data-en-key")) === "false") {
+        var enKey = r.getAttribute("data-en-key");
+        if (enKey && localStorage.getItem(enKey) === "false") {
           r.setAttribute("data-show-en", "false");
         }
         var d = localStorage.getItem("polar.feedDensity");
@@ -92,12 +93,35 @@
     <h2>阅读体例</h2>
     <ul>
       <li><strong>中文在上、英文在下</strong>：每段中文译文之下紧附英文原典，以古籍双竖线与 <code>〔原文〕</code> 标识区隔。</li>
-      <li><strong>一键隐藏原文</strong>：点击阅读页顶栏的 <code>隐藏原文 / 显示原文</code> 按钮（或按键盘 <code>E</code> 键），即可在纯译文与中英对照之间自由切换，偏好自动记忆。</li>
-      <li><strong>极地考据</strong>：以现代白话解析极地天文定位、船体工程、装备营养与路线策略，涉及原著一手史料时同步提供中英双语对照。</li>
+      <li>阅读<strong>全书连载</strong>时，可用顶栏的 <code>隐藏原文 / 显示原文</code> 按钮或键盘 <code>E</code> 键切换阅读方式。下一篇会沿用你的选择。</li>
+      <li><strong>极地考据</strong>用现代白话讲解天文定位、船体工程、装备营养与路线策略。引文始终保留中英对照，宽屏左右并排，窄屏上下排列。</li>
     </ul>
 
     <h2>版权与素材说明</h2>
-    <p>原著《南极》（<em>The South Pole</em>, 1912，A. G. Chater 英译本）已进入公有领域，底本采用阿德莱德大学电子书版本。站内历史照片与路线图均选自公有领域档案或 Wikimedia Commons（遵循各自 CC 许可并逐张注明来源）。中文译文、考据文章及原创示意图由 ActivationEnergy 撰写与绘制。</p>
+    <p>原著《南极》（<em>The South Pole</em>, 1912，A. G. Chater 英译本）已进入公有领域，底本采用阿德莱德大学电子书版本。中文译文、考据文章及原创示意图由 ActivationEnergy 译写、绘制。各篇所引或改编的文字、历史照片和图版，来源与许可见篇末说明或图注。</p>
+
+    <h2>考据所据条目与图版</h2>
+    <p>下列英文维基百科（Wikipedia）条目由各条目的贡献者合写。本站节译或改写后，另据原书、日记和观测资料校订。改编部分沿用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 许可。原址可复制查阅，条目页的 <em>View history</em> 列出历次修改及作者。版本号取自留存的 PDF 页尾。</p>
+    <div class="source-records">
+      <h3 id="source-amundsen">阿蒙森南极点远征</h3>
+      <p><em>Amundsen's South Pole expedition</em> · 版本 1391608102<br>
+        <code>https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition</code></p>
+      <h3 id="source-comparison">两队的筹备与行程</h3>
+      <p><em>Comparison of the Amundsen and Scott expeditions</em> · 版本 1391460395<br>
+        <code>https://en.wikipedia.org/wiki/Comparison_of_the_Amundsen_and_Scott_expeditions</code></p>
+      <p>路线图由 Shakki 绘制，Soerfm 裁切。本站将裁切版缩放、转码，沿用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 许可。裁切版收录于维基共享资源（Wikimedia Commons）。<br>
+        <code>https://commons.wikimedia.org/wiki/File:Antarctic_expedition_map_%28Amundsen_-_Scott%29-en-crop.png</code></p>
+      <h3 id="source-scott">特拉诺瓦号南极探险</h3>
+      <p><em>Terra Nova Expedition</em> · 版本 1391468235<br>
+        <code>https://en.wikipedia.org/wiki/Terra_Nova_Expedition</code></p>
+      <h3 id="source-navigation">天文导航与六分仪</h3>
+      <p><em>Celestial navigation</em> 与 <em>Sextant</em> · 未留存底本版本号<br>
+        <code>https://en.wikipedia.org/wiki/Celestial_navigation</code><br>
+        <code>https://en.wikipedia.org/wiki/Sextant</code></p>
+      <h3 id="source-horizon">人工地平仪</h3>
+      <p><em>Artificial horizon</em> · 未留存底本版本号。原址现转至 <em>Attitude indicator</em>，其中的历史部分叙及陆上测高。<br>
+        <code>https://en.wikipedia.org/wiki/Artificial_horizon</code></p>
+    </div>
 
     <h2>更多入口与权威参考</h2>
     <ul>

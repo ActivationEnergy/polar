@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+<title id="title">在局部海图上求船位</title>
+<desc id="desc">红色为第一次位置线，青色为第二次。两线交点在 A 以东约四点一海里、以北约半海里。</desc>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.narrow{display:none}
+@media(max-width:600px){.wide{display:none}.narrow{display:inline}}
+@media(prefers-reduced-motion:no-preference){
+#play:target .first{animation:first 10s ease-in-out infinite}
+#play:target .second{animation:second 10s ease-in-out infinite}
+#play:target .result{animation:result 10s ease-in-out infinite}
+}
+@keyframes first{0%,100%{opacity:0}14%,93%{opacity:1}}
+@keyframes second{0%,25%,100%{opacity:0}45%,93%{opacity:1}}
+@keyframes result{0%,56%,100%{opacity:0}68%,93%{opacity:1}}
+</style>
+<g id="play">
+<svg width="100%" height="100%" class="wide" viewBox="0 0 840 380">
+<path d="M100 65L100 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M140 65L140 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M180 65L180 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M220 65L220 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M260 65L260 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M300 65L300 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M340 65L340 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M380 65L380 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M420 65L420 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M460 65L460 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M500 65L500 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M540 65L540 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M580 65L580 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M620 65L620 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M660 65L660 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M700 65L700 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M740 65L740 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M100 65L740 65" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M100 105L740 105" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M100 145L740 145" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M100 185L740 185" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M100 225L740 225" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M100 265L740 265" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M100 305L740 305" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M100 345L740 345" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M114 134L114 72" stroke="#1f3537" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M119.15 80.572L114 72L108.85 80.572" stroke="#1f3537" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="134" y="93" font-size="20" fill="#1f3537" font-weight="560" text-anchor="middle">北</text>
+<text x="728" y="331" font-size="20" fill="#1f3537" font-weight="500" text-anchor="end">东</text>
+<path d="M100 22L134 22" stroke="#993920" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="146" y="29" font-size="20" fill="#993920" font-weight="610" text-anchor="start">12:00 位置线</text>
+<path d="M536 22L570 22" stroke="#1d6667" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<text x="582" y="29" font-size="20" fill="#1d6667" font-weight="610" text-anchor="start">16:00 位置线</text>
+<circle cx="340" cy="225" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<text x="318" y="233" font-size="23" fill="#1f3537" font-weight="560" text-anchor="middle">A</text>
+<g class="first">
+<path d="M340 225L404.822 134.387" stroke="#993920" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M365.132 105.994L608.151 279.843" stroke="#993920" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M398.422 143.333L407.368 149.733L413.768 140.787" stroke="#585d56" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="404.822" cy="134.387" r="6" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<text x="371.822" y="153.387" font-size="23" fill="#993920" font-weight="560" text-anchor="middle">B</text>
+</g>
+<g class="second">
+<path d="M340 225L384.621 288.498" stroke="#1d6667" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M312.62 339.093L607.169 132.112" stroke="#1d6667" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 5"/>
+<path d="M378.297 279.498L387.297 273.174L393.621 282.174" stroke="#585d56" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="384.621" cy="288.498" r="6" fill="#1d6667" stroke="#fffaf0" stroke-width="2" />
+<text x="352.621" y="287.498" font-size="23" fill="#1d6667" font-weight="560" text-anchor="middle">C</text>
+</g>
+<g class="result">
+<circle cx="503.488" cy="204.97" r="12" fill="#fffaf0" stroke="#1f3537" stroke-width="2.5" />
+<circle cx="503.488" cy="204.97" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<text x="526.488" y="212.97" font-size="21" fill="#1f3537" font-weight="650" text-anchor="start">乙 · 船位</text>
+</g>
+</svg>
+<svg width="100%" height="100%" class="narrow" viewBox="0 0 600 420">
+<path d="M48 78L48 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M90 78L90 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M132 78L132 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M174 78L174 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M216 78L216 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M258 78L258 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M300 78L300 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M342 78L342 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M384 78L384 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M426 78L426 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M468 78L468 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M510 78L510 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M552 78L552 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M48 78L552 78" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M48 120L552 120" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M48 162L552 162" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M48 204L552 204" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M48 246L552 246" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M48 288L552 288" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M48 330L552 330" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M48 372L552 372" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M62 147L62 85" stroke="#1f3537" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M67.15 93.572L62 85L56.85 93.572" stroke="#1f3537" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="82" y="106" font-size="24" fill="#1f3537" font-weight="560" text-anchor="middle">北</text>
+<text x="540" y="358" font-size="24" fill="#1f3537" font-weight="500" text-anchor="end">东</text>
+<path d="M48 22L82 22" stroke="#993920" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="94" y="29" font-size="24" fill="#993920" font-weight="610" text-anchor="start">12:00 位置线</text>
+<path d="M333 22L367 22" stroke="#1d6667" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<text x="379" y="29" font-size="24" fill="#1d6667" font-weight="610" text-anchor="start">16:00 位置线</text>
+<circle cx="216" cy="246" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<text x="194" y="254" font-size="27" fill="#1f3537" font-weight="560" text-anchor="middle">A</text>
+<g class="first">
+<path d="M216 246L284.063 150.857" stroke="#993920" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M242.389 121.044L497.558 303.585" stroke="#993920" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M277.663 159.803L286.609 166.203L293.009 157.257" stroke="#585d56" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="284.063" cy="150.857" r="6" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<text x="251.063" y="169.857" font-size="27" fill="#993920" font-weight="560" text-anchor="middle">B</text>
+</g>
+<g class="second">
+<path d="M216 246L262.852 312.673" stroke="#1d6667" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M187.251 365.798L496.527 148.468" stroke="#1d6667" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 5"/>
+<path d="M256.528 303.673L265.528 297.349L271.852 306.349" stroke="#585d56" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="262.852" cy="312.673" r="6" fill="#1d6667" stroke="#fffaf0" stroke-width="2" />
+<text x="230.852" y="311.673" font-size="27" fill="#1d6667" font-weight="560" text-anchor="middle">C</text>
+</g>
+<g class="result">
+<circle cx="387.662" cy="224.969" r="12" fill="#fffaf0" stroke="#1f3537" stroke-width="2.5" />
+<circle cx="387.662" cy="224.969" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<text x="410.662" y="232.969" font-size="25" fill="#1f3537" font-weight="650" text-anchor="start">乙 · 船位</text>
+</g>
+</svg>
+</g>
+</svg>

@@ -1,7 +1,32 @@
 /* 书探极地 · Reader Controls (Original Toggle, Night Mode, Font Scale, Width Slider, Feed Density, Home Tabs, Hover Outline) */
 (function () {
   const root = document.documentElement;
-  const KEY_EN = root.getAttribute("data-en-key") || "polar.showEn";
+
+  // The SVG stays still until its #play group is targeted. PNG is the offline fallback.
+  document.querySelectorAll('.article-figure img[src$="-motion.svg"]').forEach((img) => {
+    const motion = img.getAttribute("src");
+    if (!motion || /^(?:https?:)?\/\//.test(motion)) return;
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "ctrl-btn diagram-toggle";
+    function show(playing) {
+      const src = playing ? motion + "#play" : motion;
+      if (img.getAttribute("src") !== src) img.src = src;
+      toggle.textContent = playing ? "切回静图" : "播放图解";
+      toggle.setAttribute("aria-pressed", String(playing));
+    }
+    img.addEventListener("error", () => {
+      toggle.remove();
+      img.style.aspectRatio = "auto";
+      img.src = motion.replace(/\.svg$/, ".png");
+    }, { once: true });
+    toggle.addEventListener("click", () => show(toggle.getAttribute("aria-pressed") !== "true"));
+    show(false);
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      img.insertAdjacentElement("afterend", toggle);
+    }
+  });
+  const KEY_EN = root.getAttribute("data-en-key");
   const KEY_MODE = "polar.mode";
   const KEY_FONT_STEP = "polar.fontStep";
   const KEY_WIDTH = "contentWidth";
@@ -158,6 +183,7 @@
   /* ---- Floating Outline (Upper-Right Hover-to-Open Minimap Rail + Click-to-Pin) ---- */
   const outlineEl = document.getElementById("floating-outline");
   const outlineFab = document.getElementById("outline-fab");
+  const readerToc = document.querySelector("[data-open-toc]");
   const outlinePanel = document.getElementById("outline-panel");
   const outlineBody = outlineEl ? outlineEl.querySelector("[data-outline-body]") : null;
   const outlineFilter = outlineEl ? outlineEl.querySelector("[data-outline-filter]") : null;
@@ -190,9 +216,12 @@
     if (!outlineEl) return "floating";
     if (root.getAttribute("data-sidenotes") === "active") return "floating";
     const main = document.querySelector("main.container, main.container-wide");
-    if (!main || window.innerWidth < 1120) return "floating";
+    if (!main) return "floating";
     const rect = main.getBoundingClientRect();
-    const freeRight = window.innerWidth - rect.right;
+    const freeRight = root.clientWidth - rect.right;
+    // A wide reading column can leave no margin even on a desktop.
+    if (readerToc && freeRight < 80) return "toolbar";
+    if (window.innerWidth < 1120) return "floating";
     return freeRight >= 336 ? "docked" : "floating";
   }
 
@@ -232,12 +261,17 @@
     if (outlineFab) {
       outlineFab.setAttribute("aria-expanded", expanded ? "true" : "false");
     }
+    if (readerToc) readerToc.setAttribute("aria-expanded", String(expanded));
     if (expanded) {
       requestAnimationFrame(scrollCurrentOutlineItemIntoView);
     }
   }
 
   function setOutlinePinned(pinned) {
+    if (outlineEl && outlineEl.dataset.outlineDock === "toolbar") {
+      setOutlineExpanded(pinned);
+      return;
+    }
     outlinePinned = Boolean(pinned);
     try { localStorage.setItem(KEY_OUTLINE_PINNED, outlinePinned ? "true" : "false"); } catch (_) {}
     syncPinUI();
@@ -259,7 +293,16 @@
   function syncOutlineDock() {
     if (!outlineEl) return;
     const dock = computeDockMode();
+    const changed = outlineEl.dataset.outlineDock !== dock;
     outlineEl.setAttribute("data-outline-dock", dock);
+    if (dock === "toolbar") {
+      // A phone's on-screen keyboard resizes the viewport while searching.
+      // Keep the panel open then, but never carry a pinned rail into the text.
+      outlinePinned = false;
+      if (changed) setOutlineExpanded(false);
+      syncPinUI();
+      return;
+    }
     syncPinUI();
     if (outlinePinned) {
       setOutlineExpanded(true);
@@ -458,7 +501,7 @@
   let feedDensity = "compact";
 
   try {
-    if (localStorage.getItem(KEY_EN) === "false") showEn = false;
+    if (KEY_EN && localStorage.getItem(KEY_EN) === "false") showEn = false;
     const savedMode = localStorage.getItem(KEY_MODE);
     if (savedMode === "dark" || savedMode === "light") {
       mode = savedMode;
@@ -560,6 +603,7 @@
   }
 
   function toggleEn() {
+    if (!KEY_EN) return;
     showEn = !showEn;
     applyShowEn(showEn);
     try { localStorage.setItem(KEY_EN, showEn ? "true" : "false"); } catch (_) {}
@@ -664,9 +708,8 @@
       return;
     }
 
-    const openToc = target.closest("[data-open-toc]");
-    if (openToc && outlineEl) {
-      setOutlinePinned(true);
+    if (readerToc && readerToc.contains(target) && outlineEl) {
+      setOutlinePinned(outlineEl.dataset.outlineState !== "expanded");
       return;
     }
 
@@ -695,7 +738,7 @@
       if (targetEl instanceof HTMLDetailsElement && !targetEl.open) {
         targetEl.open = true;
       }
-      if (!outlinePinned && window.innerWidth <= 640) {
+      if (!outlinePinned && (readerToc || window.innerWidth <= 640)) {
         setOutlineExpanded(false);
       }
       return;
@@ -758,7 +801,7 @@
     if ((e.key === "e" || e.key === "E") && document.querySelector("[data-toggle-en]")) {
       toggleEn();
     } else if ((e.key === "o" || e.key === "O") && outlineEl) {
-      setOutlinePinned(!outlinePinned);
+      setOutlinePinned(outlineEl.dataset.outlineState !== "expanded");
     } else if (e.key === "Escape") {
       closeWidthDropdown(true);
       if (outlineEl && outlineEl.getAttribute("data-outline-state") === "expanded") {
@@ -800,7 +843,7 @@
     pop.style.position = "fixed";
     pop.style.margin = "0";
     pop.style.inset = "auto";
-    const popW = Math.min(372, window.innerWidth - pad * 2);
+    const popW = pop.offsetWidth;
     const popH = pop.offsetHeight || 160;
     const left = Math.min(Math.max(pad, rect.left - 12), window.innerWidth - popW - pad);
     let top = rect.bottom + 8;
@@ -808,7 +851,7 @@
       top = rect.top - popH - 8;
     }
     pop.style.left = left + "px";
-    pop.style.top = top + "px";
+    pop.style.top = Math.max(pad, Math.min(top, window.innerHeight - popH - pad)) + "px";
   }
 
   function layoutSidenotes() {
@@ -967,6 +1010,12 @@
       if (!isOpen && fnPinnedId === id) fnPinnedId = null;
     }, true);
 
+    // Opening an inline note or loading a figure moves later references
+    // without resizing the window. The absolutely positioned notes don't
+    // affect the article body's height.
+    if (sidenoteLayer && window.ResizeObserver) {
+      new ResizeObserver(layoutSidenotes).observe(sidenoteLayer.parentElement);
+    }
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(() => {
         layoutSidenotes();

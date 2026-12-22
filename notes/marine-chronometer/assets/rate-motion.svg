@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420" role="img" aria-labelledby="title desc">
+<title id="title">出海后的钟差</title>
+<desc id="desc">第零天快十秒，第十天快了三十秒。实线是观测所得，离港以后按每天再快两秒推算，到第三十天预计快七十秒。</desc>
+<defs>
+</defs>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.num{font-family:Georgia,serif}.digits{font-family:Menlo,"DejaVu Sans Mono",monospace}
+.marker{display:none}@media(prefers-reduced-motion:no-preference){#play:target .marker{display:inline;animation:follow 8s linear infinite}}
+@keyframes follow{0%,10%{transform:translate(0,0)}30%,43%{transform:translate(146px,-80px)}88%,96%{transform:translate(438px,-240px);opacity:1}98%{transform:translate(438px,-240px);opacity:0}99%{transform:translate(0,0);opacity:0}}
+</style>
+<g id="play">
+<text x="18" y="32" fill="#1f3537" font-size="22" font-weight="550" text-anchor="start" class="">钟差（秒）</text>
+<text x="231" y="109" fill="#5e615b" font-size="22" font-weight="550" text-anchor="start" class="">离港</text>
+<path d="M211 104L211 362" stroke="#a69986" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="47" y="370" fill="#5e615b" font-size="23" font-weight="500" text-anchor="end" class="">0</text>
+<path d="M65 362L503 362" stroke="#1f3537" stroke-width="2" />
+<text x="47" y="290" fill="#5e615b" font-size="23" font-weight="500" text-anchor="end" class="">20</text>
+<path d="M65 282L503 282" stroke="#a69986" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="47" y="210" fill="#5e615b" font-size="23" font-weight="500" text-anchor="end" class="">40</text>
+<path d="M65 202L503 202" stroke="#a69986" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="47" y="130" fill="#5e615b" font-size="23" font-weight="500" text-anchor="end" class="">60</text>
+<path d="M65 122L503 122" stroke="#a69986" stroke-width="1" stroke-dasharray="2 5"/>
+<path d="M65 362L65 58" stroke="#1f3537" stroke-width="1.6" />
+<g transform="translate(65 58) rotate(-90)">
+<path d="M-9 -5.040000000000001L0 0L-9 5.040000000000001" fill="none" stroke="#1f3537" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M65 322L211 242" stroke="#1d6667" stroke-width="5" />
+<path d="M211 242L503 82" stroke="#993920" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="124" y="169" fill="#1d6667" font-size="24" font-weight="600" text-anchor="middle" class="">实测</text>
+<text x="393" y="266" fill="#993920" font-size="25" font-weight="600" text-anchor="middle" class="">推算</text>
+<circle cx="65" cy="322" r="7" fill="#1d6667" stroke="#fffaf0" stroke-width="3"/>
+<text x="107" y="264" fill="#1d6667" font-size="26" font-weight="650" text-anchor="middle" class="">10 秒</text>
+<text x="65" y="403" fill="#1f3537" font-size="22" font-weight="550" text-anchor="middle" class="">起点</text>
+<circle cx="211" cy="242" r="7" fill="#1d6667" stroke="#fffaf0" stroke-width="3"/>
+<text x="167" y="229" fill="#1d6667" font-size="26" font-weight="650" text-anchor="middle" class="">30 秒</text>
+<text x="211" y="403" fill="#1f3537" font-size="22" font-weight="550" text-anchor="middle" class="">第 10 天</text>
+<circle cx="503" cy="82" r="7" fill="#fffaf0" stroke="#993920" stroke-width="3"/>
+<text x="492" y="56" fill="#993920" font-size="26" font-weight="650" text-anchor="middle" class="">70 秒</text>
+<text x="503" y="403" fill="#1f3537" font-size="22" font-weight="550" text-anchor="middle" class="">第 30 天</text>
+<g class="marker">
+<circle cx="65" cy="322" r="14" fill="none" stroke="#993920" stroke-width="2.6"/>
+</g></g>
+</svg>

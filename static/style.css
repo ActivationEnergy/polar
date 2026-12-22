@@ -350,6 +350,12 @@ a:hover {
   gap: 7px;
   flex-shrink: 0;
 }
+.source-records code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: .85em;
+  user-select: all;
+}
 
 .en-toggle-btn {
   display: inline-flex;
@@ -447,6 +453,7 @@ h1.folio-title {
   font-weight: 700;
   line-height: 1.38;
   letter-spacing: 0.05em;
+  text-wrap: balance;
   color: var(--ink);
 }
 .folio-en-sub {
@@ -1171,6 +1178,71 @@ body.page-home .home-main {
 .article-figure {
   margin: 28px 0 32px;
 }
+.diagram-wide img,
+.diagram-split img {
+  border: 0;
+  background: transparent;
+}
+[data-mode="dark"] :is(.diagram-wide, .diagram-split) img {
+  background: #efe9dc;
+}
+.diagram-wide {
+  container-type: inline-size;
+  margin: 18px auto 26px;
+}
+.diagram-wide img { aspect-ratio: 840 / 380; }
+@container (max-width: 600px) {
+  .diagram-wide img { aspect-ratio: 600 / 420; }
+}
+.illustrated-passage {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 4%;
+  align-items: center;
+  margin: 24px 0;
+}
+.illustrated-passage .diagram-split {
+  flex: 46 1 18em;
+  min-width: 0;
+  margin: 0;
+}
+.illustrated-passage .explanation {
+  flex: 50 1 19.5em;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.prose .explanation > :last-child { margin-bottom: 0; }
+.prose .diagram-split figcaption,
+.prose .diagram-wide figcaption {
+  line-height: 1.65;
+  margin-top: 6px;
+  text-wrap: balance;
+}
+.article-figure .diagram-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px auto 0;
+  min-height: 40px;
+  color: var(--accent-2);
+  font-size: 13px;
+  border-color: transparent;
+}
+.diagram-toggle::before {
+  content: "";
+  width: 10px;
+  height: 12px;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.diagram-toggle[aria-pressed="true"]::before {
+  height: 10px;
+  clip-path: none;
+}
+@media print {
+  .article-figure .diagram-toggle { display: none; }
+}
 
 /* ==========================================================================
    Bilingual Pairs (Chinese Above, Distinct English Below)
@@ -1178,7 +1250,7 @@ body.page-home .home-main {
 .pair {
   margin: 0 0 28px;
 }
-[data-show-en="false"] .pair {
+[data-show-en="false"] .bilingual-body .pair {
   margin-bottom: 18px;
 }
 
@@ -1245,7 +1317,7 @@ body.page-home .home-main {
   margin-right: 4px;
 }
 
-[data-show-en="false"] .en {
+[data-show-en="false"] .bilingual-body .en {
   display: none;
 }
 
@@ -1324,6 +1396,32 @@ body.page-home .home-main {
   color: var(--accent-2);
 }
 .prose p { margin: 0 0 16px; }
+/* Keep each quotation together. The two columns wrap as the reader enlarges the type. */
+.prose .pair {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px 24px;
+  margin: 22px 0;
+  padding: 15px 0;
+  border-block: 1px solid var(--rule);
+  overflow-wrap: anywhere;
+}
+.prose .pair:has(+ .pair) { margin-bottom: 0; }
+.prose .pair + .pair { margin-top: 0; border-top: 0; }
+.prose .quote-translation { flex: 2 1 16em; min-width: 0; }
+.prose .quote-translation .zh {
+  font-size: calc(18px * var(--font-scale));
+  line-height: 1.85;
+  text-indent: 0;
+}
+.prose .pair .en {
+  flex: 3 1 23em;
+  min-width: 0;
+  margin: 0;
+  padding-block: 2px;
+}
+.prose .pair p:last-child { margin-bottom: 0; }
 .prose ul, .prose ol { margin: 0 0 18px; padding-left: 1.5em; }
 .prose li { margin-bottom: 6px; }
 .prose li > ul, .prose li > ol { margin: 6px 0 8px; }
@@ -1546,6 +1644,15 @@ body.page-home .home-main {
 }
 .floating-outline[data-outline-dock="docked"] .outline-panel {
   box-shadow: 0 4px 18px rgba(24, 18, 12, 0.08);
+}
+/* Use the reader bar alone when the margin cannot accommodate a rail. */
+.floating-outline[data-outline-dock="toolbar"] .outline-fab,
+.floating-outline[data-outline-dock="toolbar"] [data-outline-pin] {
+  display: none;
+}
+.floating-outline[data-outline-dock="toolbar"] .outline-panel {
+  top: 2px;
+  right: 12px;
 }
 .floating-outline[data-outline-state="collapsed"] .outline-panel {
   opacity: 0;
@@ -1946,7 +2053,9 @@ a.outline-link:hover {
 
 .fn-popover[popover] {
   width: min(372px, calc(100vw - 28px));
-  max-height: min(54vh, 380px);
+  /* Even a reference halfway down a short screen needs room on one side. */
+  max-height: min(42vh, 380px);
+  max-height: min(42dvh, 380px);
   overflow-y: auto;
   padding: 13px 16px 14px;
   background: color-mix(in srgb, var(--bg) 92%, #fff);
@@ -1988,6 +2097,13 @@ a.outline-link:hover {
     margin: 8px 0 0 0;
     position-area: block-end span-inline-end;
     position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+  }
+  @media (max-width: 800px) {
+    .fn-popover[popover].use-css-anchor {
+      position-area: block-end span-all;
+      justify-self: center;
+      position-try-fallbacks: flip-block;
+    }
   }
 }
 .fn-popover-head {

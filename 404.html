@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-mode="light" data-show-en="true" data-en-key="polar.showEn" data-feed-density="compact">
+<html lang="zh-CN" data-mode="light" data-show-en="true" data-en-key="" data-feed-density="compact">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,7 +21,8 @@
         } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
           r.setAttribute("data-mode", "dark");
         }
-        if (localStorage.getItem(r.getAttribute("data-en-key")) === "false") {
+        var enKey = r.getAttribute("data-en-key");
+        if (enKey && localStorage.getItem(enKey) === "false") {
           r.setAttribute("data-show-en", "false");
         }
         var d = localStorage.getItem("polar.feedDensity");

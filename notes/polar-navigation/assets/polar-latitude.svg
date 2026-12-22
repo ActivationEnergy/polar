@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+<title id="title">南纬八十八度十六分，离极点还差多少？</title>
+<desc id="desc">从南极点上空俯视，经线在极点汇合，纬线成圈。在南纬八十八度十六分纬线上任意两点，到极点都相距一百零四角分，约一百九十三公里。</desc>
+<defs><linearGradient id="ocean" x2=".32" y2="1"><stop stop-color="#e3eee8"/><stop offset="1" stop-color="#a4c4bc"/></linearGradient></defs>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.narrow{display:none}
+@media(max-width:600px){.wide{display:none}.narrow{display:inline}}
+
+</style>
+<svg width="100%" height="100%" class="wide" viewBox="0 0 840 380">
+<circle cx="210" cy="187" r="143" fill="url(#ocean)" stroke="#998979" stroke-width="1.5" />
+<path d="M210 187L348.127 149.989" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 187L348.127 224.011" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 187L311.116 288.116" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 187L247.011 325.127" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 187L172.989 325.127" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 187L108.884 288.116" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 187L71.873 224.011" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 187L71.873 149.989" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 187L108.884 85.884" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 187L172.989 48.873" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 187L247.011 48.873" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 187L311.116 85.884" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="210" cy="187" r="47.667" fill="none" stroke="#739f93" stroke-width="1.4" />
+<circle cx="210" cy="187" r="95.333" fill="none" stroke="#739f93" stroke-width="1.4" />
+<circle cx="210" cy="187" r="82.622" fill="none" stroke="#993920" stroke-width="3.3" />
+<path d="M289.807 165.616L130.193 208.384" stroke="#1f3537" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="289.807" cy="165.616" r="7" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<circle cx="130.193" cy="208.384" r="7" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<circle cx="210" cy="187" r="7" fill="#fffaf0" stroke="#1f3537" stroke-width="2.6" />
+<g paint-order="stroke fill" stroke="#d5e8de" stroke-width="5" stroke-linejoin="round">
+<text x="210" y="224" font-size="20" fill="#1f3537" font-weight="650" text-anchor="middle">南极点</text>
+<text x="302.807" y="155.616" font-size="20" fill="#993920" font-weight="650" text-anchor="middle">甲</text>
+<text x="115.193" y="235.384" font-size="20" fill="#993920" font-weight="650" text-anchor="middle">乙</text>
+</g>
+<text x="210" y="32" font-size="20" fill="#1f3537" font-weight="600" text-anchor="middle">从南极点上空看</text>
+<text x="210" y="368" font-size="19" fill="#585d56" font-weight="560" text-anchor="middle">纬线成圈，经线向外伸展</text>
+<path d="M427 42L427 336" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="635.5" y="68" font-size="20" fill="#1f3537" font-weight="600" text-anchor="middle">甲、乙同在一条纬线上</text>
+<text x="635.5" y="122" font-size="26" fill="#993920" font-weight="650" text-anchor="middle">南纬 88°16′</text>
+<text x="635.5" y="185" font-size="20" fill="#1f3537" font-weight="550" text-anchor="middle">到南纬 90° 还差</text>
+<text x="635.5" y="229" font-size="23" fill="#1f3537" font-weight="620" text-anchor="middle">1°44′ ＝ 104′</text>
+<path d="M463 263L808 263" stroke="#998979" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="635.5" y="310" font-size="20" fill="#1d6667" font-weight="650" text-anchor="middle">距极点都约 193 公里</text>
+</svg>
+<svg width="100%" height="100%" class="narrow" viewBox="0 0 600 420">
+<circle cx="143" cy="211" r="132" fill="url(#ocean)" stroke="#998979" stroke-width="1.5" />
+<path d="M143 211L270.502 176.836" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 211L270.502 245.164" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 211L236.338 304.338" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 211L177.164 338.502" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 211L108.836 338.502" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 211L49.662 304.338" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 211L15.498 245.164" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 211L15.498 176.836" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 211L49.662 117.662" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 211L108.836 83.498" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 211L177.164 83.498" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 211L236.338 117.662" stroke="#8faea4" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="143" cy="211" r="44" fill="none" stroke="#739f93" stroke-width="1.4" />
+<circle cx="143" cy="211" r="88" fill="none" stroke="#739f93" stroke-width="1.4" />
+<circle cx="143" cy="211" r="76.267" fill="none" stroke="#993920" stroke-width="3.3" />
+<path d="M216.668 191.261L69.332 230.739" stroke="#1f3537" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="216.668" cy="191.261" r="7" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<circle cx="69.332" cy="230.739" r="7" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<circle cx="143" cy="211" r="7" fill="#fffaf0" stroke="#1f3537" stroke-width="2.6" />
+<g paint-order="stroke fill" stroke="#d5e8de" stroke-width="5" stroke-linejoin="round">
+<text x="143" y="248" font-size="23" fill="#1f3537" font-weight="650" text-anchor="middle">南极点</text>
+<text x="229.668" y="181.261" font-size="23" fill="#993920" font-weight="650" text-anchor="middle">甲</text>
+<text x="54.332" y="257.739" font-size="23" fill="#993920" font-weight="650" text-anchor="middle">乙</text>
+</g>
+<text x="143" y="32" font-size="23" fill="#1f3537" font-weight="600" text-anchor="middle">从南极点上空看</text>
+<text x="143" y="408" font-size="21" fill="#585d56" font-weight="560" text-anchor="middle">纬线成圈，经线向外伸展</text>
+<path d="M302 42L302 376" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="453" y="81" font-size="23" fill="#1f3537" font-weight="600" text-anchor="middle">甲、乙同在一条纬线上</text>
+<text x="453" y="142" font-size="29" fill="#993920" font-weight="650" text-anchor="middle">南纬 88°16′</text>
+<text x="453" y="206" font-size="23" fill="#1f3537" font-weight="550" text-anchor="middle">到南纬 90° 还差</text>
+<text x="453" y="257" font-size="26" fill="#1f3537" font-weight="620" text-anchor="middle">1°44′ ＝ 104′</text>
+<path d="M338 293L568 293" stroke="#998979" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="453" y="343" font-size="23" fill="#1d6667" font-weight="650" text-anchor="middle">距极点都约 193 公里</text>
+</svg>
+</svg>

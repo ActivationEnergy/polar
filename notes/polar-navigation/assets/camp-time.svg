@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+<title id="title">同一时刻，表上已是清晨，首站却近半夜</title>
+<desc id="desc">各条经线交于南极点。首站约东经一百零五度，弗拉姆之家所在的经线约西经一百六十四度。两条经线相差约九十一度，地方平时相差约六小时。</desc>
+<defs><linearGradient id="ocean" x2=".32" y2="1"><stop stop-color="#e3eee8"/><stop offset="1" stop-color="#a4c4bc"/></linearGradient></defs>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.narrow{display:none}
+@media(max-width:600px){.wide{display:none}.narrow{display:inline}}
+
+</style>
+<svg width="100%" height="100%" class="wide" viewBox="0 0 840 380">
+<circle cx="209" cy="192" r="137" fill="url(#ocean)" stroke="#998979" stroke-width="1.3" />
+<circle cx="209" cy="192" r="44.525" fill="none" stroke="#779e96" stroke-width="1.3" />
+<circle cx="209" cy="192" r="89.05" fill="none" stroke="#779e96" stroke-width="1.3" />
+<path d="M209 192L346 192" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L327.645 260.5" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L277.5 310.645" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L209 329" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L140.5 310.645" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L90.355 260.5" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L72 192" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L90.355 123.5" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L140.5 73.355" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L209 55" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L277.5 73.355" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L327.645 123.5" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L173.542 324.332A137 137 0 0 1 77.56 153.365Z" stroke="none" stroke-width="0" fill="#faedc8" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".8"/>
+<path d="M191.98 255.519A65.75999999999999 65.75999999999999 0 0 1 145.909 173.455" stroke="#a56a19" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L74.682 152.519" stroke="#1d6667" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 192L172.765 327.23" stroke="#993920" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="185.952" cy="278.016" r="7" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<circle cx="209" cy="192" r="6" fill="#654e77" stroke="#fffaf0" stroke-width="2" />
+<g paint-order="stroke fill" stroke="#e3eee8" stroke-width="5" stroke-linejoin="round">
+<text x="221" y="181" font-size="20" fill="#1f3537" font-weight="610" text-anchor="start">南极点</text>
+<text x="131" y="234" font-size="22" fill="#1f3537" font-weight="630" text-anchor="middle">91°</text>
+<text x="199.952" y="291.016" font-size="20" fill="#993920" font-weight="630" text-anchor="start">首站</text>
+</g>
+<text x="209" y="32" font-size="20" fill="#1f3537" font-weight="610" text-anchor="middle">从南极点上空看</text>
+<text x="209" y="368" font-size="20" fill="#993920" font-weight="640" text-anchor="middle">东经 105°</text>
+<g paint-order="stroke fill" stroke="#e3eee8" stroke-width="5" stroke-linejoin="round">
+<text x="166" y="145" font-size="18" fill="#1d6667" font-weight="620" text-anchor="middle">西经 163°37′</text>
+</g>
+<path d="M420 37L420 348" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="618" y="59" font-size="20" fill="#1d6667" font-weight="650" text-anchor="middle">弗拉姆之家</text>
+<text x="618" y="106" font-size="26" fill="#1d6667" font-weight="630" text-anchor="middle">清晨 6 时</text>
+<text x="618" y="169" font-size="20" fill="#585d56" font-weight="500" text-anchor="middle">两条经线相差约 91°</text>
+<text x="618" y="211" font-size="20" fill="#585d56" font-weight="500" text-anchor="middle">每隔 15° 相差 1 小时</text>
+<path d="M508 245L728 245" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="618" y="292" font-size="20" fill="#993920" font-weight="650" text-anchor="middle">首站的地方平时</text>
+<text x="618" y="343" font-size="26" fill="#993920" font-weight="650" text-anchor="middle">约在半夜</text>
+</svg>
+<svg width="100%" height="100%" class="narrow" viewBox="0 0 600 420">
+<circle cx="143" cy="212" r="126" fill="url(#ocean)" stroke="#998979" stroke-width="1.3" />
+<circle cx="143" cy="212" r="40.95" fill="none" stroke="#779e96" stroke-width="1.3" />
+<circle cx="143" cy="212" r="81.9" fill="none" stroke="#779e96" stroke-width="1.3" />
+<path d="M143 212L269 212" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L252.119 275" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L206 321.119" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L143 338" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L80 321.119" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L33.881 275" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L17 212" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L33.881 149" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L80 102.881" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L143 86" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L206 102.881" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L252.119 149" stroke="#8fada2" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L110.389 333.707A126 126 0 0 1 22.114 176.467Z" stroke="none" stroke-width="0" fill="#faedc8" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".8"/>
+<path d="M127.347 270.419A60.48 60.48 0 0 1 84.975 194.944" stroke="#a56a19" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L19.236 175.621" stroke="#1d6667" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M143 212L109.612 336.604" stroke="#993920" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="121.803" cy="291.109" r="7" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<circle cx="143" cy="212" r="6" fill="#654e77" stroke="#fffaf0" stroke-width="2" />
+<g paint-order="stroke fill" stroke="#e3eee8" stroke-width="5" stroke-linejoin="round">
+<text x="155" y="201" font-size="22" fill="#1f3537" font-weight="610" text-anchor="start">南极点</text>
+<text x="65" y="254" font-size="24" fill="#1f3537" font-weight="630" text-anchor="middle">91°</text>
+<text x="135.803" y="304.109" font-size="22" fill="#993920" font-weight="630" text-anchor="start">首站</text>
+</g>
+<text x="143" y="32" font-size="22" fill="#1f3537" font-weight="610" text-anchor="middle">从南极点上空看</text>
+<text x="143" y="408" font-size="22" fill="#993920" font-weight="640" text-anchor="middle">东经 105°</text>
+<g paint-order="stroke fill" stroke="#e3eee8" stroke-width="5" stroke-linejoin="round">
+<text x="100" y="165" font-size="20" fill="#1d6667" font-weight="620" text-anchor="middle">西经 163°37′</text>
+</g>
+<path d="M300 37L300 388" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="446" y="59" font-size="22" fill="#1d6667" font-weight="650" text-anchor="middle">弗拉姆之家</text>
+<text x="446" y="106" font-size="28" fill="#1d6667" font-weight="630" text-anchor="middle">清晨 6 时</text>
+<text x="446" y="169" font-size="22" fill="#585d56" font-weight="500" text-anchor="middle">两条经线相差约 91°</text>
+<text x="446" y="211" font-size="22" fill="#585d56" font-weight="500" text-anchor="middle">每隔 15° 相差 1 小时</text>
+<path d="M336 245L556 245" stroke="#c9b9a3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="446" y="292" font-size="22" fill="#993920" font-weight="650" text-anchor="middle">首站的地方平时</text>
+<text x="446" y="343" font-size="28" fill="#993920" font-weight="650" text-anchor="middle">约在半夜</text>
+</svg>
+</svg>

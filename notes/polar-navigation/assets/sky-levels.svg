@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+<title id="title">同一座营地，正午和午夜的太阳</title>
+<desc id="desc">把两次观测放在同一张图上。太阳直射南纬二十三度二十分不变。离开极点六角分，北边的太阳升高六角分，南边的太阳降低六角分。</desc>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.narrow{display:none}
+@media(max-width:600px){.wide{display:none}.narrow{display:inline}}
+
+</style>
+<svg width="100%" height="100%" class="wide" viewBox="0 0 840 380">
+<text x="420" y="31" font-size="20" fill="#1f3537" font-weight="630" text-anchor="middle">在南纬 89°54′，向两边看</text>
+<path d="M25 145L815 145" stroke="#998979" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<text x="420" y="133" font-size="18" fill="#585d56" font-weight="620" text-anchor="middle">极点日高 23°20′</text>
+<path d="M420 241L79.8 110" stroke="#1d6667" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M420 241L760.2 180" stroke="#993920" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M95.8 110L101.8 110" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M93.656 118L98.853 121" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M87.8 123.856L90.8 129.053" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M79.8 126L79.8 132" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M71.8 123.856L68.8 129.053" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65.944 118L60.747 121" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M63.8 110L57.8 110" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65.944 102L60.747 99" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M71.8 96.144L68.8 90.947" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M79.8 94L79.8 88" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M87.8 96.144L90.8 90.947" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M93.656 102L98.853 99" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="79.8" cy="110" r="12" fill="#edc06e" stroke="#a56a19" stroke-width="2" />
+<path d="M776.2 180L782.2 180" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M774.056 188L779.253 191" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M768.2 193.856L771.2 199.053" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M760.2 196L760.2 202" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M752.2 193.856L749.2 199.053" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M746.344 188L741.147 191" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M744.2 180L738.2 180" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M746.344 172L741.147 169" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M752.2 166.144L749.2 160.947" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M760.2 164L760.2 158" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M768.2 166.144L771.2 160.947" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M774.056 172L779.253 169" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="760.2" cy="180" r="12" fill="#edc06e" stroke="#a56a19" stroke-width="2" />
+<text x="159.6" y="76" font-size="20" fill="#1d6667" font-weight="610" text-anchor="middle">正午　正北</text>
+<text x="159.6" y="109" font-size="24" fill="#1d6667" font-weight="670" text-anchor="middle">23°26′</text>
+<text x="680.4" y="76" font-size="20" fill="#993920" font-weight="610" text-anchor="middle">午夜　正南</text>
+<text x="680.4" y="109" font-size="24" fill="#993920" font-weight="670" text-anchor="middle">23°14′</text>
+<path d="M24 241L816 241" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="420" cy="241" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<text x="420" y="273" font-size="20" fill="#1f3537" font-weight="600" text-anchor="middle">观测者</text>
+<text x="117.6" y="273" font-size="20" fill="#1d6667" font-weight="620" text-anchor="middle">北</text>
+<text x="722.4" y="273" font-size="20" fill="#993920" font-weight="620" text-anchor="middle">南</text>
+<text x="142.8" y="224" font-size="20" fill="#1d6667" font-weight="620" text-anchor="middle">高出 6′</text>
+<text x="701.4" y="224" font-size="20" fill="#993920" font-weight="620" text-anchor="middle">低了 6′</text>
+<path d="M52 291L788 291" stroke="#c9b9a3" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="420" y="337" font-size="22" fill="#1f3537" font-weight="630" text-anchor="middle">12′  ÷  2  ＝  6′　　距极点约 11 公里</text>
+</svg>
+<svg width="100%" height="100%" class="narrow" viewBox="0 0 600 420">
+<text x="300" y="31" font-size="22" fill="#1f3537" font-weight="630" text-anchor="middle">在南纬 89°54′，向两边看</text>
+<path d="M25 167L575 167" stroke="#998979" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<text x="300" y="155" font-size="20" fill="#585d56" font-weight="620" text-anchor="middle">极点日高 23°20′</text>
+<path d="M300 263L57 132" stroke="#1d6667" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M300 263L543 202" stroke="#993920" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M73 132L79 132" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70.856 140L76.053 143" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65 145.856L68 151.053" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M57 148L57 154" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 145.856L46 151.053" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M43.144 140L37.947 143" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M41 132L35 132" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M43.144 124L37.947 121" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 118.144L46 112.947" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M57 116L57 110" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65 118.144L68 112.947" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70.856 124L76.053 121" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="57" cy="132" r="12" fill="#edc06e" stroke="#a56a19" stroke-width="2" />
+<path d="M559 202L565 202" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M556.856 210L562.053 213" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M551 215.856L554 221.053" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M543 218L543 224" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M535 215.856L532 221.053" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M529.144 210L523.947 213" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M527 202L521 202" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M529.144 194L523.947 191" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M535 188.144L532 182.947" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M543 186L543 180" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M551 188.144L554 182.947" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M556.856 194L562.053 191" stroke="#a56a19" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="543" cy="202" r="12" fill="#edc06e" stroke="#a56a19" stroke-width="2" />
+<text x="114" y="76" font-size="22" fill="#1d6667" font-weight="610" text-anchor="middle">正午　正北</text>
+<text x="114" y="109" font-size="26" fill="#1d6667" font-weight="670" text-anchor="middle">23°26′</text>
+<text x="486" y="76" font-size="22" fill="#993920" font-weight="610" text-anchor="middle">午夜　正南</text>
+<text x="486" y="109" font-size="26" fill="#993920" font-weight="670" text-anchor="middle">23°14′</text>
+<path d="M24 263L576 263" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="300" cy="263" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<text x="300" y="295" font-size="22" fill="#1f3537" font-weight="600" text-anchor="middle">观测者</text>
+<text x="84" y="295" font-size="22" fill="#1d6667" font-weight="620" text-anchor="middle">北</text>
+<text x="516" y="295" font-size="22" fill="#993920" font-weight="620" text-anchor="middle">南</text>
+<text x="102" y="246" font-size="22" fill="#1d6667" font-weight="620" text-anchor="middle">高出 6′</text>
+<text x="501" y="246" font-size="22" fill="#993920" font-weight="620" text-anchor="middle">低了 6′</text>
+<path d="M52 331L548 331" stroke="#c9b9a3" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="300" y="377" font-size="24" fill="#1f3537" font-weight="630" text-anchor="middle">12′  ÷  2  ＝  6′　　距极点约 11 公里</text>
+</svg>
+</svg>

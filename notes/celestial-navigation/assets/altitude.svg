@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="512" viewBox="0 0 560 512" role="img" aria-labelledby="title desc">
+<title id="title">日高与地心角</title>
+<desc id="desc">直射点和船上的天顶方向相差五十九度五十分，太阳中心高出当地水平线三十度十分。</desc>
+<defs><linearGradient id="ocean" x2=".32" y2="1"><stop stop-color="#e3eee8"/><stop offset="1" stop-color="#a4c4bc"/></linearGradient></defs>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+
+</style>
+<path d="M43 327 A174 174 0 0 1 391 327 A174 174 0 0 1 43 327Z" stroke="#1d6667" stroke-width="1.6" fill="url(#ocean)" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M217 327L217 153" stroke="#1f3537" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M217 327L511.818 155.642" stroke="#1f3537" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M284.52 96.908L450.853 383.08" stroke="#1d6667" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M358.39 224L373.952 214.955L382.997 230.517" stroke="#1d6667" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M217 44L217 153" stroke="#a56a19" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211.85 96.468L217 105.04L222.15 96.468" stroke="#a56a19" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M367.435 44L367.435 239.562" stroke="#a56a19" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M362.285 144.943L367.435 153.515L372.585 144.943" stroke="#a56a19" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M217 269A58 58 0 0 1 267.145 297.854" stroke="#1d6667" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M326.731 169.532A81 81 0 0 1 367.435 158.562" stroke="#993920" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M217 153A174 174 0 0 1 367.435 239.562" stroke="#993920" stroke-width="4.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="217" cy="327" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<circle cx="217" cy="153" r="6" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<circle cx="367.435" cy="239.562" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<text x="295" y="28" font-size="23" fill="#a56a19" font-weight="560" text-anchor="middle">太阳光</text>
+<text x="145" y="140" font-size="23" fill="#993920" font-weight="560" text-anchor="middle">直射点</text>
+<text x="415" y="247" font-size="25" fill="#1f3537" font-weight="560" text-anchor="middle">船</text>
+<text x="486" y="138" font-size="24" fill="#1f3537" font-weight="560" text-anchor="middle">天顶</text>
+<text x="207" y="367" font-size="24" fill="#1f3537" font-weight="560" text-anchor="middle">地心</text>
+<text x="486" y="323" font-size="23" fill="#1d6667" font-weight="560" text-anchor="middle">当地水平</text>
+<text x="272" y="226" font-size="25" fill="#1d6667" font-weight="620" text-anchor="middle">59°50′</text>
+<text x="431" y="117" font-size="25" fill="#993920" font-weight="650" text-anchor="middle">30°10′</text>
+<path d="M348 157L380 112H387" stroke="#993920" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="218" y="422" font-size="24" fill="#1f3537" font-weight="600" text-anchor="middle">两地相隔 59°50′</text>
+</svg>

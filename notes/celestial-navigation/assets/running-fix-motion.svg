@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="450" viewBox="0 0 560 450" role="img" aria-labelledby="title desc">
+<title id="title">移线定位</title>
+<desc id="desc">把第一次位置线向东平移十二海里。用平移后的线与第二次位置线相交，得到十六时的船位。</desc>
+<style>
+text{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:no-preference){
+#play:target .slide{animation:moveEast 8s ease-in-out infinite}
+#play:target .cross{animation:appear 8s ease-in-out infinite}
+}
+@keyframes moveEast{0%,14%{transform:translateX(-202px)}58%,94%{transform:translateX(0)}96%,100%{opacity:0}}
+@keyframes appear{0%,55%,100%{opacity:0}66%,92%{opacity:1}}
+</style>
+<g id="play">
+<path d="M30 82L30 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M80 82L80 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M130 82L130 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M180 82L180 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M230 82L230 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M280 82L280 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M330 82L330 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M380 82L380 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M430 82L430 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M480 82L480 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M530 82L530 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M30 82L530 82" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M30 132L530 132" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M30 182L530 182" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M30 232L530 232" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M30 282L530 282" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M30 332L530 332" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M30 382L530 382" stroke="#a6b8ae" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<text x="100" y="48" font-size="23" fill="#585d56" font-weight="600" text-anchor="middle">12 时原线</text>
+<text x="414" y="48" font-size="23" fill="#1d6667" font-weight="600" text-anchor="middle">16 时新线</text>
+<path d="M44 88L198 361" stroke="#585d56" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M107 201L309 201" stroke="#1f3537" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M300.428 206.15L309 201L300.428 195.85" stroke="#1f3537" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="180" y="128" font-size="23" fill="#1f3537" font-weight="600" text-anchor="middle">向东 12 海里</text>
+<text x="180" y="164" font-size="21" fill="#585d56" font-weight="560" text-anchor="middle">约 22.2 公里</text>
+<g class="slide">
+<path d="M246 88L400 361" stroke="#993920" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="284.5" cy="156.25" r="6" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<circle cx="323" cy="224.5" r="6" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+<circle cx="361.5" cy="292.75" r="6" fill="#993920" stroke="#fffaf0" stroke-width="2" />
+</g>
+<g class="cross">
+<path d="M176 327L506 107" stroke="#1d6667" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="324.845" cy="227.77" r="12" fill="#fffaf0" stroke="#1f3537" stroke-width="2.5" />
+<circle cx="324.845" cy="227.77" r="6" fill="#1f3537" stroke="#fffaf0" stroke-width="2" />
+<text x="445" y="248" font-size="24" fill="#1f3537" font-weight="620" text-anchor="middle">16 时船位</text>
+</g>
+<text x="309" y="425" font-size="24" fill="#993920" font-weight="620" text-anchor="middle">12 时的线移到这里</text>
+<path d="M378 395L398 367" stroke="#993920" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</svg>
