@@ -324,6 +324,8 @@
     const scope = activeOutlineScope();
     if (!scope) return;
     const q = (query || "").trim().toLowerCase();
+    const foreword = scope.querySelector(".outline-foreword");
+    if (foreword) foreword.hidden = !!q && !("书探极地 专栏总序 " + foreword.textContent).includes(q);
     const groups = scope.querySelectorAll("details.outline-group");
     if (!groups.length) return;
     groups.forEach((group) => {

@@ -636,7 +636,7 @@ body.page-home .home-main {
   font: 16px/1.75 var(--font-title);
 }
 .home-foreword .vol-badge { letter-spacing: .12em; }
-.home-foreword span:nth-child(2) { color: var(--ink); text-wrap: pretty; }
+.home-foreword span:nth-child(2) { color: var(--ink); text-wrap: balance; }
 .home-foreword span:last-child { font: 14px var(--font-ui); }
 .home-foreword:hover { text-decoration: none; }
 .home-foreword:hover span:nth-child(2) { color: var(--accent); }
@@ -703,6 +703,19 @@ body.page-home .home-main {
   padding-top: 16px;
   font: 600 16px/1.9 var(--font-title);
 }
+.foreword-links a:first-child {
+  flex-basis: 100%;
+  font-size: 1.1em;
+  text-wrap: pretty;
+}
+.series-opening .feed-item-title { font-size: 19px; color: var(--accent); }
+.outline-body .outline-foreword {
+  font-weight: 600;
+  color: var(--accent);
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 5px;
+}
+.outline-foreword[hidden] { display: none; }
 .home-tabs-bar {
   display: flex;
   justify-content: space-between;
