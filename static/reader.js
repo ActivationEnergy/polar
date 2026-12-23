@@ -2,6 +2,34 @@
 (function () {
   const root = document.documentElement;
 
+  // Keep plain image links available when the browser has no dialog support.
+  const viewer = document.querySelector(".foreword .photo-viewer");
+  if (viewer && viewer.showModal) {
+    const full = document.createElement("img");
+    const fit = viewer.querySelector("[data-fit-photo]");
+    function showWholePhoto(whole) {
+      viewer.classList.toggle("fit-photo", whole);
+      fit.textContent = whole ? "放大细看" : "查看全图";
+      viewer.scrollTo(0, 0);
+    }
+    fit.addEventListener("click", () => showWholePhoto(!viewer.classList.contains("fit-photo")));
+    document.querySelectorAll(".foreword .article-figure a").forEach((link) => {
+      link.setAttribute("aria-haspopup", "dialog");
+      link.addEventListener("click", (event) => {
+        if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        full.alt = link.querySelector("img").alt;
+        full.src = link.href;
+        viewer.append(full);
+        viewer.showModal();
+        showWholePhoto(false);
+      });
+    });
+    viewer.addEventListener("click", (event) => {
+      if (event.target === viewer || event.target === full) viewer.close();
+    });
+  }
+
   // The SVG stays still until its #play group is targeted. PNG is the offline fallback.
   document.querySelectorAll('.article-figure img[src$="-motion.svg"]').forEach((img) => {
     const motion = img.getAttribute("src");

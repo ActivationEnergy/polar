@@ -625,21 +625,47 @@ body.page-home .home-main {
   border-radius: 2px;
 }
 
-.home-foreword {
+.home-main .foreword-entry.feed-item {
+  position: relative;
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto minmax(0,1fr) auto;
   align-items: center;
-  gap: 8px 15px;
-  padding: 5px 0 18px;
-  border-bottom: 1px solid var(--rule);
-  margin-bottom: 10px;
-  font: 16px/1.75 var(--font-title);
+  column-gap: 20px;
+  margin: 6px 0 22px;
+  padding: 16px 24px;
+  border-block: 3px double var(--rule-strong);
+  background: color-mix(in srgb, var(--surface) 64%, transparent);
+  color: var(--ink);
 }
-.home-foreword .vol-badge { letter-spacing: .12em; }
-.home-foreword span:nth-child(2) { color: var(--ink); text-wrap: balance; }
-.home-foreword span:last-child { font: 14px var(--font-ui); }
-.home-foreword:hover { text-decoration: none; }
-.home-foreword:hover span:nth-child(2) { color: var(--accent); }
+.foreword-seal {
+  writing-mode: vertical-rl;
+  padding: 6px 5px 3px;
+  font: 700 20px/1.22 var(--font-title);
+  letter-spacing: .2em;
+  background: var(--accent);
+  color: var(--bg);
+  outline: 1px solid var(--accent);
+  outline-offset: 2px;
+}
+.foreword-invitation strong { font: 700 28px/1.4 var(--font-title); letter-spacing: .15em; }
+.foreword-invitation small { font: 13px var(--font-ui); color: var(--accent); margin-left: 12px; }
+.foreword-invitation { min-width: 0; }
+.foreword-entry .feed-item-summary { text-wrap: pretty; }
+.foreword-entry .feed-summary-toggle { position: relative; z-index: 1; }
+.home-foreword {
+  font: 600 15px/1.7 var(--font-ui);
+  padding: 6px 13px;
+  color: var(--accent);
+  border: 1px solid currentColor;
+  white-space: nowrap;
+}
+.home-foreword::after { content: ""; position: absolute; inset: 0; }
+.home-foreword:is(:hover,:focus-visible) {
+  text-decoration: none;
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+}
 
 .foreword-title {
   text-align: center;
@@ -659,6 +685,7 @@ body.page-home .home-main {
   margin: 0;
 }
 .foreword .prose {
+  container-type: inline-size;
   font: calc(18px * var(--font-scale))/2 var(--font-zh);
   overflow-wrap: anywhere;
   text-wrap: pretty;
@@ -690,9 +717,61 @@ body.page-home .home-main {
   margin: 0 auto;
   max-width: 24rem;
 }
-.foreword-plate .article-figure img { cursor: zoom-in; }
+.foreword .article-figure img { cursor: zoom-in; }
 .foreword .foreword-plate > :last-child { flex: 3 1 20em; margin: 0; }
 .foreword-plate > div blockquote:last-child { margin-bottom: 0; }
+.foreword figcaption { text-wrap: balance; }
+@container (min-width: 34rem) {
+  .foreword .diary-plate {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+}
+.photo-viewer {
+  padding: 0;
+  border: none;
+  background: var(--bg);
+  color: var(--ink);
+  max-width: 96vw;
+  max-height: 94vh;
+  max-height: 94dvh;
+  width: min(55rem, 96vw);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.photo-viewer:not([open]) { display: none; }
+.photo-viewer::backdrop { background: rgba(11, 14, 14, .82); }
+.photo-viewer form {
+  position: sticky;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  background: var(--bg);
+  text-align: right;
+}
+.photo-viewer button {
+  border: none;
+  cursor: pointer;
+  padding: 11px 18px;
+  background: transparent;
+  color: var(--ink);
+  font: 600 15px/1.5 var(--font-ui);
+}
+.photo-viewer img {
+  display: block;
+  width: 100%;
+  min-width: min(538px, 140vw);
+  height: auto;
+  cursor: zoom-out;
+}
+.photo-viewer.fit-photo img {
+  min-width: 0;
+  max-height: calc(94vh - 46px);
+  max-height: calc(94dvh - 46px);
+  object-fit: contain;
+}
 .foreword-source { padding: 18px 0; border-top: 1px solid var(--rule); }
 .foreword-links {
   border-top: 3px double var(--rule-strong);
@@ -1973,9 +2052,13 @@ a.outline-link:hover {
 }
 
 @media (max-width: 640px) {
-  .home-foreword { grid-template-columns: auto 1fr; gap: 6px 10px; }
-  .home-foreword span:nth-child(2) { grid-area: 2 / 1 / 3 / 3; }
-  .home-foreword span:last-child { justify-self: end; }
+  .home-main .foreword-entry.feed-item { gap: 8px 12px; padding: 12px 14px; }
+  .foreword-seal { font-size: 16px; padding: 4px 3px 1px; }
+  .foreword-invitation { display: contents; }
+  .foreword-invitation strong { font-size: 25px; }
+  .foreword-invitation small { display: none; }
+  .foreword-invitation .feed-summary-wrap { grid-area: 2 / 1 / 3 / -1; }
+  .home-foreword { font-size: 14px; padding: 4px 9px; }
   .foreword-links { flex-direction: column; }
   .site-header {
     flex-wrap: wrap;
