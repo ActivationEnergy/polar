@@ -3,7 +3,16 @@
   const root = document.documentElement;
 
   // Keep plain image links available when the browser has no dialog support.
-  const viewer = document.querySelector(".foreword .photo-viewer");
+  let viewer = document.querySelector(".foreword .photo-viewer");
+  const photoLinks = document.querySelectorAll(".foreword .article-figure a, .article-figure a[data-plate]");
+  if (!viewer && photoLinks.length && typeof HTMLDialogElement !== "undefined") {
+    viewer = document.createElement("dialog");
+    viewer.className = "photo-viewer plate-viewer";
+    viewer.setAttribute("aria-label", "查看插图原尺寸");
+    viewer.innerHTML = '<form method="dialog"><button type="button" data-fit-photo></button>' +
+      '<button type="submit" autofocus>关闭 ×</button></form>';
+    document.body.append(viewer);
+  }
   if (viewer && viewer.showModal) {
     const full = document.createElement("img");
     const fit = viewer.querySelector("[data-fit-photo]");
@@ -13,7 +22,7 @@
       viewer.scrollTo(0, 0);
     }
     fit.addEventListener("click", () => showWholePhoto(!viewer.classList.contains("fit-photo")));
-    document.querySelectorAll(".foreword .article-figure a").forEach((link) => {
+    photoLinks.forEach((link) => {
       link.setAttribute("aria-haspopup", "dialog");
       link.addEventListener("click", (event) => {
         if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -22,7 +31,7 @@
         full.src = link.href;
         viewer.append(full);
         viewer.showModal();
-        showWholePhoto(false);
+        showWholePhoto(link.hasAttribute("data-plate"));
       });
     });
     viewer.addEventListener("click", (event) => {
