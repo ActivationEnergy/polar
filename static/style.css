@@ -2466,3 +2466,23 @@ a.outline-link:hover {
   .fn-popover { display: none !important; }
   body { background: #fff; color: #000; }
 }
+
+/* Translator's maps share the same print and no-script plate. */
+.article-figure[data-atlas] {scroll-margin-top:6rem}
+@media screen {
+  .atlas-ready > .atlas-still {display:none}
+}
+@media print {
+  .atlas-mount {display:none}
+}
+
+@media screen and (min-width:960px){
+  .article-figure.atlas-ready {
+    width:min(74rem,calc(100vw - 5rem));
+    margin-inline:calc(50% - min(37rem,50vw - 2.5rem));
+  }
+  [data-sidenotes="active"] .article-figure.atlas-ready {
+    width:min(72rem,calc(100vw - 22rem));
+    margin-inline:calc(50% - min(36rem,50vw - 11rem));
+  }
+}
